@@ -107,8 +107,7 @@ Wieczorek, J.  2007 Georeferencing Calculator, Version 070228. Available at http
 Examples from Georeferencing Calculator, http://manisnet.org/gc.html for Charleville Qld (midway NS across Australia).
 MED is Maximum Error Distance _aka_ coordinateUncertaintyInMeters (CUIM)
 
-_Assuming the location is an exact point:_
-
+_Assuming the location is an exact point:_  
 |Scenario|Geocoding method|Uncertainty from geocoding|Latitude|Longitude|Datum|Datum Shift (metres)|Coordinate precision (degrees)|Coordinate precision (metres)|Extent of Location|MED(m)|CUIM presentation (m)|
 |:-------|:---------------|:-------------------------|:-------|:--------|:----|:-------------------|:-----------------------------|:----------------------------|:-----------------|:-----|:--------------------|
 |Google Earth (always WGS84)|Google Earth 10m accuracy|10|-26.40066|146.24122|WGS84|0 |0.00001|1.5|0 |11.5|10|
@@ -124,7 +123,7 @@ _Assuming the location is an exact point:_
 |Bare coordinates 1 decimals, assume geocoded from 1:1,000,000 map|1:1,000,000 map|1000|-26.4|146.2|? |200|0.1|15000|0 |16200|15000|
 |Bare coordinates 1 decimals, assume geocoded from 1:1,000,000 map|1:1,000,000 map|1000|-26|146|? |200|0 |150000|0 |151200|150000|
 
-_Assuming the location has an extent of 1000 metres (radius):_
+_Assuming the location has an extent of 1000 metres (radius):_  
 |Scenario|Geocoding method|Uncertainty from geocoding|Latitude|Longitude|Datum|Datum Shift (metres)|Coordinate precision (degrees)|Coordinate precision (metres)|Extent of Location|MED(m)|CUIM presentation (m)|
 |:-------|:---------------|:-------------------------|:-------|:--------|:----|:-------------------|:-----------------------------|:----------------------------|:-----------------|:-----|:--------------------|
 |Google Earth (always WGS84)|Google Earth 10m accuracy|10|-26.40066|146.24122|WGS84|0 |0.00001|1.5|1000|1011.5|1000|
