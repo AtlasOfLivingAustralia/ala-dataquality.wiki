@@ -108,6 +108,7 @@ Examples from Georeferencing Calculator, http://manisnet.org/gc.html for Charlev
 MED is Maximum Error Distance _aka_ coordinateUncertaintyInMeters (CUIM)
 
 _Assuming the location is an exact point:_
+
 |Scenario|Geocoding method|Uncertainty from geocoding|Latitude|Longitude|Datum|Datum Shift (metres)|Coordinate precision (degrees)|Coordinate precision (metres)|Extent of Location|MED(m)|CUIM presentation (m)|
 |:-------|:---------------|:-------------------------|:-------|:--------|:----|:-------------------|:-----------------------------|:----------------------------|:-----------------|:-----|:--------------------|
 |Google Earth (always WGS84)|Google Earth 10m accuracy|10|-26.40066|146.24122|WGS84|0 |0.00001|1.5|0 |11.5|10|
