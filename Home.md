@@ -3,19 +3,17 @@
 Welcome to the Atlas of Living Australia Data quality checks and issues pages.
 
   * The [Data Quality Checks Spreadsheet](https://spreadsheets.google.com/spreadsheet/ccc?key=0AjNtzhUIIHeNdHJOYk1SYWE4dU1BMWZmb2hiTjlYQlE&hl=en_US#gid=2) is a summary of the data quality checks implemented and planned for the Atlas of Living Australia.
-  * We have also set up a [Wiki](http://code.google.com/p/ala-dataquality/w/list) page for each check to document more detail where needed and for you to provide comments on each check.
-  * Please post your comments of a broader nature, along with any suggestion for content inclusion to the [general](http://code.google.com/p/ala-dataquality/wiki/001_GENERAL_COMMENTS) comments page.
+  * Please post your comments of a broader nature, along with any suggestion for content inclusion to the [general](001_GENERAL_COMMENTS) comments page.
 
 Links to key ALA data quality documents and resources on the internet are provided below.
 
 ### Key ALA Data Quality Documents ###
   * [Data Quality Checks Spreadsheet](https://spreadsheets.google.com/spreadsheet/ccc?key=0AjNtzhUIIHeNdHJOYk1SYWE4dU1BMWZmb2hiTjlYQlE&hl=en_US#gid=2)
-  * [Data Quality Wiki](http://code.google.com/p/ala-dataquality/w/list)
-  * [Completeness model](http://code.google.com/p/ala-dataquality/wiki/CompletenessModelDwC) (previously named 'quality model')
+  * [Completeness model](CompletenessModelDwC) (previously named 'quality model')
   * [Darwin Core Key Spatial Concepts](https://docs.google.com/leaf?id=0B7rqu1P0r1N0MmU0ZjE2YzUtNTYwZS00ZTI4LTllMmUtNzFmMTYwZjdmYjc4&hl=en_US)
   * [Notes on Methods for Detecting Spatial Outliers in Biodiversity Occurrence Data](https://docs.google.com/open?id=0B7rqu1P0r1N0NGVhZmVhMjItZmZmOS00YmJjLWJjZGQtY2Y0ZjczZmUzZTZl)
-  * [Notes on Reverse Jackknife spatial outlier detection method](http://code.google.com/p/ala-dataquality/wiki/DETECTED_OUTLIER_JACKKNIFE)
-  * [What to do when spatial uncertainty is not provided](http://code.google.com/p/ala-dataquality/wiki/UNCERTAINTY_NOT_SPECIFIED)
+  * [Notes on Reverse Jackknife spatial outlier detection method](DETECTED_OUTLIER_JACKKNIFE)
+  * [What to do when spatial uncertainty is not provided](UNCERTAINTY_NOT_SPECIFIED)
   * [ALA continues to focus on data quality](http://www.ala.org.au/news/ala-continues-to-improve/)
   * [ALA Guide to Data Quality](http://www.ala.org.au/wp-content/uploads/2011/10/ALA-Quality-Guide-v1_2.doc)
   * [Preliminary ALA Notes on Duplicate Occurrence Data](https://docs.google.com/open?id=0B7rqu1P0r1N0N09VSm1Qbk5mMUk)
