@@ -56,10 +56,10 @@ Calculating Threshhold Value (t): CRIA calculates t using the expression as orig
 
 Calculating Sample Statistics: Having removed duplicate locations, the Diva implementation calculates the sample statistics (mean and standard deviation and number of samples) for the entire set of derived environmental values. The CRIA/GBIF implementation makes a unique set of derived sample values by discarding duplicate values and calculates the sample statistics from the generally fewer values, causing n to diminish and also affecting statistics, e.g.
 
-|version|surface|n|mean|std|min|max|range|original samples|
-|:------|:------|:|:---|:--|:--|:--|:----|:---------------|
-|Diva|aus\_100p1e|1742|15.21944|1.513257|10.4|17.7|7.3|1742|
-|CRIA|aus\_100p1e|78|14.24919|2.118768|10.4|17.7|7.3|1742|
+|version|surface    |n   |mean    |std     |min |max |range|original samples|
+|:------|:----------|:---|:-------|:-------|:---|:---|:----|:---------------|
+|Diva   |aus\_100p1e|1742|15.21944|1.513257|10.4|17.7|7.3  |1742            |
+|CRIA   |aus\_100p1e|78  |14.24919|2.118768|10.4|17.7|7.3  |1742            |
 
 Also the CRIA implementation optionally excludes zero values, while Diva always includes them.
 
