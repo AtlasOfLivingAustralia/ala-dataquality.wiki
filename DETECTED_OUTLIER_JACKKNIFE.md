@@ -31,7 +31,7 @@ Hijmans, R. Online. DIVA-GIS http://www.diva-gis.org/ _The  most refined impleme
 ### Implementation notes (algorithms) ###
 This is a well established method originally developed in ERIN, but applied elsewhere. The Reverse Jackknife method is described by Chapman A.D. 2005. _Principles and Methods of Data Cleaning - Primary Species and Species-Occurrence Data_,(http://www.gbif.org/orc/?doc_id=1262) who mentions that it has proved extremely reliable in automatically identifying suspect records, with a high proportion (around 90%) of those identified as being suspect, proving to be true errors.  The algorithm is summarised on page 51 of the report, and is is based on a method described by Barnett and Lewis (1978). The expression is represented thus:
 
-![https://github.com/AtlasOfLivingAustralia/ala-dataquality/tree/master/images/reverse-jackknife-expression.png](https://github.com/AtlasOfLivingAustralia/ala-dataquality/tree/master/images/reverse-jackknife-expression.png)
+![https://github.com/AtlasOfLivingAustralia/ala-dataquality/tree/master/images/reverse-jackknife-expression.png](https://raw.githubusercontent.com/AtlasOfLivingAustralia/ala-dataquality/master/images/reverse-jackknife-expression.png)
 
 The threshold value curve has the formula _**t = (0.95 x sqrt(n))+0.2**_. The Diva implementation further adds _**t = t x range / 50**_.
 
@@ -72,7 +72,7 @@ The Diva method has been extensively tested and should be utilized in the first 
 A python work bench has been established at the ALA to allow development of data quality check methodologies. Below are several example plots from the workbench:
 
 _Figure 1_
-![https://github.com/AtlasOfLivingAustralia/ala-dataquality/tree/master/images/acanthiza-katherina-outlier-plot.png](https://github.com/AtlasOfLivingAustralia/ala-dataquality/tree/master/images/acanthiza-katherina-outlier-plot.png)
+![https://github.com/AtlasOfLivingAustralia/ala-dataquality/tree/master/images/acanthiza-katherina-outlier-plot.png](https://raw.githubusercontent.com/AtlasOfLivingAustralia/ala-dataquality/master/images/acanthiza-katherina-outlier-plot.png)
 Figure 1 shows the overall results of applying the jackknife test to 23 surfaces: (latitude, longitude, elevation and 20 climate surfaces) to occurrences of the Acanthiza katherina Mountain Thornbill, an inhabitant of upland rainforest in north-eastern Queensland. Detected outlier values are shown in red with the number of surfaces for which it was an outlier indicated. Occurrences falling in the sea are shown in blue. The plot indicates three obviously erroneous to the south west of the core range, along with number of local scale potential outliers requiring investigation.
 
 
@@ -80,7 +80,7 @@ Figure 1 shows the overall results of applying the jackknife test to 23 surfaces
 
 
 _Figure 2_
-![https://github.com/AtlasOfLivingAustralia/ala-dataquality/tree/master/images/acanthiza-katherina-annual-precipitation-frequency.png](https://github.com/AtlasOfLivingAustralia/ala-dataquality/tree/master/images/acanthiza-katherina-annual-precipitation-frequency.png)
+![https://github.com/AtlasOfLivingAustralia/ala-dataquality/tree/master/images/acanthiza-katherina-annual-precipitation-frequency.png](https://raw.githubusercontent.com/AtlasOfLivingAustralia/ala-dataquality/master/images/acanthiza-katherina-annual-precipitation-frequency.png)
 Figure 2 is an example of the a cumulative frequency curve used by this and other methods, e.g. Bioclim Classic. The figure plots occurrences against a climate variable, in this case annual precipitation. The detected outliers are shown in red. Also indicated are the 95  inter-percentile range, as well as values three standard deviation from the mean (may be missing where outside minimum and maximum sample values).
 
 
@@ -88,7 +88,7 @@ Figure 2 is an example of the a cumulative frequency curve used by this and othe
 
 
 _Figure 3_
-![https://github.com/AtlasOfLivingAustralia/ala-dataquality/tree/master/images/jackknife-thresholds.png](https://github.com/AtlasOfLivingAustralia/ala-dataquality/tree/master/images/jackknife-thresholds.png)
+![https://github.com/AtlasOfLivingAustralia/ala-dataquality/tree/master/images/jackknife-thresholds.png](https://raw.githubusercontent.com/AtlasOfLivingAustralia/ala-dataquality/master/images/jackknife-thresholds.png)
 Figure 3 shows example in determining the jackknife threshold (t) using the original expression and as used in the Diva application with different ranges.
 
 
