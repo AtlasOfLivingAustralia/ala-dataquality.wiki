@@ -12,7 +12,7 @@ the executive summary of the spreadsheet is this:
   * they also have an ala-applied grouping called 'quality facet' (A)
   * this so-called 'quality facet' also happens to be a series of steps - a logical process one can follow in order to complete a dwc analysis
 
-**Please note:** a general introduction to the concepts referred to in this page lives at [CompletenessModel](CompletenessModel); _(this is also part of a series of pages relating to [data mobilisation](http://code.google.com/p/ala-datamob/))_
+**Please note:** a general introduction to the concepts referred to in this page lives at [CompletenessModel](CompletenessModel); _(this is also part of a series of pages relating to [data mobilisation](https://github.com/AtlasOfLivingAustralia/ala-datamob))_
 
 
 ## Create a new DwC completeness model ##
