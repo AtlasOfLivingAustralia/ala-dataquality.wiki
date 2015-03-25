@@ -64,7 +64,7 @@ As the method relies on an arbitrary geographic distance rather than environment
 
 _Figure 1_
 
-![https://github.com/AtlasOfLivingAustralia/ala-dataquality/tree/master/images/acanthiza-katherina-alphahull-3.png](https://github.com/AtlasOfLivingAustralia/ala-dataquality/tree/master/images/acanthiza-katherina-alphahull-3.png)
+![https://github.com/AtlasOfLivingAustralia/ala-dataquality/tree/master/images/acanthiza-katherina-alphahull-3.png](https://raw.githubusercontent.com/AtlasOfLivingAustralia/ala-dataquality/master/images/acanthiza-katherina-alphahull-3.png)
 
 Figure 1 shows the alphahull R implementation (alpha=3) applied to occurrences of the _Acanthiza katherina_ Mountain Thornbill, an inhabitant of upland rainforest in north-eastern Queensland. Detected outlier values are the solid back dots outside the bounding hull.
 
@@ -74,7 +74,7 @@ Figure 1 shows the alphahull R implementation (alpha=3) applied to occurrences o
 
 _Figure 2_
 
-![https://github.com/AtlasOfLivingAustralia/ala-dataquality/tree/master/images/macropus-rufus-alphahull-3.png](https://github.com/AtlasOfLivingAustralia/ala-dataquality/tree/master/images/macropus-rufus-alphahull-3.png)
+![https://github.com/AtlasOfLivingAustralia/ala-dataquality/tree/master/images/macropus-rufus-alphahull-3.png](https://raw.githubusercontent.com/AtlasOfLivingAustralia/ala-dataquality/master/images/macropus-rufus-alphahull-3.png)
 
 Figure 2 shows the alphahull R implementation (alpha=3) applied to occurrences of the _Macropus rufus_ Red Kangaroo, an inhabitant of arid inland Australia. Detected outlier values are the solid back dots outside the bounding hull. Note the isolated hull in the northwest formed by two adjacent records are not considered outliers.  Note that single records greater than alpha distance from a hull are always considered outliers.
 
@@ -87,7 +87,7 @@ Figure 2 shows the alphahull R implementation (alpha=3) applied to occurrences o
 _Figure 3_
 
 
-![https://github.com/AtlasOfLivingAustralia/ala-dataquality/tree/master/images/macropus-rufus-alphahull-2.png](https://github.com/AtlasOfLivingAustralia/ala-dataquality/tree/master/images/macropus-rufus-alphahull-2.png)
+![https://github.com/AtlasOfLivingAustralia/ala-dataquality/tree/master/images/macropus-rufus-alphahull-2.png](https://raw.githubusercontent.com/AtlasOfLivingAustralia/ala-dataquality/master/images/macropus-rufus-alphahull-2.png)
 
 
 Figure 3 shows the Red Kangaroo occurrences with alpha set to 2. Note how fewer peripheral records are included in the hull and are considered  outliers. An alpha setting of 2 may be preferred for outlier detection where this method is used in conjunction with additional environmental surface outlier detection methods.
