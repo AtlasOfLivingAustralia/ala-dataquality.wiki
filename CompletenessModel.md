@@ -5,8 +5,8 @@
 The quality completeness model (completeness model, or <i>CM</i>) is a first step toward analysing the <i>fitness for use</i>, or improving the <i>quality at source</i>, of a data export. Completeness analysis allows a user to look at the availability of supporting information, without specifically delving into <i>content analysis</i> (<i>i.e.</i> looking at the values in the data).<br>
 <br>
 Each model is tied to a specific biodiversity informatics' data standard; there are two in the works:<br>
-<ul><li>Darwincore 2.6, with 2.7 being prototyped - <a href='CompletenessModelDwC.md'>DwC (CompletenessModelDwC)</a>
-</li><li>HISPID 5 in planning phase - <a href='CompletenessModelHISPID.md'>HISPID (CompletenessModelHISPID)</a></li></ul>
+<ul><li>Darwincore 2.6, with 2.7 being prototyped - <a href='CompletenessModelDwC'>DwC (CompletenessModelDwC)</a>
+</li><li>HISPID 5 in planning phase - <a href='CompletenessModelHISPID'>HISPID (CompletenessModelHISPID)</a></li></ul>
 
 The models generally don't cover their respective specifications entirely (<i>i.e.</i> don't reference all fields in the data standard). They can be considered a tool to aid in a deeper understanding of the source data, as well as the desired transformation standard.<br>
 <br>
@@ -14,7 +14,7 @@ The models generally don't cover their respective specifications entirely (<i>i.
 <h2>Quick start summary for a new completeness model ##
 
 ### New DwC completeness model ###
-_(Note: visit [CompletenessModelDwC](CompletenessModelDwC.md) for details...)_
+_(Note: visit [CompletenessModelDwC](CompletenessModelDwC) for details...)_
 
   1. open the master spreadsheet:
     * https://docs.google.com/spreadsheet/ccc?key=0AiNWJFdh4pHZdHJnQU01bXlDeUdaMkJ5Z1EwN01HaGc&hl=en_US#gid=0 _-or-_ http://goo.gl/XNehZ
@@ -41,7 +41,7 @@ The models manifest themselves as a google docs spreadsheet with the following p
 
 The _QualityRelationships_ sheet cross-references data-source information in the _Mapping_ sheet with two distinct, logical, groupings of terms from the data standard. It is designed to aid the user in better understanding their source-data and its mapping to the standard. It also includes value metadata and pointers to other related terms.
 
-The completeness tests are a series of logic that highlights potentially absent data by working through the mapping and relationship sheets...  see the _Implementation details_ section in the details document for [DwC (CompletenessModelDwC)](CompletenessModelDwC.md) or [HISPID (CompletenessModelHISPID)](CompletenessModelHISPID.md) for more info.
+The completeness tests are a series of logic that highlights potentially absent data by working through the mapping and relationship sheets...  see the _Implementation details_ section in the details document for [DwC (CompletenessModelDwC)](CompletenessModelDwC) or [HISPID (CompletenessModelHISPID)](CompletenessModelHISPID) for more info.
 
 
 ### Completeness test example ###
