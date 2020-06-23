@@ -1,1 +1,18 @@
-Catches things like rank values or values such as "UNKNOWN"
+
+The scientific name provided is not structured as a valid scientific name. 
+
+**Required fields**
+
+scientificName
+
+**Implications and caveats**
+
+May indicate an typographic error or a transposition error where data from another field has been read as the scientific name
+
+**Data  Custodian Recommendations**
+
+review scientific name provided
+
+**Code reference**
+
+https://github.com/AtlasOfLivingAustralia/biocache-store/blob/5c55b021d283026868924f4c3c88a3061ec06956/src/main/scala/au/org/ala/biocache/processor/ClassificationProcessor.scala#L105
