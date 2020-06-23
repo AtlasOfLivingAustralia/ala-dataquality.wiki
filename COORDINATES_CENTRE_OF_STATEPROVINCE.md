@@ -1,3 +1,18 @@
-The coordinates given are in the centre of the state, indicating they have be generated post collection event, erroneously by software.  MN - should be verified as being an issue (as opposed to genuine record in the centre of the state) by checking the uncertainty is large or the record is imprecise .
+The coordinates provided are in the centre of the state
 
-Donald notes: Is there a single standard value for which we can invoke the COORDINATES\_CENTRE\_OF\_STATEPROVINCE test?  Won’t different processes give different values for the centre?  Also, is there any way we can handle real records at that point, or do we treat it as a blind spot?
+**Required fields**
+
+stateProvince, coordinatePrecision, coordinateUncertaintyInMeters,decimalLatitude, decimalLongitude
+
+**Implications and caveats**
+
+* May indicate the use of a default value, data generalisation or coordinates generated from a location description of just the state or territory
+* The values used for centre of state are quite precise and the test will not detect coordinates that are not an exact match
+
+**Data  Custodian Recommendations**
+
+Review coordinates provided
+
+**Code reference**
+
+https://github.com/AtlasOfLivingAustralia/biocache-store/blob/dda875fa44eebadeaf5c9c380778cf3ac8ca2ae3/src/main/scala/au/org/ala/biocache/processor/LocationProcessor.scala#L178
