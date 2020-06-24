@@ -1,12 +1,14 @@
 Marine species reported in terrestrial area.
 
-A marine species detected in a terrestrial environment or a terrestrial species detected in a marine environment.  Expected species environment is determined by IRMNG (https://www.irmng.org/), the environment of the occurrence point location is determined based on it's coordinates against the cl1048 IBRA 7 regions (terrestrial) spatial layer or cl21 IMCRA 4 regions (marine) spatial layer
+A marine species detected in a terrestrial environment or a terrestrial species detected in a marine environment.  
 
 **Required fields**
 
 decimalLatitude, decimalLongitude, cl1048, cl21
 
 **Implications and caveats**
+
+Expected species environment is determined by IRMNG (https://www.irmng.org/), the environment of the occurrence point location is determined based on it's coordinates against the cl1048 IBRA 7 regions (terrestrial) spatial layer or cl21 IMCRA 4 regions (marine) spatial layer
 
 * May indicate an inaccurate identification or location 
 * Spatial uncertainty may move points over the marine/terrestrial boundary in coastal areas 
