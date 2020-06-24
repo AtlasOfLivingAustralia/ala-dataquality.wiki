@@ -1,0 +1,18 @@
+Coordinates are the exact centre of the country
+
+**Required fields**
+
+decimalLatitude, decimalLongitude
+
+**Implications and caveats**
+
+* May indicate the use of a default value, data  generalisation or coordinates generated from a location description of the country
+* The values used for centre of country are quite precise and the test will not detect coordinates out side those
+
+**Data  Custodian Recommendations**
+
+Review coordinates provided
+
+**Code reference**
+
+https://github.com/AtlasOfLivingAustralia/biocache-store/blob/dda875fa44eebadeaf5c9c380778cf3ac8ca2ae3/src/main/scala/au/org/ala/biocache/processor/LocationProcessor.scala#L185
