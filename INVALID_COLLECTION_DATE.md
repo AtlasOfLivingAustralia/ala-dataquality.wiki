@@ -6,7 +6,7 @@ eventDate
 
 **Implications and caveats**
 
-No processed event date will be available for the record, the as provided value will be available
+No processed event date will be available for the record, the raw provided value may be present
 
 **Data  Custodian Recommendations**
 
