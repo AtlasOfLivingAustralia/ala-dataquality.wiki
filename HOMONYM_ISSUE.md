@@ -1,4 +1,4 @@
-Name and classification supplied cant be used to choose between 2 homonyms
+Name and classification supplied can't be used to choose between 2 homonyms
 
 **Required fields**
 
@@ -6,7 +6,7 @@ scientificName, higher taxon fields
 
 **Implications and caveats**
 
-
+Verify the the scientifc name and taxonomy provided in the context of the record event and location information, consider providing additional higher taxonomy information and/or a dataset taxonomic scope
 
 **Data  Custodian Recommendations**
 
