@@ -1,4 +1,4 @@
-Coordinates given as 0,0
+Latitude and longitude provided are both zero
 
 **Required fields**
 
