@@ -6,7 +6,7 @@ eventDate, day, month
 
 **Implications and caveats**
 
-The event information is only accurate to the month, year or less
+The event information is only accurate to the month, year or a greater time period
 
 **Data  Custodian Recommendations**
 
