@@ -1,4 +1,4 @@
-The coordinates provided are in the centre of the state
+Coordinates are the exact centre of the state or territory
 
 **Required fields**
 
