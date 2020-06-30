@@ -1,4 +1,3 @@
-Name not in any known checklists (national or international)
 
 The scientific name provided does not match any of the names lists used by the ALA.  For a full explanation of the ALA name matching process see https://github.com/AtlasOfLivingAustralia/ala-name-matching
 
