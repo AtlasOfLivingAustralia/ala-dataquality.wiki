@@ -7,7 +7,7 @@ decimalLatitude, decimalLongitude
 **Implications and caveats**
 
 * May indicate the use of a default value, data  generalisation or coordinates generated from a location description of the country
-* The values used for centre of country are quite precise and the test will not detect coordinates out side those
+* The values used for centre of country are quite precise and the test will not detect coordinates that are not an exact match
 
 **Data  Custodian Recommendations**
 
