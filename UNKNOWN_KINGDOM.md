@@ -1,4 +1,4 @@
-Doesn't match a known kingdom e.g. Animalia, Plantae
+Kingdom provided doesn't match a known kingdom e.g. Animalia, Plantae
 
 **Required fields**
 
