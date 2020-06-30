@@ -10,7 +10,7 @@ Verify the the scientifc name and taxonomy provided in the context of the record
 
 **Data  Custodian Recommendations**
 
-Verify the the scientifc name and taxonomy provided
+Review the the scientifc name and taxonomy provided
 
 **Code reference**
 
