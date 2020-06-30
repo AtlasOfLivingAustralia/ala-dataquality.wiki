@@ -1,4 +1,4 @@
-Latitude and longitude have been transposed accidentally (typically bad database mapping)
+Latitude and longitude have been transposed
 
 **Required fields**
 
@@ -6,7 +6,8 @@ decimalLatitude, decimalLongitude
 
 **Implications and caveats**
 
-May indicate incorrect coordinates, typically bad data mapping or source data error
+* May indicate incorrect coordinates
+* Typically occurs with bad data mapping or source data error
 
 **Data  Custodian Recommendations**
 
