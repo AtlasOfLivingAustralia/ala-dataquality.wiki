@@ -1,5 +1,5 @@
 
-The scientific name provided is not structured as a valid scientific name. 
+The scientific name provided is not structured as a valid scientific name. Also catches rank values or values such as "UNKNOWN"
 
 **Required fields**
 
