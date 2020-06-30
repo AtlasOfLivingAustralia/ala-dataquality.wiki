@@ -1,5 +1,3 @@
-Marine species reported in terrestrial area.
-
 A marine species detected in a terrestrial environment or a terrestrial species detected in a marine environment.  
 
 **Required fields**
