@@ -1,4 +1,4 @@
-The collecting event date was given as pre-1600, in the future, or is otherwise invalid or unparseable.
+No date provided, invalid year, month or day provided, the collecting event date was given as pre 1600, in the future or is otherwise invalid or unparseable.
 
 **Required fields**
 
@@ -6,7 +6,7 @@ eventDate
 
 **Implications and caveats**
 
-No processed event date will be available for the record, the raw provided value may be present
+No searchable date information is available for the record
 
 **Data  Custodian Recommendations**
 
