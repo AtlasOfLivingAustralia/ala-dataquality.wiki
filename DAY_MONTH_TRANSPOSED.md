@@ -6,7 +6,7 @@ eventDate, day, month
 
 **Implications and caveats**
 
-Date may have been provided in MM/DD/YYYY format or other date fields may be swapped, raw value may be present
+Date may have been provided in MM/DD/YYYY format or other date fields may be swapped
 
 **Data  Custodian Recommendations**
 
