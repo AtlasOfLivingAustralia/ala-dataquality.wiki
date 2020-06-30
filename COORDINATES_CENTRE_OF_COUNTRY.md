@@ -2,7 +2,7 @@ Coordinates are the exact centre of the country
 
 **Required fields**
 
-decimalLatitude, decimalLongitude
+country, coordinatePrecision, CoordinateUncertaintyInMeters, decimalLatitude, decimalLongitude
 
 **Implications and caveats**
 
