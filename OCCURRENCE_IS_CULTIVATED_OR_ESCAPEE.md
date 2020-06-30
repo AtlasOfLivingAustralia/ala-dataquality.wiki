@@ -1,4 +1,4 @@
-The occurence is  cultivated or escaped from captivity.
+The occurrence is  cultivated or escaped from captivity.
 
 **Required fields**
 
