@@ -14,3 +14,4 @@ Provides information on whether a record is a suspected duplicate. Values are: "
 Values are: D, R, Not supplied (for no value)
 
 # Darwin Core field
+Not applicable
