@@ -11,7 +11,7 @@ A list of all assertions (user and system supplied) for a record resulting from 
 
 
 # ALA usage
-Values are:
+List of assertions used by the ALA:
 * Geodetic datum assumed WGS84
 * Coordinates converted to WGS84
 * Occurrence status assumed to be present
