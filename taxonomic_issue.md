@@ -1,8 +1,8 @@
 Short description
-
+Lists any taxonomic data quality issues detected
 
 Description
-
+Lists any taxonomic issues found in the record. These issues can range from homonyms that are unable to be differentiated through misapplied names and excluded species names.
 
 Relevant Standards
 
@@ -11,3 +11,5 @@ Expert vocabulary
 
 
 ALA usage
+Values are:
+noIssue; parentChildSynonym; matchedToMisappliedName; speciesPlural; homonym; misappliedName; questionSpecies; affinitySpecies; conferSpecies; excludedSpecies; genericError; associatedNameExcluded
