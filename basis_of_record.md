@@ -4,13 +4,11 @@ The basis of record e.g. Specimen, Observation http://rs.tdwg.org/dwc/terms/basi
 # Description
 What the record is of, e.g. this is a record a specimen or a human observation of an organism in the wild. This ranges from human observation, through machine observation, to preserved specimens and DNA analysis. The values used by the ALA include those identified in Darwin Core (http://rs.tdwg.org/dwc/terms/basisOfRecord) augemented by additional terms to describe DNA, sound based observation and nomenclatural checklists.
 
-# Link
-http://rs.tdwg.org/dwc/terms/basisOfRecord
+# Relevant Standards
+Darwin Core; basisOfRecord http://rs.tdwg.org/dwc/terms/basisOfRecord
 
 # Expert vocabulary
 PreservedSpecimen, FossilSpecimen, LivingSpecimen, MaterialSample, Event, HumanObservation, MachineObservation, Taxon, Occurrence
 
 # ALA usage
 EnvironmentalDNA, FossilSpecimen, GenomicDNA, HumanObservation, Image. LivingSpecimen, MachineObservation, MaterialSample, NomenclaturalChecklist, PreservedSpecimen, Sound, Not Supplied (for no value)
-
-# Darwin Core field
