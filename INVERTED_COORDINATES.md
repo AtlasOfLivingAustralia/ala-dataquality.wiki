@@ -1,18 +1,20 @@
 Latitude and longitude have been transposed
 
-**Required fields**
+# Required fields
 
 decimalLatitude, decimalLongitude
 
-**Implications and caveats**
+# Implications and caveats
+
+**Severity:** Warning
 
 * May indicate incorrect coordinates
 * Typically occurs with bad data mapping or source data error
 
-**Data  Custodian Recommendations**
+# Data  Custodian Recommendations
 
 review coordinates provided
 
-**Code reference**
+# Code reference
 
 https://github.com/AtlasOfLivingAustralia/biocache-store/blob/dda875fa44eebadeaf5c9c380778cf3ac8ca2ae3/src/main/scala/au/org/ala/biocache/processor/LocationProcessor.scala#L782
