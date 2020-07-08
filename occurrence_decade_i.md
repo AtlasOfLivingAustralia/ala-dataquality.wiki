@@ -12,3 +12,6 @@ Decades are defined as beginning on the first day of the year ending in a 0 and 
 
 # ALA usage
 Values range from 1630 - 2020 (ten year increments)
+
+# Technical description, provenance, code
+https://github.com/AtlasOfLivingAustralia/biocache-store/blob/17ceb58356b915303ad52c093c832fdd6a175899/src/main/scala/au/org/ala/biocache/index/IndexDAO.scala
