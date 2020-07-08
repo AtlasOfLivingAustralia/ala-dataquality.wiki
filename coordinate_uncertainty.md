@@ -11,3 +11,6 @@ http://rs.tdwg.org/dwc/terms/coordinateUncertaintyInMeters
 
 
 # ALA usage
+
+# Technical description, provenance, code
+https://github.com/AtlasOfLivingAustralia/biocache-store/blob/dda875fa44eebadeaf5c9c380778cf3ac8ca2ae3/src/main/scala/au/org/ala/biocache/processor/LocationProcessor.scala
