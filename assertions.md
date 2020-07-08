@@ -65,3 +65,6 @@ List of assertions used by the ALA:
 * Decimal latitude/longitude conversion failed
 * Day and month transposed
 * Not supplied
+
+# Technical description, provenance, code
+https://github.com/AtlasOfLivingAustralia/biocache-store/blob/5c55b021d283026868924f4c3c88a3061ec06956/src/main/scala/au/org/ala/biocache/vocab/AssertionCodes.scala
