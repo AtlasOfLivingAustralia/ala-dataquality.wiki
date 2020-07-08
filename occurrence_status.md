@@ -13,3 +13,6 @@ A statement about the presence or absence of a Taxon at a Location. For further 
 # ALA usage
 Values are:
 absent; common; present; rare; unknown; Not supplied (for no value)
+
+# Technical description, provenance, code
+https://github.com/AtlasOfLivingAustralia/biocache-store/blob/44e85fcde74da323ac47cd98b939cdfc2ebf658a/src/test/scala/au/org/ala/biocache/OccurrenceStatusTest.scala
