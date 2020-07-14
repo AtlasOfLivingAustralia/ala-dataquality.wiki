@@ -1,5 +1,5 @@
 # Short description
-The basis of record e.g. Specimen, Observation http://rs.tdwg.org/dwc/terms/basisOfRecord
+What this is a record of e.g. specimen, human observation, fossil.
 
 # Description
 What the record is of, e.g. this is a record a specimen or a human observation of an organism in the wild. This ranges from human observation, through machine observation, to preserved specimens and DNA analysis. The values used by the ALA include those identified in Darwin Core (http://rs.tdwg.org/dwc/terms/basisOfRecord) augemented by additional terms to describe DNA, sound based observation and nomenclatural checklists.
