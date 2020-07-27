@@ -6,7 +6,7 @@ The location is an outlier detected using reverse jack-knife algorithm against o
 
 The Reverse Jackknife method is described by Chapman A.D. 2005. Principles and Methods of Data Cleaning - Primary Species and Species-Occurrence Data,(http://www.gbif.org/orc/?doc_id=1262) who mentions that it has proved extremely reliable in automatically identifying suspect records, with a high proportion (around 90%) of those identified as being suspect, proving to be true errors. The algorithm is summarised on page 51 of the report, and is is based on a method described by Barnett and Lewis (1978).This field gives the number of layers the record has been flagged as an outlier against.
 
-See http://www.gbif.org/orc/?doc_id=1262 for more information
+See https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/DETECTED_OUTLIER_JACKKNIFE for more information
 
 
 # Relevant Standards
