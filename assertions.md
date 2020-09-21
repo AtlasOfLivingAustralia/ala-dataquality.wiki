@@ -1,4 +1,4 @@
-# Short description
+# Short Description
 A list of all assertions (user and system supplied) for a record resulting from data quality tests
 
 # Description
