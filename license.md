@@ -1,4 +1,4 @@
-# Short description
+# Short Description
 The license applying to a record.
 
 # Description
