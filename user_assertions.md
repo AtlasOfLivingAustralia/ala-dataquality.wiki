@@ -1,4 +1,4 @@
-# Short description
+# Short Description
 Lists the current state of any user assertions raised by ALA end users or data providers about an occurrence record.
 
 # Description
@@ -20,7 +20,7 @@ Code 50003 = Corrected
 Code 50004 = No assertions
 Code 50005 = Unconfirmed
 
-# Technical description,provenance, code
+# Technical description, provenance, code
 Code to meaning mapping is held in the messages.properties file
 https://github.com/AtlasOfLivingAustralia/biocache-service/blob/48e2eef7c8323f594206bed304789960beff1d9e/src/main/webapp/WEB-INF/messages.properties
 
