@@ -6,12 +6,12 @@ This field is used to identify possible duplicate records associated with this r
 
 The ALA uses the following working definition for duplicate records:
 
-_The principal occurrence is one preserved specimen, or observation of a taxon by a collector
-or observer at a date and location. The principle record will have the most precise rendering
-of these attributes.
+_The principal occurrence is one preserved specimen, or observation of a taxon by a collector_
+_or observer at a date and location. The principle record will have the most precise rendering_
+_of these attributes._
 
-Duplicate occurrences are additional specimens, preparations, observations or other related
-material, of the same taxon at the same date and location by the same collector or observer._ This should be in italics
+_Duplicate occurrences are additional specimens, preparations, observations or other related_
+_material, of the same taxon at the same date and location by the same collector or observer._
 
 Further information about the way the ALA identifies and references duplicates can be found at: https://drive.google.com/file/d/0B7rqu1P0r1N0N09VSm1Qbk5mMUk/view
 
