@@ -17,6 +17,7 @@ The following licenses are used at data resource level in the ALA and apply to a
 In addition, some datasets will have multiple different licenses that are applied at the record level within the dataset. These are most commonly found on images, and where a data provider to the ALA has aggregated data from multiple sources. These are identified with the condition "License at record level". Please refer to individual records to determine the conditions of use.
 
 Further information on Creative Commons licensing can be found here: https://creativecommons.org.au/learn/licences/
+
 Further information on public domain mark can be found here: https://creativecommons.org/share-your-work/public-domain/pdm/#:~:text=The%20Public%20Domain%20Mark%20operates,be%20freely%20used%20by%20others.
 
 # Relevant standards
