@@ -14,11 +14,11 @@ None.
 
 # ALA usage
 The following codes are used by the ALA:
-Code 50001 = Open issue
-Code 50002 = Verified
-Code 50003 = Corrected
-Code 50004 = No assertions
-Code 50005 = Unconfirmed
+* Code 50001 = Open issue
+* Code 50002 = Verified
+* Code 50003 = Corrected
+* Code 50004 = No assertions
+* Code 50005 = Unconfirmed
 
 # Technical description, provenance, code
 Code to meaning mapping is held in the messages.properties file
