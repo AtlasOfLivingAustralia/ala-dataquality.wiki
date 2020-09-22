@@ -11,8 +11,12 @@ Invalid year values, for example, a year in the future, will be flagged with a d
 In some cases occurrence records have been provided without a year value, these are populated with a year value of "Not Supplied".
 
 # Relevant standards
+The ALA year format is compliant with ISO 8601, in that it is a Gregorian calendar and the expected input is a 4 unit digit [YYYY]. The year value is the most minimal date accepted by the ALA as a valid input.
+
+For more information on ISO 8601 see: https://www.iso.org/iso-8601-date-and-time-format.html
 
 # Expert vocabulary
+Not applicable. The format for the year values are set out in the standard, rather than being an authoritative list.
 
 # ALA usage
 Year values range from the 1600s through to present day. Not all years have associated occurrence records. 
