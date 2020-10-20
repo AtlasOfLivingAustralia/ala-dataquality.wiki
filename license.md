@@ -1,5 +1,5 @@
 # Short Description
-The license applying to a record.
+The terms of use for a record.
 
 # Description
 Not all data in the ALA is available for all uses. The license conditions for use of data in the ALA are determined by the organisations and individuals that provide the data to the ALA. Please see the ALA terms and conditions for more information on providing and using data via the ALA: https://www.ala.org.au/terms-of-use/
