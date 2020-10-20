@@ -16,6 +16,7 @@ Provides information on whether a record is a suspected duplicate. Values are: "
 
 # ALA usage
 Values are: 
+
 D - Duplicate
 
 R - Representative record
