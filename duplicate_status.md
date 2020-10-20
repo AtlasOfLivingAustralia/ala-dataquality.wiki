@@ -17,8 +17,11 @@ Provides information on whether a record is a suspected duplicate. Values are: "
 # ALA usage
 Values are: 
 D - Duplicate
+
 R - Representative record
+
 Not supplied (for no value)
+
 
 # Technical description, provenance, code
 https://github.com/AtlasOfLivingAustralia/biocache-store/blob/651ecb50870dfeb15b2be91dfb6b3641d4166b7f/src/main/scala/au/org/ala/biocache/tool/DuplicationDetection.scala
