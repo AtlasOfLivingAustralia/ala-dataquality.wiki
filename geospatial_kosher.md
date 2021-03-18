@@ -2,13 +2,13 @@
 An indication of whether a record is spatially valid or not.
 
 # Description
-A single value statement on the spatial validity. Records that have failed 1 or more critical geospatial data quality tests have a value of false
+A single value statement on the spatial validity. Records that have failed 1 or more critical geospatial data quality tests have a value of `false`
 
 There's a list of tests. If the record fails any one of these, it's not considered to be spatially valid (geospatially kosher)
 
-**Geospatial issue.** If there is a user-annotated geospatial issue attached to the record, then the record fails. This status can change if the issue is resolved and removed. Example:"Geospatial issue"(note that not all examples actually find something in the ALA worth reporting)
+**Geospatial issue.** If there is a user-annotated geospatial issue attached to the record, then the record fails. This status can change if the issue is resolved and removed. Example: "Geospatial issue" (note that not all examples actually find something in the ALA worth reporting)
 
-**Taxonomic issue.** If there is a user-annotated taxonomic issue attached to the record, then the record fails. This test is included because users flag what may be a geospatial issue as a taxonomic issue, depending on what they see in the record. "This is a kangaroo in the middle of the ocean, well it can't be a kangaroo." 
+**Taxonomic issue.** If there is a user-annotated taxonomic issue attached to the record, then the record fails. This test is included because users flag that may be a geospatial issue, reported as a taxonomic issue, depending on what they see in the record. "This is a kangaroo in the middle of the ocean, well it can't be a kangaroo." 
 
 **Supplied coordinates are zero.** If both the supplied latitude and longitude are zero, the record fails.
 
