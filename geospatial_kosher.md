@@ -4,7 +4,7 @@ An indication of whether a record is spatially valid or not.
 # Description
 A single value statement on the spatial validity. Records that have failed 1 or more critical geospatial data quality tests have a value of `false`
 
-There's a list of tests. If the record fails any one of these, it's not considered to be spatially valid (geospatially kosher)
+The following tests are applied to each record. If it fails any one of these, it's not considered to be spatially valid (geospatially kosher will be `false`).
 
 **Geospatial issue.** If there is a user-annotated geospatial issue attached to the record, then the record fails. This status can change if the issue is resolved and removed. Example: "Geospatial issue" (note that not all examples actually find something in the ALA worth reporting)
 
