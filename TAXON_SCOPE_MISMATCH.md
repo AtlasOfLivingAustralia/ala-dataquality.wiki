@@ -27,3 +27,4 @@ Possible error in name matching but may just be an incidental sighting outside t
 review resource taxonomic scope and scientific name and taxonomy provided
 
 # Code reference
+[ALAOccurrenceIssue.TAXON_SCOPE_MISSMATCH](https://github.com/gbif/pipelines/blob/4c9c7427b382e975575ec4c9f3e17daed15ab982/livingatlas/pipelines/src/main/java/au/org/ala/pipelines/vocabulary/ALAOccurrenceIssue.java#L95)
