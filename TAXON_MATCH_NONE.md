@@ -29,5 +29,5 @@ Review scientific name provided and source names lists for currency. If the reco
 
 
 # Replaces
-nameNotRecognised
+https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/NAME_NOT_RECOGNISED
 
