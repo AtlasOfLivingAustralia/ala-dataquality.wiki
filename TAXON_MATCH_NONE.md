@@ -1,5 +1,7 @@
 Matching to the taxonomic backbone cannot be done because there was no match at all, or several matches with too little information to keep them apart (potentially homonyms).
 
+The scientific name provided does not match any of the names lists used by the ALA. For a full explanation of the ALA name matching process see https://github.com/AtlasOfLivingAustralia/ala-name-matching
+
 # Required fields
 * kingdom
 * phylum
@@ -17,9 +19,11 @@ Matching to the taxonomic backbone cannot be done because there was no match at 
 **Severity:** Warning
 
 * Records without a taxonomic match are unable to be placed in the ALA taxonomic hierarchy. They will only appear in searches that cover the entire database, or searches looking for records with this issue.
+* May indicate an incorrect scientific name or a scientific name not used in Australia.
+* The names lists used by the ALA are targeted to the Australian jurisdiction and may not be completely up to date with current taxonomic research and publication
 
 # Data Custodian Recommendations
-Review taxonomic information. If the record can't be matched a species level, consider matching to a higher taxon.
+Review scientific name provided and source names lists for currency. If the record can't be matched at a species level, consider matching to a higher taxon.
 
 # Code reference
 
