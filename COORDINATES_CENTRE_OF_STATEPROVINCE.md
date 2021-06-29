@@ -1,12 +1,11 @@
 Coordinates are the exact centre of the state or territory
 
 # Required fields
-
-•	stateProvince
-•	coordinatePrecision
-•	coordinateUncertaintyInMeters
-•	decimalLatitude
-•	decimalLongitude
+* stateProvince
+* coordinatePrecision
+* coordinateUncertaintyInMeters
+* decimalLatitude
+* decimalLongitude
 
 # Implications and caveats
 
