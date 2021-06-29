@@ -29,19 +29,40 @@ https://creativecommons.org.au/
 * CC-NC
 * CC-SA
 * CC-ND
-* PDM
+or
+* PDM (Public Domain Mark)
 
 # ALA usage
-* CC-BY
-* CC-NC
-* CC-SA
-* CC-ND
-* PDM
-* Custom
-* Other
-* Novalue
-* license at record level
+Values are: 
+* CC-BY 4.0 (Int) 
+* CC0 
+* CC-BY-NC 
+* CC-BY 
+* CC-BY 3.0 (Au) 
+* UNSPECIFIED 
+* CC-BY-NC 4.0 (Int) 
+* CC-BY-Int 
+* Creative Commons - license at record level 
+* CC-BY-NC-SA 4.0 (Int) 
+* CC-BY 3.0 (NZ) 
+* CC-BY-NC 3.0 (Aus) 
+* CC-BY-SA 4.0 (Int) 
+* Other 
+* CC-BY-NC-ND 4.0 (Int) 
+* CC-BY 4.0 (Au) 
+* CC-BY 3.0 (Int) 
+* CC-BY-SA 3.0 (Int) 
+* CC-BY-NC 3.0 (Au) 
+* CC BY-NC-Int 
+* CC-BY-ND 4.0 (Int) 
+* PDM 
+* Custom 
+* CC-BY-NC-Int 
+* CC-BY-NC 2.5 (Int) 
+* CC BY 
+* CC-BY-NC-Aus 
+* CC-BY-Aus 
 
 # Technical description, provenance, code
 
-https://github.com/AtlasOfLivingAustralia/biocache-store/blob/2bed497d30c2ea2d5240724736df0f35bd7cd36e/src/main/scala/au/org/ala/biocache/processor/AttributionProcessor.scala
+**Superseded - this infrastructure is no longer in use in the ALA** - https://github.com/AtlasOfLivingAustralia/biocache-store/blob/2bed497d30c2ea2d5240724736df0f35bd7cd36e/src/main/scala/au/org/ala/biocache/processor/AttributionProcessor.scala
