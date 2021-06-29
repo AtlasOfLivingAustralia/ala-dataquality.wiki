@@ -1,3 +1,5 @@
+**Superseded - replaced by https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/TAXON_SCOPE_MISMATCH**
+
 The scientific name provided in the record does not match the expected taxonomic scope of the resource e.g. Mammal records attributed to bird watch group
 
 # Required fields
