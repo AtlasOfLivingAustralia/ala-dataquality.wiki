@@ -1,3 +1,5 @@
+**Superseded - replaced by https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/occurrenceStatus**
+
 # Short description
 A statement about the presence or absence of a Taxon at a Location.
 
