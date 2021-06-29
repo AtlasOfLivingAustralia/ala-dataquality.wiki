@@ -1,3 +1,5 @@
+**Superseded - replaced by https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/PRESUMED_SWAPPED_COORDINATES**
+
 Latitude and longitude have been transposed
 
 # Required fields
