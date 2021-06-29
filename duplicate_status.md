@@ -1,3 +1,5 @@
+**Superseded - replaced by https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/duplicateStatus**
+
 # Short description
 Identifies suspected duplicates (D), and what appears to be the best representation of suspected duplicate records (R)
 
