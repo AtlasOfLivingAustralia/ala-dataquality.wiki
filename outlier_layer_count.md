@@ -1,3 +1,5 @@
+Superseded - https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/outlierLayerCount
+
 # Short description
 The number of environmental spatial layers for which this record has been identified as an outlier by the Reverse Jackknife method
 
