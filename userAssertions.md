@@ -38,6 +38,8 @@ Values are:
   
 
 # Technical description, provenance, code  
+Code to meaning mapping is held in the messages.properties file
+https://github.com/AtlasOfLivingAustralia/biocache-service/blob/48e2eef7c8323f594206bed304789960beff1d9e/src/main/webapp/WEB-INF/messages.properties
 
 # Replaces
 https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/user_assertions
