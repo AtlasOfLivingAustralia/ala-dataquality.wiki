@@ -1,3 +1,6 @@
+**Superseded - replaced by https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/isDuplicateOf**
+
+
 # Short description
 This field is used to identify possible duplicate records associated with this record. The ALA attempts to find the most complete record in a set of duplicates and identifies it as the principal occurrence or representative record.
 
