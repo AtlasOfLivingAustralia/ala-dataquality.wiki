@@ -1,3 +1,5 @@
+**Superseded - replaced by https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/taxonomicIssue**
+
 # Short description
 Lists any taxonomic data quality issues detected
 
