@@ -4,9 +4,9 @@ Lists the current state of any user assertions raised by ALA end users or data p
 
 # Description  
 
-* Lists the current state of any user assertions raised by ALA end users or data providers about an occurrence record. 
+Lists the current state of any user assertions raised by ALA end users or data providers about an occurrence record. 
 
-* User assertions are stored as codes. See "ALA usage" below for interpretation of codes. 
+User assertions are stored as codes. See "ALA usage" below for interpretation of codes. 
   
 
 # Required fields  
