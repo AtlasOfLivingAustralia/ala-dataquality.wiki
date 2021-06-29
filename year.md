@@ -23,4 +23,4 @@ Year values range from the 1600s through to present day. Not all years have asso
 Where a year has not been provided, the occurrence record year value is populated with "Not Supplied".
 # Technical description, provenance, code
 
-https://github.com/AtlasOfLivingAustralia/biocache-store/blob/2bed497d30c2ea2d5240724736df0f35bd7cd36e/src/main/scala/au/org/ala/biocache/processor/EventProcessor.scala
+**Superseded - this infrastructure is no longer in use by the ALA - **https://github.com/AtlasOfLivingAustralia/biocache-store/blob/2bed497d30c2ea2d5240724736df0f35bd7cd36e/src/main/scala/au/org/ala/biocache/processor/EventProcessor.scala
