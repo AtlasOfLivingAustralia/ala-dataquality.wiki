@@ -19,7 +19,7 @@ See https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/DETECTED_OUTL
 
 
 # Technical description, provenance, code
-https://github.com/AtlasOfLivingAustralia/biocache-store/blob/261291dffe2ea1694ae0ef29ca63f2a4e3461ae2/src/main/scala/au/org/ala/biocache/outliers/ReverseJacknifeProcessor.scala
+
 
 # Replaces
 https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/outlier_layer_count
