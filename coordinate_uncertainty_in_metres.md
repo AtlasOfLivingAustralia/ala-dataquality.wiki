@@ -31,3 +31,6 @@ http://rs.tdwg.org/dwc/terms/coordinateUncertaintyInMeters
   
 
 # Technical description, provenance, code  
+
+# Replaces
+https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/coordinate_uncertainty
