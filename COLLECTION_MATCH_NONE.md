@@ -14,6 +14,6 @@ If the collection has been previously registered with the ALA, ensure the correc
 
 # Code reference
 
-Replaces
-unrecognisedCollectionCode
+# Replaces
+https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/UNRECOGNISED_COLLECTIONCODE
 
