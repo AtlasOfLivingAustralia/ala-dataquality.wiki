@@ -18,3 +18,4 @@ Review elevation value given. Convert to metres.
 # Replaces
 altitudeInFeet
 ALTITUDE_IN_FEET
+https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/ALTITUDE_IN_FEET
