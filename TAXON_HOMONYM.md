@@ -30,4 +30,5 @@ Verify the the scientific name and taxonomy provided in the context of the recor
 # Code reference
 
 # Replaces
-https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/HOMONYM_ISSUE
+* https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/HOMONYM_ISSUE
+* https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/AMBIGUOUS_NAME
