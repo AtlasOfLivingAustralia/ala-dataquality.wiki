@@ -1,3 +1,5 @@
+**Suggestion**
+
 "There could be a suite of test based on the example at right (from Australian Museum):
 Our entomology staff have been reviewing georeference information in EMu. They found that the Lat Long was wrong for K244722 The following info was identified by the ento staff member: “irn 1061424 has Australia, New South Wales, Blackheath Creek (32° 09' 25"" S, 149° 16' 05"" E)
 There are two lat/long possibilities:
