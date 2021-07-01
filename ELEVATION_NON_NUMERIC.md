@@ -14,4 +14,5 @@ Review elevation value given. Provide a numeric value.
 # Code reference
 
 # Replaces
-https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/ALTITUDE_NON_NUMERIC
+* https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/ALTITUDE_NON_NUMERIC
+* https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/BADLY_FORMED_ALTITUDE
