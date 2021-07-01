@@ -1,3 +1,5 @@
+**Deprecated June 2021**
+
 A marine species detected in a terrestrial environment or a terrestrial species detected in a marine environment.  
 
 # Required fields
