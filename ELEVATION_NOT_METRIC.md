@@ -17,3 +17,4 @@ Review elevation value given. Convert to metres.
 
 # Replaces
 altitudeInFeet
+ALTITUDE_IN_FEET
