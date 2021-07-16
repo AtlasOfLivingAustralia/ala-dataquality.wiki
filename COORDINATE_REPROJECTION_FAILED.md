@@ -17,6 +17,6 @@ Review geodetic datum information provided.
 
 
 # Replaces
-decimalLatLongConversionFailed
+https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/DECIMAL_LAT_LONG_CONVERSION_FAILED
 
 
