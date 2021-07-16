@@ -13,5 +13,3 @@ Review depth values. Values should be a numeric in metres.
 
 # Code reference
 
-# Replaces
-depthNonNumeric
