@@ -19,4 +19,4 @@ Review coordinates provided.
 # Code reference
 
 # Replaces
-coordinatesOutOfRange
+https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/COORDINATES_OUT_OF_RANGE
