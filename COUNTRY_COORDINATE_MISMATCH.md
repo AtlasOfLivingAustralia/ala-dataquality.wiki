@@ -1,10 +1,11 @@
 # Description
 The interpreted occurrence coordinates fall outside of the indicated country. 
-Required fields
-•	dwc:countryCode
-•	dwc:country
-•	dwc:decimalLatitude
-•	dwc:decimalLongitude
+
+# Required fields
+* dwc:countryCode
+* dwc:country
+* dwc:decimalLatitude
+* dwc:decimalLongitude
 
 # Implications and caveats
 **Severity: Warning**
@@ -13,7 +14,8 @@ Required fields
 
 # Data Custodian Recommendations
 Check country name, country code and coordinates supplied.
-Code reference
+
+# Code reference
 
 # Replaces
 countryCoordinateMismatch
