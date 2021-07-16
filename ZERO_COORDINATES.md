@@ -6,7 +6,7 @@ Latitude and longitude provided are both zero
 
 decimalLatitude, decimalLongitude
 
-Implications and caveats
+# Implications and caveats
 
 **Severity:** Error
 
