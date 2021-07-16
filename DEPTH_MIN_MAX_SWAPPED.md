@@ -15,5 +15,5 @@ Review values given for depth.
 # Code reference
 
 # Replaces
-minMaxDepthReversed
+https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/MIN_MAX_DEPTH_REVERSED
 
