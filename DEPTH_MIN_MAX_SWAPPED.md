@@ -1,0 +1,19 @@
+# Description
+The values for minimum and maximum depth appear to the swapped. 
+
+Required fields
+* dwc:minimumDepthInMeters
+* dwc:maximumDepthInMeters
+
+# Implications and caveats
+**Severity: Warning**
+* May indicate incorrect mapping when ingesting data.
+
+# Data Custodian Recommendations
+Review values given for depth.
+
+# Code reference
+
+# Replaces
+minMaxDepthReversed
+
