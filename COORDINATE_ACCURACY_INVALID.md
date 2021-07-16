@@ -1,3 +1,6 @@
+**DEPRECATED - This data quality assertion (issue) has been removed.**
+
+
 # Description
 
 # Required fields
