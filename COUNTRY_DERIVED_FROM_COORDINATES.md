@@ -17,5 +17,5 @@ Review country and country code supplied.
 
 # Code reference
 
-Replaces
-countryInferredFromCoordinates
+# Replaces
+https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/COUNTRY_INFERRED_FROM_COORDINATES
