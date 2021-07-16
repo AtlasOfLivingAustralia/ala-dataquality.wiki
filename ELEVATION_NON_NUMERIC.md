@@ -2,8 +2,8 @@
 The values for minimum and maximum elevation are non-numeric values and cannot be interpreted.
 
 # Required fields
-dwc:minimumElevationInMeters
-dwc:maximumElevationInMeters
+* dwc:minimumElevationInMeters
+* dwc:maximumElevationInMeters
 
 # Implications and caveats
 **Severity: Warning**
