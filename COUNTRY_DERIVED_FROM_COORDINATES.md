@@ -1,0 +1,21 @@
+# Description
+If the country and country code are not supplied or cannot be matched to known values, data interpretation derives their content from the decimal coordinates through a lookup service. 
+
+Lookup service used can be found here: https://github.com/gbif/geocode
+
+# Required fields
+* dwc:countryCode
+* dwc:country
+* dwc:decimalLatitude
+* dwc:decimalLongitude
+
+# Implications and caveats
+**Severity: Warning**
+
+# Data Custodian Recommendations
+Review country and country code supplied.
+
+# Code reference
+
+Replaces
+countryInferredFromCoordinates
