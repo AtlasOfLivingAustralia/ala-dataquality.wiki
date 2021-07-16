@@ -15,7 +15,7 @@ Review depth information. Convert to metres if using another unit of measurement
 # Code reference
 
 # Replaces
-depthInFeet
+https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/DEPTH_IN_FEET
 
 
 
