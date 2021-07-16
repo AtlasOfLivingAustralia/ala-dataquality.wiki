@@ -1,4 +1,4 @@
-**Deprecated June 2021**
+**DEPRECATED June 2021 - This data quality assertion (issue) has been removed**
 
 A marine species detected in a terrestrial environment or a terrestrial species detected in a marine environment.  
 
