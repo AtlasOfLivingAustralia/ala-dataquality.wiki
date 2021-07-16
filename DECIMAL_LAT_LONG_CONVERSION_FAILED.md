@@ -1,3 +1,5 @@
+**Superseded - replaced by https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/COORDINATE_REPROJECTION_FAILED**
+
 Conversion of provided decimal latitude and longitude to WGS84 failed
 
 # Required fields
