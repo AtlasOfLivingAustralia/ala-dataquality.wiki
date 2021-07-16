@@ -1,0 +1,16 @@
+# Description
+Indicates an invalid or very unlikely coordinate precision. The value is not a decimal number as expected, or it has an unusually low or high for a margin of uncertainty. 
+
+# Required fields
+dwc:coordinatePrecision
+
+# Implications and caveats
+**Severity: Warning**
+* Coordinate precision refers to the number of decimal places used when supplying location coordinates. This used to compare the number of decimal places supplied in coordinates with those expected. 
+* This article helps to explain the various levels of accuracy for different numbers of decimal coordinates.
+* Coordinate precision information should be provided as a decimal number.
+
+# Data Custodian Recommendations
+Review the value given to ensure it refers to the number of decimal places used in the coordinates supplied.
+
+# Code reference
