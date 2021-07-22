@@ -1,3 +1,5 @@
+**Deprecated - removed June 2021**
+
 The attempt to generate decimal coordinates from a grid reference (Easting, Northing and Zone) was not successful
 
 # Required fields
