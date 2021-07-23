@@ -11,7 +11,7 @@ The values for minimum and maximum depth are negative or higher than 11000 (Mari
 
 
 # Data Custodian Recommendations
-Review depth supplied depth information.
+Review supplied depth information.
 
 # Code reference
 
