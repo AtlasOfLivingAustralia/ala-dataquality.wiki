@@ -14,6 +14,5 @@ Review values given for elevation.
 
 # Code reference
 
-# Replaces
-https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/MIN_MAX_ELEVATION_REVERSED
+
 
