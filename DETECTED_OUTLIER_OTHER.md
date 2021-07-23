@@ -6,7 +6,7 @@ Outlier information is supported in the fields:
 
 These fields are available in the facet filtering. See this article for information on facet filtering: https://support.ala.org.au/en/support/solutions/articles/6000249564-how-to-use-facets-to-filter-ala-data 
 
-
+---
 
 A number of methods for **detecting spatial outliers** have been investigated with preliminary results presented in this <a href='https://docs.google.com/open?id=0B7rqu1P0r1N0NGVhZmVhMjItZmZmOS00YmJjLWJjZGQtY2Y0ZjczZmUzZTZl'>paper</a>**.**
 
