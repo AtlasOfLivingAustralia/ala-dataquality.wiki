@@ -5,6 +5,8 @@ Outlier information is supported in the fields:
 * outlierLayerCount - the record is identified as an outlier in this number of layers
 
 These fields are available in the facet filtering. See this article for information on facet filtering: https://support.ala.org.au/en/support/solutions/articles/6000249564-how-to-use-facets-to-filter-ala-data 
+
+
 ---
 
 |Name|DETECTED\_OUTLIER\_GEOGRAPHIC|
