@@ -1,9 +1,10 @@
 **This assertion (issue) is not supported in ALA pipelines processing, June 2021**
-**Outlier information is supported in the fields:**
-*** outlierLayer - identifying a record as an outlier for a layer**
-*** outlierLayerCount - the record is identified as an outlier in this number of layers**
 
-**These fields are available in the facet filtering. See this article for information on facet filtering: https://support.ala.org.au/en/support/solutions/articles/6000249564-how-to-use-facets-to-filter-ala-data **
+Outlier information is supported in the fields:
+* outlierLayer - identifying a record as an outlier for a layer
+* outlierLayerCount - the record is identified as an outlier in this number of layers
+
+These fields are available in the facet filtering. See this article for information on facet filtering: https://support.ala.org.au/en/support/solutions/articles/6000249564-how-to-use-facets-to-filter-ala-data 
 ---
 
 |Name|DETECTED\_OUTLIER\_GEOGRAPHIC|
