@@ -1,1 +1,22 @@
-May indicate the date is only known or recorded to the Century.  Flag if there is no precision data. datePrecision is not a curent DwC fields
+
+
+# Description
+May indicate the date is only known or recorded to the Century.  Flag if there is no date precision data. 
+
+# Required fields
+* eventDate
+* datePrecision
+
+# Implications and caveats
+**Severity: Warning**
+
+In some datasets the closest estimated date for an occurrence may be the century. Where a date has been entered as the first of January and the year ends with 00 (e.g. 1800 or 1900), we check whether a date precision value (e.g. day, month, year etc.) has been given. If no date precision is supplied, the record will be flagged.
+
+
+# Data Custodian Recommendations
+Check dates and if possible supply a date precision.
+
+# Code reference
+
+
+
