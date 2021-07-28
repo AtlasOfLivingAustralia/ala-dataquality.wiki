@@ -1,1 +1,21 @@
 May indicate the date is only known or recorded to the Year.  Flag if there is no precision data.  datePrecision is not a curent DwC field
+
+# Description
+Date supplied gives the month value as January or 1.
+
+# Required fields
+* eventDate
+* datePrecision
+
+# Implications and caveats
+**Severity: Warning**
+May indicate the date is only known or recorded to the year.  Will be flagged if there is no precision data. 
+
+
+# Data Custodian Recommendations
+Check whether other records in the dataset provided from the same source have multiple month values or just the one.
+
+# Code reference
+
+# Replaces
+
