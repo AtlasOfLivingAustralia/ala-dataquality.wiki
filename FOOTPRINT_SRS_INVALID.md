@@ -6,6 +6,7 @@ The Footprint Spatial Reference System given could not be interpreted. It may no
 
 # Implications and caveats
 **Severity: Warning**
+
 FootprintSRS is used to supply a Well-Known Text (WKT) representation of the Spatial Reference System (SRS) for the footprintWKT of the Location. Do not use this term to describe the SRS of the decimalLatitude and decimalLongitude, even if it is the same as for the footprintWKT - use the geodeticDatum instead.
 
 A spatial reference system (SRS) or coordinate reference system (CRS) is a coordinate-based local, regional or global system used to locate geographical entities. A SRS commonly defines a specific map projection, as well as transformations between different SRS.
