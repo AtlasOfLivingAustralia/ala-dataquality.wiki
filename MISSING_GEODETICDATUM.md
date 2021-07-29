@@ -1,5 +1,22 @@
-geodeticDatum not supplied for coordinates. Recognised values include:
+# Description
+GeodeticDatum not supplied for coordinates. 
 
-  * WGS84
-  * AGD66
-  * GDA94
+Recognised values include:
+* WGS84
+* AGD66
+* GDA94
+
+# Required fields
+dwc: geodeticDatum
+
+# Implications and caveats
+**Severity: Warning**
+If the geodetic datum is missing or unreadable, but coordinates are supplied, the ALA will assume the geodetic datum is WGS84.
+
+This may mean occurrence records are not given the correct location.
+
+
+# Data Custodian Recommendations
+Review geodetic information and supply if possible. Review location of occurrence and where coordinates would position the occurrence using different geodetic datum information.
+
+# Code reference
