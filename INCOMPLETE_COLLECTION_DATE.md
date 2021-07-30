@@ -1,3 +1,5 @@
+**Deprecated - Removed June 2021 **
+
 The supplied collection date is missing a day and/or month component
 
 # Required fields
