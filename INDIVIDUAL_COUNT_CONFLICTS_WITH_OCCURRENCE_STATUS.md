@@ -1,0 +1,21 @@
+# Description
+When the values for individual count and occurrence status are compared, there is a conflict.
+
+# Required fields
+* individualCount
+* occurrenceStatus
+
+These fields are not in the Darwin Core standard.
+
+# Implications and caveats
+**Severity: Warning**
+
+Where the occurrence status is "Present", the individual count must be greater than 0.
+Where the occurrence status is "Absent", the individual count must equal 0.
+
+May indicate a field mapping error.
+
+# Data Custodian Recommendations
+Review information supplied for individual count and occurrenceStatus.
+
+# Code reference
