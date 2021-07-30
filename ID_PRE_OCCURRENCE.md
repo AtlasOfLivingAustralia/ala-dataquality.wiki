@@ -1,4 +1,3 @@
-
 # Description
 Identification predates the occurrence.
 
@@ -8,6 +7,7 @@ Identification predates the occurrence.
 
 # Implications and caveats
 **Severity: Warning**
+
 To be correct, the organism would need to be identified prior to being observed.
 
 May indicate incorrect field mapping or date format.
