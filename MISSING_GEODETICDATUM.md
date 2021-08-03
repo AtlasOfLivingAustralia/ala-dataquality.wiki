@@ -1,5 +1,5 @@
 # Description
-GeodeticDatum not supplied for coordinates. 
+GeodeticDatum is not supplied for the coordinates. 
 
 Recognised values include:
 * WGS84
@@ -11,6 +11,7 @@ dwc: geodeticDatum
 
 # Implications and caveats
 **Severity: Warning**
+
 If the geodetic datum is missing or unreadable, but coordinates are supplied, the ALA will assume the geodetic datum is WGS84.
 
 This may mean occurrence records are not given the correct location.
