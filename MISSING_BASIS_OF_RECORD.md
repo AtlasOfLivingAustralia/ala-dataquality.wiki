@@ -1,3 +1,5 @@
+**Deprecated - Removed June 2021**
+
 Basis of record not supplied with the record. Example values include:
 
   * HumanObservation
