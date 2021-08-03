@@ -17,5 +17,5 @@ Where an incomplete or ambiguous date has been given RECORDED_DATE_INVALID is us
 Review date information and supply if known.
 
 # Code reference
-* https://github.com/gbif/pipelines/blob/2f7ea85299fe04dcbbae53cdf845f84daeb61f78/li[…]a/au/org/ala/pipelines/interpreters/ALATemporalInterpreter.java
-* https://github.com/gbif/pipelines/blob/3a727f38776d49156dcdbb35ee680c51cc151908/sd[…]va/org/gbif/pipelines/core/parsers/temporal/TemporalParser.java
+* https://github.com/search?q=repo%3Agbif%2Fpipelines+MISSING_COLLECTION_DATE+in%3Afile&type=Code
+* https://github.com/search?q=repo%3Agbif%2Fpipelines+RECORDED_DATE_INVALID+in%3Afile&type=Code
