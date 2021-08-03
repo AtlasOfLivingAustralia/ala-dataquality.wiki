@@ -1,1 +1,20 @@
-GeoreferenceProtocol not supplied with the record
+
+
+# Description
+The georeference protocol used to provide location information was not supplied with the record.
+
+# Required fields
+* dwc:georeferenceProtocol
+
+# Implications and caveats
+**Severity: Warning**
+
+The georeference protocol provides a description or reference to the methods used to determine the spatial footprint, coordinates, and uncertainties.
+
+This makes it clear to the ALA and users of the record how location information should be interpreted.
+
+
+# Data Custodian Recommendations
+If the georeference protocol is known, please supply it.
+
+# Code reference
