@@ -1,1 +1,19 @@
-GeoreferenceVerificationStatus not supplied with the record
+
+
+# Description
+The georeference verification status was not supplied with the record.
+
+# Required fields
+* dwc:georeferenceVerificationStatus
+
+# Implications and caveats
+**Severity: Warning**
+
+The georeference verification status is a categorical description of the extent to which the georeference has been verified to represent the best possible spatial description for the Location of the Occurrence.
+
+Darwin core suggests using a controlled vocabulary, see https://dwc.tdwg.org/terms/#dwc:georeferenceVerificationStatus
+
+# Data Custodian Recommendations
+If a georeference verification status is known, please supply it.
+
+# Code reference
