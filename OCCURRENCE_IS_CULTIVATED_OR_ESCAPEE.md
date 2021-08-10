@@ -1,3 +1,5 @@
+**Deprecated - removed June 2021**
+
 The occurrence is  cultivated or escaped from captivity.
 
 # Required fields
