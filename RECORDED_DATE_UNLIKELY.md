@@ -10,7 +10,7 @@ The recording date is highly unlikely, falling either into the future or represe
 # Implications and caveats
 **Severity: Warning**
 
-May indicate a transposition error.
+May indicate a date formatting error.
 
 # Data Custodian Recommendations
 Review date information provided.
