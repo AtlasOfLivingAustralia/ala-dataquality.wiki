@@ -13,18 +13,15 @@ The recording date given cannot be interpreted because is invalid.
 **Severity: Warning**
 
 Date formats supported by ALA pipelines
-Other date formats
-Biocache supports
-
 Related to the issue: #140
 
-Formats	GBIF	ALA pipelines
-"2011-09-13 09:29:08"	+	
-"2009-02-20T08:40:01Z",	+	
-"2009-02-20T08:40Z",	+	
-"2002-03-10T00:00:00.0"	+	
-"2002-03-10 00:00:00.0"	+		
-"1978-December-01"+	+	
+Formats	Biocache	GBIF	ALA pipelines
+"2011-09-13 09:29:08"	+	+	
+"2009-02-20T08:40:01Z",	+	+	
+"2009-02-20T08:40Z",	+	+	
+"2002-03-10T00:00:00.0"	+	+	
+"2002-03-10 00:00:00.0",	+		
+"1978-December-01",	+	+	
 "2018-09-19T08:50+1000",	+	+	
 "2013-11-06T19:59:14.961+1000",	+	+	
 "2013-11-06T19:59:14.961",	+	+	
@@ -47,7 +44,9 @@ Formats	GBIF	ALA pipelines
 "1978/91",	+		
 "Aug-2005",	+		
 "05-02-1978 & 06-03-1979",	+	-	+
-"05-02-1978 to 06-03-1979"	+	-	+
+"05-02-1978 to 06-03-1979",	+	-	+
+
+
 
 May indicate a transposition error.
 
