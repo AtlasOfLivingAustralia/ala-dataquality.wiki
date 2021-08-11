@@ -1,11 +1,13 @@
 # Description
-The sensitivity report was not provided by the sensitive species service, or it was unable to load.
+The sensitivity rules for the record taxon and location were not able to be loaded.
 
 # Required fields
 
 
 # Implications and caveats
 **Severity: Warning**
+
+This could be because the sensitive data service was not available at the time the record was ingested.
 
 Sensitivity information may not be able to be interpreted for the record. This may mean the record is not obscured correctly.
 
