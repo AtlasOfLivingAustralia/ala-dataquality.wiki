@@ -21,6 +21,8 @@ An exact match based on supplied scientific name was not possible, the default i
 # Implications and caveats
 **Severity: Warning**
 
+In addition to the scientific name field, the other fields listed above will be used to provide a possible taxon match.
+
 Indicates this record is not definitively identified.
 
 # Data Custodian Recommendations
