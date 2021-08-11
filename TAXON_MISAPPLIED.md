@@ -1,7 +1,7 @@
 # Description
-The name applied to a specimen occurrence and published with that name has subsequently been recognised as misapplied.  
+A specimen occurrence published with that name has subsequently been recognised as having the name misapplied.  
 
-This happens if the occurrence is associated with a specimen that is examined at a later point and found to not be the taxon identified. The name may be misapplied through: 
+This happens if the occurrence is associated with a specimen examined at a later point and found to not be the taxon identified. The name may be misapplied through: 
 * incorrect identification 
 * incorrect spelling of the correct identification 
 
