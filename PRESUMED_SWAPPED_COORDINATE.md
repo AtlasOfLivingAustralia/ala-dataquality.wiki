@@ -6,7 +6,8 @@ Coordinates seem to be swapped when testing against the interpreted country.
 * dwc:country
 
 # Implications and caveats
-Severity: Warning
+**Severity: Warning**
+
 * May indicate incorrect coordinates
 * Typically occurs with bad data mapping or source data error
 
