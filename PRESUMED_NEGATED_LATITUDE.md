@@ -1,1 +1,19 @@
-Record appears to be referencing a location in the wrong hemisphere
+
+# Description
+The supplied latitude value places the coordinates outside of the indicated country. Negating the latitude value would result in a country match.
+
+# Required fields
+dwc:decimalLatitude
+dwc:country
+dwc:countryCode
+
+# Implications and caveats
+**Severity: Warning**
+
+May indicate a transcription or typographic error when entering coordinates.
+
+
+# Data Custodian Recommendations
+Review latitude coordinate supplied.
+
+# Code reference
