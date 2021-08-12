@@ -1,6 +1,6 @@
 
 # Description
-The supplied name contains a species plural marker and cannot be accurately matched onto a single species
+The supplied name contains a species plural marker and cannot be accurately matched onto a single species.
 
 # Required fields
 * dwc:kingdom
@@ -22,10 +22,13 @@ The supplied name contains a species plural marker and cannot be accurately matc
 # Implications and caveats
 **Severity: Warning**
 
+The species plural marker spp. is commonly used to indicate that there's either more than one specimen, or more than one species, in an occurrence. 
+
+Preferred usage would be to match the occurrence record to a higher level taxon where a direct match can be made (e.g. Genus) and give an individual count value for the number of specimens.
 
 
 # Data Custodian Recommendations
-
+Review taxonomy to see if a higher level match can be made.
 
 
 # Code reference
