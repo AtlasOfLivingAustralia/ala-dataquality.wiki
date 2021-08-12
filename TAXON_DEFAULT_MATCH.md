@@ -1,5 +1,5 @@
 # Description
-An exact match based on supplied scientific name was not possible, the default information provided with the dataset was used to make a match. 
+An exact match based on supplied scientific name was not possible, the occurrence record was matched to a default value supplied by higher-order elements.
 
 # Required fields
 * dwc:kingdom
