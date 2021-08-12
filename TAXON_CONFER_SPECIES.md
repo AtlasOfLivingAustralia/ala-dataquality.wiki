@@ -1,9 +1,9 @@
 # Description
-Definitive identification is not possible as the specimen is hard to identify due to practical issues, for example poor preparation. Specimen is in the specified genus, the species is suggested but cannot be confirmed. 
+_confer_ abbreviated to _cf._, _cfr._, _conf._ or _sp. cf._ supplied as a qualifier in the species name.
+ 
+Definitive identification has not been made. This may be due to practical issues, for example damage to parts of the specimen, or may be that most of the diagnostic characters align to a known species but some characters are unclear. Further examination and reference to the literature is required. Specimen is in the specified genus, the species is suggested but cannot be confirmed. 
 
 Confer species may also be used to express a possible identification, or significant resemblance to a taxon. 
-
-Record has been supplied with cf. in the name. 
 
 # Required fields
 * dwc:genus
@@ -19,6 +19,6 @@ Record has been supplied with cf. in the name.
 Indicates this record is not definitively identified.
 
 # Data Custodian Recommendations
-Review specimen to see if this occurrence can be definitively identified.
+Update identification if, and when, the identification can be confirmed by further examination of the specimen and comparison to other examples of the species. 
 
 # Code reference
