@@ -1,7 +1,7 @@
 # Description
 Resemblance to another taxon suggesting a common descent, phylogenetic relationship, or type. 
 
-Record has been supplied with af. in the name.
+Record has been supplied with af. or aff. in the name.
 
 
 # Required fields
