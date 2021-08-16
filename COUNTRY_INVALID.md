@@ -3,6 +3,7 @@ The country or countryCode given is either unparseable or cannot be matched to t
 
 # Required fields
 * dwc:country
+* dwc:countryCode
 
 # Implications and caveats
 **Severity: Warning**
