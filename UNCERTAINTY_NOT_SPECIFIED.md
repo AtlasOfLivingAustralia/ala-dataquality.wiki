@@ -1,3 +1,27 @@
+# Description
+Uncertainty in metres was not supplied with the record.
+
+# Required fields
+dwc:coordinateUncertaintyInMeters
+
+# Implications and caveats
+**Severity: Warning**
+
+The uncertainty in metres value is defined as the radius (from the coordinates) of the smallest circle the location could fit within.
+
+If this value is not supplied, it is difficult to know whether the occurrence happened exactly at the coordinates given, within 5 metres of the coordinates, within 50 metres of the coordinates or within an greater area. The level of accuracy may be important for various purposes, including the ongoing monitoring of an organism or determining the habitat of the organism.
+
+This article provides information on the point radius method of georeferencing and estimating uncertainty: https://www.tandfonline.com/doi/pdf/10.1080/13658810412331280211
+
+Where this value is not provided, or a very high value is provided, it indicates the accuracy of the coordinates may not be high.
+
+# Data Custodian Recommendations
+If possible, provide a value for coordinate uncertainty in metres. This may be able to be determined from the methodology used to determine the coordinates.
+
+# Code reference
+
+
+# Discussion
 
 ---
 
