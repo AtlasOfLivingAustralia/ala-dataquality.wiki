@@ -1,5 +1,5 @@
 # Description
-An exact match based on supplied scientific name was not possible, the occurrence record was matched to a default value supplied by higher-order elements.
+An exact match based on supplied scientific name was not possible, the occurrence record was matched to a default value supplied by default taxonomic hints on the dataset.
 
 # Required fields
 * dwc:kingdom
@@ -21,7 +21,7 @@ An exact match based on supplied scientific name was not possible, the occurrenc
 # Implications and caveats
 **Severity: Warning**
 
-In addition to the scientific name field, the other fields listed above will be used to provide a possible taxon match.
+In addition to the scientific name field, the other fields listed above will be used to provide a possible taxon match. Where this still doesn't result in a match the taxonomic hints supplied with the dataset will be used to try to find a match.
 
 Indicates this record is not definitively identified.
 
