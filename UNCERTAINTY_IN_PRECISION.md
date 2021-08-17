@@ -18,6 +18,6 @@ Darwin core explanation for coordinatePrecision: https://dwc.tdwg.org/terms/#dwc
 Indicates the number of decismal places being supplied for coordinates for the record don't match the coordinate precision value, and are likely transposed.
 
 # Data Custodian Recommendations
-Review Coordinate Precision, Uncertainty in Metres and decimal coordinates supplied for the record.
+Review Coordinate Precision, Coordinate Uncertainty in Metres and decimal coordinates supplied for the record.
 
 # Code reference
