@@ -33,3 +33,4 @@ May indicate a field mapping issue if taxonomic level information is available b
 Review scientific name and taxonomic information provided.
 
 # Code reference
+[ALAOccurrenceIssue.TAXON_PARENT_CHILD_SYNONYM](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+TAXON_PARENT_CHILD_SYNONYM&type=Code)

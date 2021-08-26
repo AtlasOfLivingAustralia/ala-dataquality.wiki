@@ -16,5 +16,7 @@ May indicate an typographic error or a transposition error where data from anoth
 review scientific name provided
 
 # Code reference
+[ALAOccurrenceIssue.INVALID_SCIENTIFIC_NAME](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+INVALID_SCIENTIFIC_NAME&type=Code)
 
-
+# Replaces
+invalidScientificName

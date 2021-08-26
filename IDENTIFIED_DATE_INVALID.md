@@ -15,3 +15,4 @@ May indicate a field mapping error.
 Review date information and format supplied.
 
 # Code reference
+[OccurrenceIssue.IDENTIFIED_DATE_INVALID](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+IDENTIFIED_DATE_INVALID&type=Code)

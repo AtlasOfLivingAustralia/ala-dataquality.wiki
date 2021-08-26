@@ -26,4 +26,4 @@ Values are:
 # Technical description, provenance, code  
 
 # Replaces
-https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/occurrence_status
+[occurrence_status](./occurrence_status)

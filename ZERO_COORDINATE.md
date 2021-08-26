@@ -16,6 +16,7 @@ Latitude and longitude provided are both zero
 Review coordinates provided
 
 # Code reference
+[OccurrenceIssue.ZERO_COORDINATE](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+ZERO_COORDINATE&type=Code)
 
 # Replaces
-https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/ZERO_COORDINATES
+[zeroCoordinates](./ZERO_COORDINATES)

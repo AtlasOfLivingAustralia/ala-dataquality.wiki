@@ -16,6 +16,7 @@ Lookup service used can be found here: https://github.com/gbif/geocode
 Review country and country code supplied.
 
 # Code reference
+[OccurrenceIssue.COUNTRY_DERIVED_FROM_COORDINATES](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+COUNTRY_DERIVED_FROM_COORDINATES&type=Code)
 
 # Replaces
-https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/COUNTRY_INFERRED_FROM_COORDINATES
+[countryInferredByCoordinates](./COUNTRY_INFERRED_FROM_COORDINATES)

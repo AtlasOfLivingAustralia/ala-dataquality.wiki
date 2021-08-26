@@ -17,3 +17,7 @@ May indicate incorrect field mapping or date format.
 Review date information supplied.
 
 # Code reference
+[ALAOccurrenceIssue.ID_PRE_OCCURRENCE](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+ID_PRE_OCCURRENCE&type=Code)
+
+# Replaces
+idPreOccurrence

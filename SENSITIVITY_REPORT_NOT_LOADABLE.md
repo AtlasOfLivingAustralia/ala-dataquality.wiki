@@ -16,3 +16,4 @@ Sensitivity information may not be able to be interpreted for the record. This m
 Review species sensitivity to ensure the record has been correctly obscured. Please contact the ALA data team, support@ala.org.au, if any problems are found.
 
 # Code reference
+[ALAOccurrenceIssue.SENSITIVITY_REPORT_NOT_LOADABLE](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+SENSITIVITY_REPORT_NOT_LOADABLE&type=Code)

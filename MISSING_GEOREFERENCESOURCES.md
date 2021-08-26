@@ -18,3 +18,7 @@ The sources are particularly useful where a description of the location rather t
 If georeference sources were used and are known, please supply them.
 
 # Code reference
+[ALAOccurrenceIssue.MISSING_GEOREFERENCESOURCES](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+MISSING_GEOREFERENCESOURCES&type=Code)
+
+# Replaces
+missingGeoreferenceSources

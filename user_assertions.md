@@ -1,4 +1,4 @@
-**Superseded - replaced by https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/userAssertions**
+**Superseded - replaced by [userAssertions](./userAssertions)**
 
 # Short Description
 Lists the current state of any user assertions raised by ALA end users or data providers about an occurrence record.

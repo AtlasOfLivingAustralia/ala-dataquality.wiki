@@ -1,3 +1,3 @@
-**Superseded - replaced by https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/DEPTH_NOT_METRIC**
+**Superseded - replaced by [DEPTH_NOT_METRIC](./DEPTH_NOT_METRIC)**
 
 Darwin core specifies metres should be used

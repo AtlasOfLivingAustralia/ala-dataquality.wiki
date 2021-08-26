@@ -75,4 +75,4 @@ https://biocache-test.ala.org.au/ws/occurrences/search?q=*%3A*&facets=basisOfRec
 # Technical description, provenance, code  
 
 # Replaces
-https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/basis_of_record
+[basis_of_record](./basis_of_record)

@@ -14,6 +14,7 @@ May indicate a field mapping error or the use of abbreviations the ALA can't int
 Review type value given.
 
 # Code reference
+[OccurrenceIssue.TYPE_STATUS_INVALID](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+TYPE_STATUS_INVALID&type=Code)
 
 # Replaces
-https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/UNRECOGNISED_TYPESTATUS
+[unrecognisedTypeStatus](./UNRECOGNISED_TYPESTATUS)

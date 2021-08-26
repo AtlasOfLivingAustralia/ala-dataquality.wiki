@@ -13,5 +13,7 @@ Unrecognised or unparseable country name
 Review country information supplied.
 
 # Code reference
+[ALAOccurrenceIssue.UNKNOWN_COUNTRY_NAME](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+UNKNOWN_COUNTRY_NAME&type=Code)
 
-
+# Replaces
+unknownCountry

@@ -30,3 +30,4 @@ Indicates this is a qualified identification.
 Update identification if, and when, the taxonomy of the species, species complex or group is resolved and published. 
 
 # Code reference
+[ALAOccurrenceIssue.TAXON_AFFINITY_SPECIES](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+TAXON_AFFINITY_SPECIES&type=Code)

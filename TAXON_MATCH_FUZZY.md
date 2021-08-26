@@ -32,3 +32,4 @@ Review match to see if correct.
 
 
 # Code reference
+[OccurrenceIssue.TAXON_MATCH_FUZZY](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+TAXON_MATCH_FUZZY&type=Code)

@@ -13,4 +13,4 @@ In the data interpretation the original coordinates are rounded to 6 decimals (~
 # Data Custodian Recommendations
 
 # Code reference
-
+[OccurrenceIssue.COORDINATE_ROUNDED](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+COORDINATE_ROUNDED&type=Code)

@@ -13,10 +13,7 @@ The Darwin Core standard specifies meters as the unit of measurement, values not
 Review depth information. Convert to metres if using another unit of measurement.
 
 # Code reference
+[OccurrenceIssue.DEPTH_NOT_METRIC](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+DEPTH_NOT_METRIC&type=Code)
 
 # Replaces
-https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/DEPTH_IN_FEET
-
-
-
-
+[depthInFeet](./DEPTH_IN_FEET)

@@ -21,3 +21,7 @@ Indicates the number of decismal places being supplied for coordinates for the r
 Review Coordinate Precision, Coordinate Uncertainty in Metres and decimal coordinates supplied for the record.
 
 # Code reference
+[ALAOccurrenceIssue.UNCERTAINTY_IN_PRECISION](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+UNCERTAINTY_IN_PRECISION&type=Code)
+
+# Replaces
+uncertaintyInPrecision

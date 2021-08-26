@@ -14,9 +14,7 @@ May indicate the geodetic datum information supplied is incorrect.
 Review geodetic datum information provided.
 
 # Code reference
-
+[OccurrenceIssue.COORDINATE_REPROJECTION_FAILED](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+COORDINATE_REPROJECTION_FAILED&type=Code)
 
 # Replaces
-https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/DECIMAL_LAT_LONG_CONVERSION_FAILED
-
-
+[decimalLatLongConversionFailed](./DECIMAL_LAT_LONG_CONVERSION_FAILED)

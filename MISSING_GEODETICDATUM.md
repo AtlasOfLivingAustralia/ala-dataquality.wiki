@@ -21,3 +21,7 @@ This may mean occurrence records are not given the correct location.
 Review geodetic information and supply if possible. Review location of occurrence and where coordinates would position the occurrence using different geodetic datum information.
 
 # Code reference
+[ALAOccurrenceIssue.MISSING_GEODETICDATUM](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+MISSING_GEODETICDATUM&type=Code)
+
+# Replaces
+missingGeodeticDatum

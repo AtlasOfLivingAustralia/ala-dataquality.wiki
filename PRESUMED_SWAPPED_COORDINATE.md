@@ -15,6 +15,7 @@ Coordinates seem to be swapped when testing against the interpreted country.
 Review coordinates provided.
 
 # Code reference
+[OccurrenceIssue.PRESUMED_SWAPPED_COORDINATE](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+PRESUMED_SWAPPED_COORDINATE&type=Code)
 
 # Replaces
-https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/INVERTED_COORDINATES
+[invertedCoordinates](./INVERTED_COORDINATES)

@@ -26,8 +26,7 @@ The scientific name provided does not match any of the names lists used by the A
 Review scientific name provided and source names lists for currency. If the record can't be matched at a species level, consider matching to a higher taxon.
 
 # Code reference
-
+[OccurrenceIssue.TAXON_MATCH_NONE](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+TAXON_MATCH_NONE&type=Code)
 
 # Replaces
-https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/NAME_NOT_RECOGNISED
-
+[nameNotRecognised](./NAME_NOT_RECOGNISED)

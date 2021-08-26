@@ -19,4 +19,7 @@ Coordinates are the exact centre of the state or territory
 Review coordinates provided
 
 # Code reference
+[ALAOccurrenceIssue.COORDINATES_CENTRE_OF_STATEPROVINCE](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+COORDINATES_CENTRE_OF_STATEPROVINCE&type=Code)
 
+# Replaces
+coordinatesCentreOfStateProvince

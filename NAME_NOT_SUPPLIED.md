@@ -17,4 +17,7 @@ Not having either a scientific name or a vernacular name may indicate a field ma
 Review name information supplied, if a name is available for an occurrence, please supply it.
 
 # Code reference
+[ALAOccurrenceIssue.NAME_NOT_SUPPLIED](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+NAME_NOT_SUPPLIED&type=Code)
 
+# Replaces
+nameNotSupplied

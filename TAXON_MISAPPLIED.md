@@ -31,3 +31,4 @@ Incorrect identification of the taxon associated with this occurrence record may
 Review scientific name for occurrence record and revise if incorrect.
 
 # Code reference
+[ALAOccurrenceIssue.TAXON_MISAPPLIED](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+TAXON_MISAPPLIED&type=Code)

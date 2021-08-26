@@ -16,3 +16,4 @@ May indicate a date formatting error.
 Review date information provided.
 
 # Code reference
+[OccurrenceIssue.RECORDED_DATE_UNLIKELY](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+RECORDED_DATE_UNLIKELY&type=Code)

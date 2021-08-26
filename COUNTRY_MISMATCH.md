@@ -14,4 +14,4 @@ Interpreted Country and Country code contradict each other.
 Review country information supplied.
 
 # Code reference
-
+[OccurrenceIssue.COUNTRY_MISMATCH](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+COUNTRY_MISMATCH&type=Code)

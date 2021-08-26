@@ -1,4 +1,4 @@
-**Superseded - replaced by https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/PRESUMED_SWAPPED_COORDINATES**
+**Superseded - replaced by [PRESUMED_SWAPPED_COORDINATE](./PRESUMED_SWAPPED_COORDINATE)**
 
 Latitude and longitude have been transposed
 

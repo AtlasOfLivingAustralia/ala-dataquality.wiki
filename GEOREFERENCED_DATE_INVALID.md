@@ -15,3 +15,4 @@ Review the date given. Recommended best practice is to use a date that conforms 
 May also indicate a mapping error.
 
 # Code reference
+[OccurrenceIssue.GEOREFERENCED_DATE_INVALID](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+GEOREFERENCED_DATE_INVALID&type=Code)

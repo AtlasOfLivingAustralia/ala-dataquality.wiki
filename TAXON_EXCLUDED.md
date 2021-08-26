@@ -32,3 +32,4 @@ Review location and taxonomic data to see if this record is correct. If basis of
 
 
 # Code reference
+[ALAOccurrenceIssue.TAXON_EXCLUDED](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+TAXON_EXCLUDED&type=Code)

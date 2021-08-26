@@ -34,3 +34,4 @@ Review over time if this is a new name.
 
 
 # Code reference
+[OccurrenceIssue.TAXON_MATCH_HIGHERRANK](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+TAXON_MATCH_HIGHERRANK&type=Code)

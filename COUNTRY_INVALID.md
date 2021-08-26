@@ -14,4 +14,4 @@ The country or countryCode given is either unparseable or cannot be matched to t
 Review country information supplied.
 
 # Code reference
-
+[OccurrenceIssue.COUNTRY_INVALID](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+COUNTRY_INVALID&type=Code)

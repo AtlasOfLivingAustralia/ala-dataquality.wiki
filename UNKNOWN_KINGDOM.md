@@ -15,3 +15,7 @@ May be a field transposition or incorrect use of the kingdom field. Verify the r
 review scientific name and taxonomy provided
 
 # Code reference
+[ALAOccurrenceIssue.UNKNOWN_KINGDOM](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+UNKNOWN_KINGDOM&type=Code)
+
+# Replaces
+unknownKingdom

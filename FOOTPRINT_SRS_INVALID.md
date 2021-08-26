@@ -20,3 +20,4 @@ Without this information the ALA is unable to confirm how the location footprint
 Review spatial system used to define location information supplied.
 
 # Code reference
+[OccurrenceIssue.FOOTPRINT_SRS_INVALID](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+FOOTPRINT_SRS_INVALID&type=Code)

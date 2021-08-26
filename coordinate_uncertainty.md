@@ -1,4 +1,4 @@
-**Superseded - replaced by https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/coordinateUncertaintyInMetres**
+**Superseded - replaced by [coordinateUncertaintyInMetres](./coordinateUncertaintyInMetres)**
 
 # Short description
 A radius in metres defining the smallest circle the location could occur within

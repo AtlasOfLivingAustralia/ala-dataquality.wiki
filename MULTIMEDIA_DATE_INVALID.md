@@ -13,3 +13,4 @@ May indicate a data mapping error.
 Review data given for multimedia creation date
 
 # Code reference
+[OccurrenceIssue.MULTIMEDIA_DATE_INVALID](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+MULTIMEDIA_DATE_INVALID&type=Code)

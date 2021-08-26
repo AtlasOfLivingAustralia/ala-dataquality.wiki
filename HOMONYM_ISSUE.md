@@ -1,4 +1,4 @@
-**Superseded June 2021 - Replaced by https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/TAXON_HOMONYM**
+**Superseded June 2021 - Replaced by [TAXON_HOMONYM](./TAXON_HOMONYM)**
 
 Name and classification supplied can't be used to choose between 2 homonyms
 

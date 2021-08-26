@@ -18,3 +18,7 @@ This makes it clear to the ALA and users of the record how location information 
 If the georeference protocol is known, please supply it.
 
 # Code reference
+[ALAOccurrenceIssue.MISSING_GEOREFERENCEPROTOCOL](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+MISSING_GEOREFERENCEPROTOCOL&type=Code)
+
+# Replaces
+missingGeoreferenceProtocol

@@ -17,6 +17,7 @@ The supplied coordinates lie outside of the range for decimal lat/long values (-
 Review coordinates provided.
 
 # Code reference
+[OccurrenceIssue.COORDINATE_OUT_OF_RANGE](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+COORDINATE_OUT_OF_RANGE&type=Code)
 
 # Replaces
-https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/COORDINATES_OUT_OF_RANGE
+coordinatesOutOfRange

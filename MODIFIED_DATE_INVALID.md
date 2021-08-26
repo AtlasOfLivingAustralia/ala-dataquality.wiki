@@ -18,4 +18,4 @@ May indicate a date formatting or transposition error.
 Review date modified format and values.
 
 # Code reference
-
+[OccurrenceIssue.MODIFIED_DATE_INVALID](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+MODIFIED_DATE_INVALID&type=Code)

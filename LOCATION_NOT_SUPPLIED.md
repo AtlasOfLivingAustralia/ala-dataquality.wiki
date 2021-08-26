@@ -16,3 +16,7 @@ May indicate a series of transposition errors as no location fields are avaialbl
 Review location information supplied.
 
 # Code reference
+[ALAOccurrenceIssue.LOCATION_NOT_SUPPLIED](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+LOCATION_NOT_SUPPLIED&type=Code)
+
+# Replaces
+locationNotSupplied

@@ -21,3 +21,4 @@ This will flag the record as spatially invalid.
 Review coordinates provided. Review format for coordinates.
 
 # Code reference
+[OccurrenceIssue.COORDINATE_INVALID](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+COORDINATE_INVALID&type=Code)

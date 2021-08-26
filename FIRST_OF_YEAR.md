@@ -16,6 +16,7 @@ May indicate the date is only known or recorded to the year.  Will be flagged if
 Check whether other records in the dataset provided from the same source have multiple month values or just the one.
 
 # Code reference
+[ALAOccurrenceIssue.FIRST_OF_YEAR](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+FIRST_OF_YEAR&type=Code)
 
 # Replaces
-
+firstOfYear

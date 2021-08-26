@@ -22,3 +22,4 @@ Indicates this record is not definitively identified.
 Update identification if, and when, the identification can be confirmed by further examination of the specimen and comparison to other examples of the species. 
 
 # Code reference
+[ALAOccurrenceIssue.TAXON_CONFER_SPECIES](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+TAXON_CONFER_SPECIES&type=Code)

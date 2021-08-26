@@ -1,4 +1,4 @@
-**Superseded - replaced by https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/COORDINATE_OUT_OF_RANGE**
+**Superseded - replaced by [COORDINATE_OUT_OF_RANGE](./COORDINATE_OUT_OF_RANGE)**
 
 Latitude >90 or <-90 and Longitude >180 or <-180
 

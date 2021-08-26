@@ -17,3 +17,7 @@ The ALA will attempt to match the name to names in it's taxonomic backbone. The 
 If the taxonomic rank is known, please supply it.
 
 # Code reference
+[ALAOccurrenceIssue.MISSING_TAXONRANK](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+MISSING_TAXONRANK&type=Code)
+
+# Replaces
+missingTaxonRank

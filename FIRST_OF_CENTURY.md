@@ -17,6 +17,7 @@ In some datasets the closest estimated date for an occurrence may be the century
 Check dates and if possible supply a date precision.
 
 # Code reference
+[ALAOccurrenceIssue.FIRST_OF_CENTURY](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+FIRST_OF_CENTURY&type=Code)
 
-
-
+# Replaces
+firstOfCentury

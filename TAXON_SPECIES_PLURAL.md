@@ -32,3 +32,4 @@ Review taxonomy to see if a higher level match can be made.
 
 
 # Code reference
+[ALAOccurrenceIssue.TAXON_SPECIES_PLURAL](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+TAXON_SPECIES_PLURAL&type=Code)

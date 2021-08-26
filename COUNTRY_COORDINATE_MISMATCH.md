@@ -16,7 +16,7 @@ The interpreted occurrence coordinates fall outside of the indicated country.
 Check country name, country code and coordinates supplied.
 
 # Code reference
+[OccurrenceIssue.COUNTRY_COORDINATE_MISMATCH](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+COUNTRY_COORDINATE_MISMATCH&type=Code)
 
 # Replaces
 countryCoordinateMismatch
-

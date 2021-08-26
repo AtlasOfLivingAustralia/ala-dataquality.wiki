@@ -15,3 +15,4 @@ A Well-Known Text (WKT) representation of the shape (footprint, geometry) that d
 Review spatial system used to define location information supplied and review the location footprint supplied.
 
 # Code reference
+[OccurrenceIssue.FOOTPRINT_WKT_INVALID](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+FOOTPRINT_WKT_INVALID&type=Code)
