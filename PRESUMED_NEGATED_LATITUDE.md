@@ -1,6 +1,6 @@
 
 # Description
-The supplied latitude value places the coordinates outside of the indicated country. Negating the latitude value would result in a country match.
+The supplied latitude value places the coordinates outside of the indicated country. Either adding the negative to the latitude value, or removing it,  would result in a country match.
 
 # Required fields
 dwc:decimalLatitude
