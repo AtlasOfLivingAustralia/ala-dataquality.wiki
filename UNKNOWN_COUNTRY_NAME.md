@@ -1,5 +1,5 @@
 # Description
-Unrecognised or unparseable country name
+Unrecognised (not in the ISO Country names list) or unparseable country name
 
 # Required fields
 * dwc:country
