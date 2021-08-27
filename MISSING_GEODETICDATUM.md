@@ -14,7 +14,7 @@ dwc: geodeticDatum
 
 If the geodetic datum is missing or unreadable, but coordinates are supplied, the ALA will assume the geodetic datum is WGS84.
 
-This may mean occurrence records are not given the correct location.
+This may mean occurrence records are not plotted accurately on the map.
 
 
 # Data Custodian Recommendations
