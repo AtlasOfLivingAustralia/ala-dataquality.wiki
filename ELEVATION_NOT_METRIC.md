@@ -1,5 +1,5 @@
 # Description
-Darwin core specifies the unit of measurement for elevation in metres.
+Darwin Core specifies the unit of measurement for elevation should be in meters.
 
 Set if supplied elevation is not given in the metric system, for example using feet instead of meters. 
 
