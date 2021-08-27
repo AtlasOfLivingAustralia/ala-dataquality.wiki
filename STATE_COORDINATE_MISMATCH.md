@@ -1,6 +1,6 @@
 
 # Description
-Coordinates don't match the supplied state
+Coordinates don't match the supplied state or territory
 
 # Required fields
 dwc: decimalLatitude
