@@ -2,7 +2,7 @@
 
 The attempt to generate decimal coordinates from a grid reference (Easting, Northing and Zone) was not successful
 
-# Required fields
+# Tested fields
 
 easting, northing, zone, verbatimCoordinateSystem
 

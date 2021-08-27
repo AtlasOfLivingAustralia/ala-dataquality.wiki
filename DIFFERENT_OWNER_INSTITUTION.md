@@ -1,7 +1,7 @@
 # Description
 The owner institution name and code can't be matched to this institution. 
 
-# Required fields
+# Tested fields
 * dwc:ownerInstitutionCode
 * dwc:institutionCode
 * dwc:institutionID

@@ -1,7 +1,7 @@
 # Description
 The taxon, while matched, also has an excluded match that should not be found in this location.
 
-# Required fields
+# Tested fields
 * dwc:kingdom
 * dwc:phylum
 * dwc:class

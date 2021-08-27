@@ -1,7 +1,7 @@
 # Description
 The date given for dwc:dateIdentified is invalid and can't be interpreted at all
 
-# Required fields
+# Tested fields
 dwc:dateIdentified
 
 # Implications and caveats

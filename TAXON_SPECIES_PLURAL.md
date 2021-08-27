@@ -2,7 +2,7 @@
 # Description
 The supplied name contains a species plural marker and cannot be accurately matched onto a single species.
 
-# Required fields
+# Tested fields
 * dwc:kingdom
 * dwc:phylum
 * dwc:class

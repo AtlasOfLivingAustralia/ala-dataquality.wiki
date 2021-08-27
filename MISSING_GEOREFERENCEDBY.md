@@ -3,7 +3,7 @@
 # Description
 A "georeferenced by" value was not supplied with the record.
 
-# Required fields
+# Tested fields
 * dwc:georeferencedBy
 
 # Implications and caveats

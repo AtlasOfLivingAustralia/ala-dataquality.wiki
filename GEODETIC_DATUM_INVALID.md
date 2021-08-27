@@ -1,7 +1,7 @@
 # Description
 The geodetic datum was not supplied or was unreadable.
 
-# Required fields
+# Tested fields
 * dwc: geodeticDatum
 
 # Implications and caveats

@@ -1,7 +1,7 @@
 # Description
 No match was found in the ALA collectory. 
 
-# Required fields
+# Tested fields
 * dwc:institutionCode 
 * dwc:institutionID
 

@@ -1,7 +1,7 @@
 # Description
 Coordinate uncertainty meters invalid
 
-# Required fields
+# Tested fields
 * coordinateUncertaintyInMeters
 
 # Implications and caveats

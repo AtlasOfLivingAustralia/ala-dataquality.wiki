@@ -1,7 +1,7 @@
 # Description
 The sensitivity rules for the record taxon and location were not able to be loaded.
 
-# Required fields
+# Tested fields
 
 
 # Implications and caveats

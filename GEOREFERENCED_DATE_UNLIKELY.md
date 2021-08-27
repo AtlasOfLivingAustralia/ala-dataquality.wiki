@@ -1,7 +1,7 @@
 # Description
 The date given for reoreferenced date is prior to the event date or some time after the date the record is being ingested.
 
-# Required fields
+# Tested fields
 * dwc:georefencedDate
 
 # Implications and caveats

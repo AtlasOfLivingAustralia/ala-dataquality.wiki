@@ -1,7 +1,7 @@
 # Description
 The values for minimum and maximum elevation appear to the swapped. 
 
-Required fields
+Tested fields
 * dwc:minimumElevationInMeters
 * dwc:maximumElevationInMeters
 

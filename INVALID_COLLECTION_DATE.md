@@ -2,7 +2,7 @@
 
 No date provided, invalid year, month or day provided, the collecting event date was given as pre 1600, in the future or is otherwise invalid or unparseable.
 
-# Required fields
+# Tested fields
 
 eventDate
 

@@ -3,7 +3,7 @@
 
 # Description
 
-# Required fields
+# Tested fields
 
 # Implications and caveats
 Severity: 

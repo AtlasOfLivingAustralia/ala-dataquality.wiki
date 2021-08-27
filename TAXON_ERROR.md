@@ -5,7 +5,7 @@ Potential causes of this issue may be:
 * No taxonomic information was supplied or the fields were populated with a word like “Blank”. 
 * Unexpected characters supplied in the taxonomic information which meant the values could not be interpreted.  
 
-# Required fields
+# Tested fields
 * dwc:kingdom
 * dwc:phylum
 * dwc:class

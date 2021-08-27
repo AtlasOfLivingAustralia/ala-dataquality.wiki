@@ -1,7 +1,7 @@
 # Description
 Indicates an invalid or very unlikely coordinate precision. The value is not a decimal number as expected, or it has an unusually low or high for a margin of uncertainty. 
 
-# Required fields
+# Tested fields
 dwc:coordinatePrecision
 
 # Implications and caveats

@@ -1,7 +1,7 @@
 # Description
 No date has been supplied for the georeference date.
 
-# Required fields
+# Tested fields
 dwc:georefencedDate
 
 # Implications and caveats

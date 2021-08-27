@@ -1,7 +1,7 @@
 # Description
 Identification predates the occurrence.
 
-# Required fields
+# Tested fields
 * dwc:eventDate
 * dwc:dateIdentified
 

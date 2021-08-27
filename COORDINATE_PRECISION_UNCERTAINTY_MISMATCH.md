@@ -1,7 +1,7 @@
 # Description
 Coordinate precision uncertainty mismatch
 
-# Required fields
+# Tested fields
 
 # Implications and caveats
 **Severity: Warning**

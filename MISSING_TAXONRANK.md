@@ -3,7 +3,7 @@
 # Description
 A taxonomic rank was not supplied with the record.
 
-# Required fields
+# Tested fields
 * dwc:taxonRank
 
 # Implications and caveats

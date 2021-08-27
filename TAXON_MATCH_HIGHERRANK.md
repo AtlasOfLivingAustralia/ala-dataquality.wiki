@@ -1,7 +1,7 @@
 # Description
 A match to the supplied scientific name was not possible, but a higher taxon match was possible. 
 
-# Required fields
+# Tested fields
 * dwc:kingdom
 * dwc:phylum
 * dwc:class

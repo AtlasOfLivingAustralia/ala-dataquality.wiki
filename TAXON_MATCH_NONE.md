@@ -2,7 +2,7 @@ Matching to the taxonomic backbone cannot be done because there was no match at 
 
 The scientific name provided does not match any of the names lists used by the ALA. For a full explanation of the ALA name matching process see https://github.com/AtlasOfLivingAustralia/ala-name-matching
 
-# Required fields
+# Tested fields
 * kingdom
 * phylum
 * class

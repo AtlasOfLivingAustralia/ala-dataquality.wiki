@@ -1,7 +1,7 @@
 # Description
 Set if supplied depth is not given in the metric system, for example using feet instead of meters. 
 
-# Required fields
+# Tested fields
 * dwc:minimumDepthInMeters
 * dwc:maximumDepthInMeters
 

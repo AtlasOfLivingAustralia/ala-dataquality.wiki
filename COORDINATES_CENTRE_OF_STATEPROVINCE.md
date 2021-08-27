@@ -1,6 +1,6 @@
 Coordinates are the exact centre of the state or territory
 
-# Required fields
+# Tested fields
 * stateProvince
 * coordinatePrecision
 * coordinateUncertaintyInMeters

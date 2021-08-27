@@ -1,7 +1,7 @@
 # Description
 A date has been given for dc:modified, but it is only a partial date or otherwise invalid. 
 
-# Required fields
+# Tested fields
 * dc:modified
 
 # Implications and caveats

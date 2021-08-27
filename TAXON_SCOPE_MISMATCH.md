@@ -2,7 +2,7 @@
 # Description
 The taxonomic hints supplied with the dataset don't match the scientific name match.
 
-# Required fields
+# Tested fields
 * dwc:kingdom
 * dwc:phylum
 * dwc:class

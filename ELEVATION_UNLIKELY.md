@@ -1,7 +1,7 @@
 # Description
 The values for minimum and maximum elevation are above the troposphere (17000 m) or below Mariana Trench (11000 m).
 
-# Required fields
+# Tested fields
 dwc:minimumElevationInMeters 
 dwc:maximumElevationInMeters
 

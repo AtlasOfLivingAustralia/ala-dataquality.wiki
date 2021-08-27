@@ -2,7 +2,7 @@
 # Description
 No eventDate has been given for the occurrence.
 
-# Required fields
+# Tested fields
 * dwc:eventDate
 
 # Implications and caveats

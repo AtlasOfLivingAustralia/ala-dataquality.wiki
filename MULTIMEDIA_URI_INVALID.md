@@ -1,7 +1,7 @@
 # Description
 An invalid value is given for the URI of a multimedia object
 
-# Required fields
+# Tested fields
 
 
 # Implications and caveats

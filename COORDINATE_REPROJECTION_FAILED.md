@@ -1,7 +1,7 @@
 # Description
 The given decimal latitude and longitude could not be reprojected to WGS84 based on the provided datum. 
 
-# Required fields
+# Tested fields
 * dwc:geodeticDatum
 * dwc:decimalLatitude
 * dwc:decimalLongitude

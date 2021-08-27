@@ -1,7 +1,7 @@
 # Description
 No values were given for either scientific name or vernacular name.
 
-# Required fields
+# Tested fields
 * dwc:scientificName
 * dwc:scientificNameID
 * dwc:vernacularName

@@ -9,7 +9,7 @@ Name was supplied as indeterminate.
 This may happen when the part of an organism used to identify the species is missing from the specimen.  
 
 
-# Required fields
+# Tested fields
 * dwc:kingdom
 * dwc:phylum
 * dwc:class

@@ -3,7 +3,7 @@ May indicate the date is only known or recorded to the Year.  Flag if there is n
 # Description
 Date supplied gives the month value as January or 1.
 
-# Required fields
+# Tested fields
 * eventDate
 * datePrecision
 

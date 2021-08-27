@@ -1,7 +1,7 @@
 # Description
 The date given for dwc:georeferencedDate is invalid and can't be interpreted.
 
-# Required fields
+# Tested fields
 * georeferencedDate
 
 # Implications and caveats

@@ -3,7 +3,7 @@
 # Description
 The georeference verification status was not supplied with the record.
 
-# Required fields
+# Tested fields
 * dwc:georeferenceVerificationStatus
 
 # Implications and caveats

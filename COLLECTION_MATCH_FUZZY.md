@@ -1,7 +1,7 @@
 # Description
 A match was found for the collection, but it was matched fuzzily, and so can't be considered a exact match. 
 
-# Required fields
+# Tested fields
 * dwc:collectionCode
 * dwc:collectionID
 

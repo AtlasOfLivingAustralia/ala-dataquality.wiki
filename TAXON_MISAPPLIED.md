@@ -4,7 +4,7 @@ A specimen occurrence published with that name has subsequently been recognised 
 This happens if the occurrence is associated with a specimen examined at a later point and found to not be the taxon identified. The name may be misapplied through: 
 * incorrect spelling of the correct identification 
 
-# Required fields
+# Tested fields
 * dwc:kingdom
 * dwc:phylum
 * dwc:class

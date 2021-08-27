@@ -1,7 +1,7 @@
 # Description
 The country or countryCode given is either unparseable or cannot be matched to the vocabulary for country names.
 
-# Required fields
+# Tested fields
 * dwc:country
 * dwc:countryCode
 

@@ -1,7 +1,7 @@
 # Description
 The individual count value is not a positive integer.
 
-# Required fields
+# Tested fields
 * individualCount
 
 # Implications and caveats

@@ -1,6 +1,6 @@
 Latitude value provided is zero
 
-# Required fields
+# Tested fields
 
 decimalLatitude
 

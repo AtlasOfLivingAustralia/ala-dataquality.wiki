@@ -1,7 +1,7 @@
 Description
 # The institution cannot be determined from the information provided.
 
-# Required fields
+# Tested fields
 * institutionCode
 * institutionID
 

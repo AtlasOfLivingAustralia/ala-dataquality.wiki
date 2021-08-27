@@ -1,7 +1,7 @@
 # Description
 An exact match based on supplied scientific name was not possible, the occurrence record was matched to a default value supplied by default taxonomic hints on the dataset.
 
-# Required fields
+# Tested fields
 * dwc:kingdom
 * dwc:phylum
 * dwc:class

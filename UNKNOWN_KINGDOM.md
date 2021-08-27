@@ -1,6 +1,6 @@
 Kingdom provided doesn't match a known kingdom e.g. Animalia, Plantae
 
-# Required fields
+# Tested fields
 
 * kingdom
 

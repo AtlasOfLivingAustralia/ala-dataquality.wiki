@@ -1,7 +1,7 @@
 # Description
 No indication of location (coordinates, locality, polygon, location ID, verbatim coordinates) supplied.
 
-# Required fields
+# Tested fields
 
 
 # Implications and caveats

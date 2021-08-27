@@ -1,7 +1,7 @@
 # Description
 Unrecognized collection code
 
-# Required fields
+# Tested fields
 * collectionCode
 * collectionID
 * institutionCode

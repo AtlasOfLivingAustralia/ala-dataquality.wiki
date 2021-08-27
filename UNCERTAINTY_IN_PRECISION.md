@@ -1,7 +1,7 @@
 # Description
 The uncertainty in metres value appears to be transposed with the precision value.
 
-# Required fields
+# Tested fields
 * dwc:decimalLatitude
 * dwc:decimalLongitude
 * dwc:coordinateUncertaintyInMeters

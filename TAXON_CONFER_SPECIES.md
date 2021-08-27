@@ -5,7 +5,7 @@ Definitive identification has not been made. This may be due to practical issues
 
 Confer species may also be used to express a possible identification, or significant resemblance to a taxon. 
 
-# Required fields
+# Tested fields
 * dwc:genus
 * dwc:subgenus
 * dwc:scientificName

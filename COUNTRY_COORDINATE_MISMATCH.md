@@ -1,7 +1,7 @@
 # Description
 The interpreted occurrence coordinates fall outside of the indicated country. 
 
-# Required fields
+# Tested fields
 * dwc:countryCode
 * dwc:country
 * dwc:decimalLatitude

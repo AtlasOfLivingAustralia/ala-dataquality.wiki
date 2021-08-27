@@ -1,7 +1,7 @@
 # Description
 No match was found in for the collection code supplied. Either the entry doesn’t exist or it has a different code. 
 
-# Required fields
+# Tested fields
 dwc:collectionCode
 dwc:collectionID
 

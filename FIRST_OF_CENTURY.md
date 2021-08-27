@@ -3,7 +3,7 @@
 # Description
 May indicate the date is only known or recorded to the Century.  Flag if there is no date precision data. 
 
-# Required fields
+# Tested fields
 * eventDate
 * datePrecision
 

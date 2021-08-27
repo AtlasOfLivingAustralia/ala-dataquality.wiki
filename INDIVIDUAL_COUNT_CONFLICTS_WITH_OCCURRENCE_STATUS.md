@@ -1,7 +1,7 @@
 # Description
 When the values for individual count and occurrence status are compared, there is a conflict.
 
-# Required fields
+# Tested fields
 * individualCount
 * occurrenceStatus
 

@@ -1,7 +1,7 @@
 # Description
 Interpreted Country and Country code contradict each other. 
 
-# Required fields
+# Tested fields
 * dwc:countryCode
 * dwc:country
 

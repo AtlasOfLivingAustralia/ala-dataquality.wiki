@@ -1,7 +1,7 @@
 # Description
 An error occurred during interpretation, leaving the record interpretation incomplete.
 
-# Required fields
+# Tested fields
 
 
 # Implications and caveats

@@ -1,7 +1,7 @@
 # Description
 The recording date is highly unlikely, falling either into the future or representing a very old date before 1600 that predates modern taxonomy. 
 
-# Required fields
+# Tested fields
 * dwc:eventDate
 * dwc:year
 * dwc:month

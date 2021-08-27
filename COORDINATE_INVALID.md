@@ -4,7 +4,7 @@ The supplied coordinates cannot be interpreted.
 # Description
  A coordinate value is given in some form, but we are unable to interpret it. Possible reasons include coordinates that fall out of range (larger/lower than 90/-90 or 180/-180, depending) or text values that cannot be interpreted. 
 
-# Required fields
+# Tested fields
 * dwc:decimalLatitude
 * dwc:decimalLongitude
 * dwc:verbatimCoordinates

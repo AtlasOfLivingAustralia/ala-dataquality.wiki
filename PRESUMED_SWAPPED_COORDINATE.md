@@ -1,6 +1,6 @@
 # Description
 Coordinates seem to be swapped when testing against the interpreted country. 
-# Required fields
+# Tested fields
 * dwc:decimalLatitude
 * dwc:decimalLongitude
 * dwc:country

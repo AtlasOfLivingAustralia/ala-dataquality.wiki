@@ -1,7 +1,7 @@
 # Description
 The record was georeferenced after recording.
 
-# Required fields
+# Tested fields
 * dwc:eventDate
 * dwc:georeferencedDate
 

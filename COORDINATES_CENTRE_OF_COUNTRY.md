@@ -1,6 +1,6 @@
 Coordinates are the exact centre of the country
 
-# Required fields
+# Tested fields
 
 * country
 * coordinatePrecision

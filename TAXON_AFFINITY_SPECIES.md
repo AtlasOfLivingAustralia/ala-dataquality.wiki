@@ -4,7 +4,7 @@ _affinis_ or _species affinis_ abbreviated to aff. or sp. aff. as a qualifier in
 Resemblance to another taxon suggesting a common descent, phylogenetic relationship, or type. The qualifier indicates that the specimen has some affinity to a known species but is not identical to it.
 
 
-# Required fields
+# Tested fields
 * dwc:kingdom
 * dwc:phylum
 * dwc:class

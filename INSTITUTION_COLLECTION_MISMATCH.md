@@ -1,7 +1,7 @@
 # Description
 The collection matched to this record, doesn't belong to the institution matched to this record.
 
-# Required fields
+# Tested fields
 * dwc:collectionCode
 * dwc:collectionId
 * dwc:institutionCode

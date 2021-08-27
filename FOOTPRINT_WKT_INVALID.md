@@ -1,7 +1,7 @@
 # Description
 The Footprint Well-Known-Text given could not be interpreted. It may not have been given or the information provided does not match the standard.
 
-# Required fields
+# Tested fields
 * dwc:footprintWKT
 
 # Implications and caveats

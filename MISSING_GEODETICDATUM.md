@@ -6,7 +6,7 @@ Recognised values include:
 * AGD66
 * GDA94
 
-# Required fields
+# Tested fields
 dwc: geodeticDatum
 
 # Implications and caveats

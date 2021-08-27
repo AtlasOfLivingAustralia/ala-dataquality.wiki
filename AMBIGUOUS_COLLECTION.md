@@ -1,7 +1,7 @@
 # Description
 The collection cannot be determined from the information provided.
 
-# Required fields
+# Tested fields
 **collectionCode**
 **collectionID**
 

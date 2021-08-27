@@ -1,7 +1,7 @@
 # Description
 Occurrence status was inferred from basis of record. If the basis of record is a specimen type, such as "Preserved Specimen", the occurrence status is assumed to be "Present".
 
-# Required fields
+# Tested fields
 dwc:basisOfRecord
 
 # Implications and caveats

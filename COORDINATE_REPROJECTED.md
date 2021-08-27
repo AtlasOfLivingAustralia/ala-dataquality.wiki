@@ -1,7 +1,7 @@
 # Description
 The original coordinates were successfully reprojected from a different geodetic datum to WGS84. 
 
-# Required fields
+# Tested fields
 dwc:geodeticDatum
 
 # Implications and caveats

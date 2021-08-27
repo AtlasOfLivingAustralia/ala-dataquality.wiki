@@ -2,7 +2,7 @@
 
 Latitude >90 or <-90 and Longitude >180 or <-180
 
-# Required fields
+# Tested fields
 
 decimalLatitude, decimalLongitude
 

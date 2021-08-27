@@ -1,7 +1,7 @@
 # Description
 The recording date specified as the eventDate string and the individual year, month, day are contradicting. 
 
-# Required fields
+# Tested fields
 * dwc:eventDate
 * dwc:year
 * dwc:month

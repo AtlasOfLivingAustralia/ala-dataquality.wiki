@@ -2,7 +2,7 @@
 # Description
 Coordinates don't match the supplied state
 
-# Required fields
+# Tested fields
 dwc: decimalLatitude
 dwc: decimalLongitude
 dwc: stateProvince

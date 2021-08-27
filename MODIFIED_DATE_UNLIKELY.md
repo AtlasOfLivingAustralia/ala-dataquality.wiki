@@ -1,7 +1,7 @@
 # Description
 The date given for dc:modified is in the future or predates Unix time (1970).
 
-# Required fields
+# Tested fields
 dc:modified
 
 # Implications and caveats

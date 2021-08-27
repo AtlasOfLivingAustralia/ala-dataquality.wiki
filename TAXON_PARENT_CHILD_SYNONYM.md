@@ -2,7 +2,7 @@
 # Description
 The supplied name can be matched either onto the parent species or an autonymic subspecies
 
-# Required fields
+# Tested fields
 * dwc:kingdom
 * dwc:phylum
 * dwc:class

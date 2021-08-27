@@ -1,7 +1,7 @@
 # Description
 The references URL cannot be resolved, and may be malformed or contain invalid characters. 
 
-# Required fields
+# Tested fields
 dc:references
 
 # Implications and caveats

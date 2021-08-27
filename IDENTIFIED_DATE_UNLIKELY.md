@@ -1,7 +1,7 @@
 # Description
 The date given for dwc:dateIdentified is in the future or before Linnean times (1700).
 
-# Required fields
+# Tested fields
 * dwc:dateIdentified
 
 # Implications and caveats

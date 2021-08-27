@@ -1,7 +1,7 @@
 # Description
 The given type status is impossible to interpret or very different from the recommended vocabulary: https://rs.gbif.org/vocabulary/gbif/type_status.xml
 
-# Required fields
+# Tested fields
 dwc:typeStatus
 
 # Implications and caveats

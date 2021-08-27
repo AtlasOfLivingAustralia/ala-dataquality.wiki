@@ -2,7 +2,7 @@
 
 Name and classification supplied can't be used to choose between 2 homonyms
 
-# Required fields
+# Tested fields
 
 scientificName, higher taxon fields
 

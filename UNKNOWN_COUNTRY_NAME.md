@@ -1,7 +1,7 @@
 # Description
 Unrecognised or unparseable country name
 
-# Required fields
+# Tested fields
 * dwc:country
 
 # Implications and caveats

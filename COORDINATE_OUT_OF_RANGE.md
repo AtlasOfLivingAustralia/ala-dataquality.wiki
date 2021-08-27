@@ -1,7 +1,7 @@
 # Description
 The supplied coordinates lie outside of the range for decimal lat/long values (-90⁄90, -180⁄180). 
 
-# Required fields
+# Tested fields
 * dwc:decimalLatitude
 * dwc:decimalLongitude
 * dwc:verbatimCoordinates

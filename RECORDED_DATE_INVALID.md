@@ -3,7 +3,7 @@
 # Description
 The recording date given cannot be interpreted because is invalid.
 
-# Required fields
+# Tested fields
 * dwc:eventDate
 * dwc:year
 * dwc:month

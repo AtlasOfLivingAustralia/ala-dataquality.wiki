@@ -1,7 +1,7 @@
 # Description
 Uncertainty in metres was not supplied with the record.
 
-# Required fields
+# Tested fields
 dwc:coordinateUncertaintyInMeters
 
 # Implications and caveats

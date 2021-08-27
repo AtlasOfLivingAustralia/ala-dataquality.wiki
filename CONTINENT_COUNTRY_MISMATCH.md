@@ -1,7 +1,7 @@
 # Description
 The interpreted continent and country do not match up. 
 
-# Required fields
+# Tested fields
 * dwc:continent
 * dwc:countryCode
 * dwc:country

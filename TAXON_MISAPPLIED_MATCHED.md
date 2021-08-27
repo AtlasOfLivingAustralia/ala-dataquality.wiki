@@ -6,7 +6,7 @@ This happens if the occurrence is associated with a specimen examined at a later
 * incorrect spelling of the correct identification 
 
 
-# Required fields
+# Tested fields
 * dwc:kingdom
 * dwc:phylum
 * dwc:class

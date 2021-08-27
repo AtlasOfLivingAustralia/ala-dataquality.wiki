@@ -3,7 +3,7 @@
 # Description
 The supplied longitude value places the coordinates outside of the indicated country. Negating the longitude value would result in a country match.
 
-# Required fields
+# Tested fields
 dwc:decimalLongitude
 dwc:country
 dwc:countryCode

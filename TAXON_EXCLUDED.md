@@ -1,7 +1,7 @@
 # Description
 The taxon is excluded as it should not be found in this location.
 
-# Required fields
+# Tested fields
 * dwc:kingdom
 * dwc:phylum
 * dwc:class

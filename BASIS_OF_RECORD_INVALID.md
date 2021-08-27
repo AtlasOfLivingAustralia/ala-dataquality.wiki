@@ -2,7 +2,7 @@
 The given basis of record is impossible to interpret or very different from the recommended vocabulary: http://rs.gbif.org/vocabulary/dwc/basis_of_record.xml
 See https://dwc.tdwg.org/terms/#dwc:basisOfRecord.
 
-# Required fields
+# Tested fields
 dwc:basisOfRecord
 
 # Implications and caveats

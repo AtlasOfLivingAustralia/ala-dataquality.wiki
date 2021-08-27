@@ -3,7 +3,7 @@
 # Description
 The georeference protocol used to provide location information was not supplied with the record.
 
-# Required fields
+# Tested fields
 * dwc:georeferenceProtocol
 
 # Implications and caveats

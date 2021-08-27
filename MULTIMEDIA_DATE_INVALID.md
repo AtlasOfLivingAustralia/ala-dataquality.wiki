@@ -1,7 +1,7 @@
 # Description
 An invalid date is given for the creation date of a multimedia object
 
-# Required fields
+# Tested fields
 dc:created (for the multimedia object)
 
 # Implications and caveats

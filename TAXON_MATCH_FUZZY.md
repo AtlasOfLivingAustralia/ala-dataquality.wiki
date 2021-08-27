@@ -3,7 +3,7 @@
 # Description
  Matching to the taxonomic backbone can only be done using a fuzzy, non-exact match.  
 
-# Required fields
+# Tested fields
 * dwc:kingdom
 * dwc:phylum
 * dwc:class

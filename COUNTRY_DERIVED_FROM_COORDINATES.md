@@ -3,7 +3,7 @@ If the country and country code are not supplied or cannot be matched to known v
 
 Lookup service used can be found here: https://github.com/gbif/geocode
 
-# Required fields
+# Tested fields
 * dwc:countryCode
 * dwc:country
 * dwc:decimalLatitude

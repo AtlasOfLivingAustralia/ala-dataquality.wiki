@@ -1,7 +1,7 @@
 # Description
 An occurrence status value supplied, but it was not a recognised value.
 
-# Required fields
+# Tested fields
 dwc:occurrenceStatus
 
 # Implications and caveats

@@ -1,7 +1,7 @@
 # Description
 The sensitivity information for this record cannot be interpreted.
 
-# Required fields
+# Tested fields
 * dwc: scientificName
 * dwc: taxonId
 * dwc: decimalLatitude

@@ -1,7 +1,7 @@
 # Description
 The date given gives the day as the first of the month.
 
-# Required fields
+# Tested fields
 * eventDate
 * datePrecision
 

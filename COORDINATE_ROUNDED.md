@@ -1,7 +1,7 @@
 # Description
 In the data interpretation the original coordinates are rounded to 6 decimals (~1m precision). 
 
-# Required fields
+# Tested fields
 * dwc:decimalLatitude
 * dwc:decimalLongitude
 

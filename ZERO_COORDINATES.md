@@ -2,7 +2,7 @@
 
 Latitude and longitude provided are both zero
 
-# Required fields
+# Tested fields
 
 decimalLatitude, decimalLongitude
 

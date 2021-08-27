@@ -3,7 +3,7 @@
 # Description
 The source of georeferencing information was not supplied with the record.
 
-# Required fields
+# Tested fields
 * dwc:georeferenceSources
 
 # Implications and caveats

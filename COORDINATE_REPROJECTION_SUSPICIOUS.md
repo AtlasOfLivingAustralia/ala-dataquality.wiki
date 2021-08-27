@@ -1,7 +1,7 @@
 # Description
 The reprojected coordinates result in a shift of greater than 0.1 decimal degrees.
 
-# Required fields
+# Tested fields
 dwc:geodeticDatum
 dwc:decimalLatitude
 dwc:decimalLongitude
