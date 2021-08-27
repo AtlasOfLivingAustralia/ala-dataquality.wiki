@@ -1,5 +1,5 @@
 # Description
-If the country and country code are not supplied or cannot be matched to known values, data interpretation derives their content from the decimal coordinates through a lookup service. 
+If the country and/or country code are not supplied or cannot be matched to known values, a data interpretation process derives their values from the decimal coordinates through a lookup service. 
 
 Lookup service used can be found here: https://github.com/gbif/geocode
 
