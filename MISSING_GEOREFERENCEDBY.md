@@ -1,7 +1,7 @@
 
 
 # Description
-A "georeferenced by" value was not supplied with the record.
+A "georeferenced by" value in the form of a person, group or organisation name was not supplied with the record.
 
 # Required fields
 * dwc:georeferencedBy
