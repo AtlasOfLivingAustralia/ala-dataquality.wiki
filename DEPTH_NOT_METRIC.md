@@ -10,7 +10,7 @@ Set if supplied depth is not given in the metric system, for example using feet 
 The Darwin Core standard specifies meters as the unit of measurement, values not using this measurement will be more difficult for data users to combine with other data.
 
 # Data Custodian Recommendations
-Review depth information. Convert to metres if using another unit of measurement.
+Review depth information. Convert to meters if using another unit of measurement.
 
 # Code reference
 
