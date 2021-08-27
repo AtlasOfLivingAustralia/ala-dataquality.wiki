@@ -28,7 +28,7 @@ This happens if the occurrence is associated with a specimen examined at a later
 
 Incorrect identification of the taxon associated with this occurrence record may result in incorrect search results for both the misapplied taxon and the correct one.
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 
 Review scientific name for occurrence record and revise if incorrect.
 

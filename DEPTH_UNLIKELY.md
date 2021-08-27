@@ -10,7 +10,7 @@ The values for minimum and maximum depth are negative or higher than 11000 (Mari
 * May indicate incorrect mapping when ingesting data.
 
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review supplied depth information.
 
 # Code reference

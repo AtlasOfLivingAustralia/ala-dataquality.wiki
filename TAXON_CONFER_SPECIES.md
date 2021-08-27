@@ -18,7 +18,7 @@ Confer species may also be used to express a possible identification, or signifi
 
 Indicates this record is not definitively identified.
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Update identification if, and when, the identification can be confirmed by further examination of the specimen and comparison to other examples of the species. 
 
 # Code reference

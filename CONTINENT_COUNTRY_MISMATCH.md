@@ -11,7 +11,7 @@ The interpreted continent and country do not match up.
 * May indicate the use of a default value for either continent or country. 
 * May indicate the use of an incorrect country code.
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review continent and country information supplied. 
 
 # Code reference

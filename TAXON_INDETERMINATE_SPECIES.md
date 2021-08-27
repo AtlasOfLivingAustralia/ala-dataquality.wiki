@@ -31,7 +31,7 @@ This may happen when the part of an organism used to identify the species is mis
 
 Indicates this record is not definitively identified.
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Where possible, review specimen to see if this occurrence can be definitively identified.
 
 

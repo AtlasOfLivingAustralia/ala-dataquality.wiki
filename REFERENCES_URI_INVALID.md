@@ -9,7 +9,7 @@ dc:references
 
 If there is more than one URL, the values have to be separated by a pipe symbol “|”. 
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review URL information provided.
 
 # Code reference

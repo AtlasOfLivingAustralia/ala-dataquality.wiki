@@ -22,7 +22,7 @@ The scientific name provided does not match any of the names lists used by the A
 * May indicate an incorrect scientific name or a scientific name not used in Australia.
 * The names lists used by the ALA are targeted to the Australian jurisdiction and may not be completely up to date with current taxonomic research and publication
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review scientific name provided and source names lists for currency. If the record can't be matched at a species level, consider matching to a higher taxon.
 
 # Code reference

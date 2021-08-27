@@ -14,7 +14,7 @@ The georeference protocol provides a description or reference to the methods use
 This makes it clear to the ALA and users of the record how location information should be interpreted.
 
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 If the georeference protocol is known, please supply it.
 
 # Code reference

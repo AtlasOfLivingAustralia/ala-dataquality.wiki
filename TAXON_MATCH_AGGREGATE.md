@@ -23,7 +23,7 @@ Matching to the taxonomic backbone can only be done on a species level, but the 
 
 Indicates this record is not definitively identified.
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review species and higher taxa ranks to see if rank can be definitively identified.
 
 

@@ -14,7 +14,7 @@ Required fields
 * This issue flags occurrences where the radius in metres for uncertainty doesn’t match the area associated with the supplied coordinate precision. This article helps to explain the areas given for different levels of coordinate precision.
 * This issue could indicate incorrect precision, or truncation or rounding of the coordinate data (most likely with trailing zeros)
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review the coordinate precision supplied and the coordinate uncertainty in metres.
 
 # Code reference

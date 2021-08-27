@@ -27,7 +27,7 @@ The taxon, while matched, also has an excluded match that should not be found in
 
 Indicates this record is unlikely to be accurate.
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review location and taxonomic data to see if this record is correct. 
 # Code reference
 [ALAOccurrenceIssue.TAXON_EXCLUDED_ASSOCIATED](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+TAXON_EXCLUDED_ASSOCIATED&type=Code)

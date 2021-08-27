@@ -10,7 +10,7 @@ Set if supplied elevation is not given in the metric system, for example using f
 # Implications and caveats
 Severity: Warning
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review elevation value given. Convert to metres.
 
 # Code reference

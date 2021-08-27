@@ -27,7 +27,7 @@ The species plural marker spp. is commonly used to indicate that there's either 
 Preferred usage would be to match the occurrence record to a higher level taxon where a direct match can be made (e.g. Genus) and give an individual count value for the number of specimens.
 
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review taxonomy to see if a higher level match can be made.
 
 

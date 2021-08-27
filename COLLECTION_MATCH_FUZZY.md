@@ -10,7 +10,7 @@ A match was found for the collection, but it was matched fuzzily, and so can't b
 
 A common case for this issue is when the name is used instead of the code or the identifier. 
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 To avoid fuzzy matches, data providers should use identifiers in addition to collection names.
 
 # Code reference

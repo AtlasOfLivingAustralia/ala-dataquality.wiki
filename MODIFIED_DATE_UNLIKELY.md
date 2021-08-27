@@ -10,7 +10,7 @@ dc:modified
 May indicate a date formatting error or transposition error.
 
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review date information supplied.
 
 # Code reference

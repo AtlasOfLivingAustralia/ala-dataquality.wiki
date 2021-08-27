@@ -27,7 +27,7 @@ The taxon match is based on similarity to words in the scientific name, but is n
 
 May indicate the record is not correctly matched.
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review match to see if correct.
 
 

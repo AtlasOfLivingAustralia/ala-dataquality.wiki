@@ -11,7 +11,7 @@ A Well-Known Text (WKT) representation of the shape (footprint, geometry) that d
 
 
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review spatial system used to define location information supplied and review the location footprint supplied.
 
 # Code reference

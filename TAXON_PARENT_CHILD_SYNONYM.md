@@ -28,7 +28,7 @@ If the rank of the taxon is not given for the occurrence, the ALA cannot know th
 
 May indicate a field mapping issue if taxonomic level information is available but not being processed by the ALA.
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 
 Review scientific name and taxonomic information provided.
 

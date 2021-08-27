@@ -11,7 +11,7 @@ dwc:decimalLongitude
 
 Indicates successful coordinate reprojection according to provided datum, but which results in a datum shift larger than 0.1 decimal degrees.
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review supplied coordinates and interpreted coordinates.
 
 # Code reference

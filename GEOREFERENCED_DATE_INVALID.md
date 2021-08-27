@@ -9,7 +9,7 @@ The date given for dwc:georeferencedDate is invalid and can't be interpreted.
 
 
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review the date given. Recommended best practice is to use a date that conforms to ISO 8601-1:2019.
 
 May also indicate a mapping error.

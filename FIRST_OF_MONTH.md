@@ -12,7 +12,7 @@ May indicate the date is only known or recorded to the Month.  Will be flagged i
 
 
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Check event date. Check if other records in the dataset from the same source have other day values.
 
 # Code reference

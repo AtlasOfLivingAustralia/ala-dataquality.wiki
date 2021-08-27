@@ -15,7 +15,7 @@ See https://dwc.tdwg.org/terms/#dwc:occurrenceStatus
 
 This issue may indicate a field mapping error, if uninterpretable values are being given for occurrence records.
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review occurrence status information.
 
 # Code reference

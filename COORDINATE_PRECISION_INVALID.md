@@ -10,7 +10,7 @@ dwc:coordinatePrecision
 * This article helps to explain the various levels of accuracy for different numbers of decimal coordinates.
 * Coordinate precision information should be provided as a decimal number.
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review the value given to ensure it refers to the number of decimal places used in the coordinates supplied.
 
 # Code reference

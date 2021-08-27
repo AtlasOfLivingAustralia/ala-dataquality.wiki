@@ -13,7 +13,7 @@ dwc: stateProvince
 May indicate incorrect coordinates or incorrect state / province information.
 
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review location information.
 
 # Code reference

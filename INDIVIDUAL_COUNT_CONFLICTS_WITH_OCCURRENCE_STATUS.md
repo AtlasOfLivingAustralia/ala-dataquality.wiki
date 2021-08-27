@@ -15,7 +15,7 @@ Where the occurrence status is "Absent", the individual count must equal 0.
 
 May indicate a field mapping error.
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review information supplied for individual count and occurrence status.
 
 # Code reference

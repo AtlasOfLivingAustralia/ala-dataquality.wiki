@@ -13,7 +13,7 @@ The supplied coordinates lie outside of the range for decimal lat/long values (-
 * This will flag the record as spatially invalid.
 * May indicate an interpretation error or an error in formatting
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review coordinates provided.
 
 # Code reference

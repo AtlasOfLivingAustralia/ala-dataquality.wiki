@@ -9,7 +9,7 @@ Unrecognised or unparseable country name
 * May indicate an incorrect or not recognised country name
 * ISO Country names are used: https://www.iso.org/iso-3166-country-codes.html
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review country information supplied.
 
 # Code reference

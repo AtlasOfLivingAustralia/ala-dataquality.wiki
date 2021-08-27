@@ -17,7 +17,7 @@ If the geodetic datum is missing or unreadable, but coordinates are supplied, th
 This may mean occurrence records are not given the correct location.
 
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review geodetic information and supply if possible. Review location of occurrence and where coordinates would position the occurrence using different geodetic datum information.
 
 # Code reference

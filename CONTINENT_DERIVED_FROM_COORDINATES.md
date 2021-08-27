@@ -10,7 +10,7 @@ If no value is supplied for the continent or if the values cannot be matched aga
 **Severity: Warning**
 * May indicate there is no continent information supplied, or it is incorrectly formatted.
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review continent information.
 
 # Code reference

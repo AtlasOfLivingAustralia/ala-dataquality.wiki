@@ -13,7 +13,7 @@ A common case for fuzzy matching is when the name is used instead of the code or
 
 
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 To avoid fuzzy matches, publishers should use identifiers in addition to names.
 
 # Code reference

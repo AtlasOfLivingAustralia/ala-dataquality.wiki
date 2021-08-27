@@ -7,7 +7,7 @@ The continent given cannot be matched to the vocabulary for continent name.
 # Implications and caveats
 **Severity: Warning**
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review continent information supplied.
 
 # Code reference

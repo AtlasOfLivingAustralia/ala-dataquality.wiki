@@ -27,7 +27,7 @@ Reasons include:
 * Formatting or spelling of the scientific name caused interpretation errors.  
 
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review scientific name for formatting or spelling errors.
 
 Review over time if this is a new name.

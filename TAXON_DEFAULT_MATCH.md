@@ -25,7 +25,7 @@ In addition to the scientific name field, the other fields listed above will be 
 
 Indicates this record is not definitively identified.
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review taxon information to see if this occurrence can be definitively identified.
 
 

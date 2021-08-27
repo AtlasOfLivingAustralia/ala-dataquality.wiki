@@ -11,7 +11,7 @@ Latitude and longitude provided are both zero
 * May indicate incorrect coordinates, a default value or no value provided
 * It is possible for both coordinates to  be zero although highly unlikely, this assertion needs to be reviewed in the context of the data set and the rest of the values in the record
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 
 Review coordinates provided
 

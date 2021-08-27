@@ -20,7 +20,7 @@ This issue is raised when the information received by the service cannot be inte
 If this information is not available or incomplete, the sensitive species rules for this combination of organism and location can't be applied and may incorrectly make sensitive data available.
 
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review taxonomic information and location information. Pleas contact the data management team if any problems are found - support@ala.org.au
 
 # Code reference

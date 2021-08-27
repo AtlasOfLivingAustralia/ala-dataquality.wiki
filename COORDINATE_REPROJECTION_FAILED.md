@@ -10,7 +10,7 @@ The given decimal latitude and longitude could not be reprojected to WGS84 based
 **Severity: Warning**
 May indicate the geodetic datum information supplied is incorrect.
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review geodetic datum information provided.
 
 # Code reference

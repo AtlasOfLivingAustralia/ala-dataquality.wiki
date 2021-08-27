@@ -12,7 +12,7 @@ May indicate a transposition of day and month.
 May indicate a mapping error.
 
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review georeferenced date.
 
 # Code reference

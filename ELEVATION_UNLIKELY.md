@@ -8,7 +8,7 @@ dwc:maximumElevationInMeters
 # Implications and caveats
 Severity: Warning
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review elevation value given.
 
 # Code reference

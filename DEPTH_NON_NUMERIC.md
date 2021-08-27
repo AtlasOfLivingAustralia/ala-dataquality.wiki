@@ -8,7 +8,7 @@ Required fields
 Severity: Warning
 May indicate incorrect mapping when ingesting data.
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review depth values. Values should be a numeric in metres.
 
 # Code reference

@@ -7,7 +7,7 @@ Coordinate uncertainty meters invalid
 # Implications and caveats
 **Severity: Warning**
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 
 # Code reference
 

@@ -14,7 +14,7 @@ Examples of invalid dates are:
 
 May indicate a date formatting or transposition error.
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review date modified format and values.
 
 # Code reference

@@ -13,7 +13,7 @@ Georeference sources should be supplied as a list (concatenated and separated) o
 
 The sources are particularly useful where a description of the location rather than coordinates are provided.
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 
 If georeference sources were used and are known, please supply them.
 

@@ -13,7 +13,7 @@ The georeference verification status is a categorical description of the extent 
 
 Darwin core suggests using a controlled vocabulary, see https://dwc.tdwg.org/terms/#dwc:georeferenceVerificationStatus
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 If a georeference verification status is known, please supply it.
 
 # Code reference

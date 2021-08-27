@@ -10,7 +10,7 @@ dwc:coordinateUncertaintyInMeters
 * Sensitive records in the ALA are generalised to 10 000m (10km) to protect threatened and endangered species from disturbance.
 * This issue may indicate a transposition error or an incorrect unit of measurement when supplying this data.
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review coordinate uncertainty information supplied.
 
 # Code reference

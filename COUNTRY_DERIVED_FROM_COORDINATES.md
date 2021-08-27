@@ -12,7 +12,7 @@ Lookup service used can be found here: https://github.com/gbif/geocode
 # Implications and caveats
 **Severity: Warning**
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review country and country code supplied.
 
 # Code reference

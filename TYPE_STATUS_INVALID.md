@@ -10,7 +10,7 @@ dwc:typeStatus
 May indicate a field mapping error or the use of abbreviations the ALA can't interpret.
 
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review type value given.
 
 # Code reference

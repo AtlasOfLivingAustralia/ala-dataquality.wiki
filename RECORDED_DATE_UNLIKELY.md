@@ -12,7 +12,7 @@ The recording date is highly unlikely, falling either into the future or represe
 
 May indicate a date formatting error.
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review date information provided.
 
 # Code reference

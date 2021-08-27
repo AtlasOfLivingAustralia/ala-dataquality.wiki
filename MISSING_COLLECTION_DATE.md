@@ -13,7 +13,7 @@ This means there is no event information for the record (year, month, day or tim
 Where an incomplete or ambiguous date has been given RECORDED_DATE_INVALID is used instead.
 
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review date information and supply if known.
 
 # Code reference

@@ -15,7 +15,7 @@ This article provides information on the point radius method of georeferencing a
 
 Where this value is not provided, or a very high value is provided, it indicates the accuracy of the coordinates may not be high.
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 If possible, provide a value for coordinate uncertainty in metres. This may be able to be determined from the methodology used to determine the coordinates.
 
 # Code reference

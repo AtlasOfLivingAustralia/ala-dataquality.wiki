@@ -16,7 +16,7 @@ Well-known text representation of coordinate reference systems (WKT or WKT-CRS) 
 Without this information the ALA is unable to confirm how the location footprint supplied should be interpreted.
 
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review spatial system used to define location information supplied.
 
 # Code reference

@@ -15,7 +15,7 @@ May indicate a field mapping error.
 Where a collection cannot be matched to the institution owning the collection, usage of the records will not be attributed to the institution.
 
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review collection and institution information supplied.
 
 # Code reference

@@ -12,7 +12,7 @@ The basis of record provides information on the process that produces an occurre
 
 The vocabulary used is the GBIF vocabulary for basis of record. This is based on the Darwin Core vocabulary: https://dwc.tdwg.org/terms/#dwc:basisOfRecord.  
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review the GBIF vocabulary and, if possible, provide a term or terms for basisOfRecord
 
 # Code reference

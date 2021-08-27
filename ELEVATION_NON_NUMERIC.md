@@ -8,7 +8,7 @@ The values for minimum and maximum elevation are non-numeric values and cannot b
 # Implications and caveats
 **Severity: Warning**
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review elevation value given. Provide a numeric value.
 
 # Code reference

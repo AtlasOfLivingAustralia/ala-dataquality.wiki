@@ -6,7 +6,7 @@ Coordinate precision uncertainty mismatch
 # Implications and caveats
 **Severity: Warning**
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 
 # Code reference
 

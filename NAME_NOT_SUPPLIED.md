@@ -13,7 +13,7 @@ The occurrence may still be able to be processed based on other taxonomic inform
 
 Not having either a scientific name or a vernacular name may indicate a field mapping error.
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review name information supplied, if a name is available for an occurrence, please supply it.
 
 # Code reference

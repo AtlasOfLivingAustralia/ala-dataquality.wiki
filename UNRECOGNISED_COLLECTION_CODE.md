@@ -10,7 +10,7 @@ Unrecognized collection code
 # Implications and caveats
 **Severity: Error**
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 
 # Code reference
 

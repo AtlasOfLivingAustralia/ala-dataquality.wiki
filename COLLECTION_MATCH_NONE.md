@@ -9,7 +9,7 @@ dwc:collectionID
 **Severity: Warning**
 The collection will not be associated with the records they have provided.  Searching via the collection name will not find the records.
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 If the collection has been previously registered with the ALA, ensure the correct collection code is given. If this is a new collection, contact the data management team to ensure the collection details have been correctly registered.
 
 # Code reference

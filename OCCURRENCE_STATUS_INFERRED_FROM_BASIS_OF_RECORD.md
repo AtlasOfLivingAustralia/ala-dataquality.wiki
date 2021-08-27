@@ -14,7 +14,7 @@ Specimen types include:
 * Fossil specimen
 * Living specimen
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review occurrence status information. If possible provide definitive occurrence status for record.
 
 # Code reference

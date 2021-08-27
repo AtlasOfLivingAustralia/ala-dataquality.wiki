@@ -9,7 +9,7 @@ dwc:individualCount
 
 May indicate field mapping error for occurrence status.
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review occurrence status information, if a definitive occurrence status can be given please supply it.
 
 # Code reference

@@ -26,7 +26,7 @@ Resemblance to another taxon suggesting a common descent, phylogenetic relations
 
 Indicates this is a qualified identification. 
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Update identification if, and when, the taxonomy of the species, species complex or group is resolved and published. 
 
 # Code reference

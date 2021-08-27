@@ -11,7 +11,7 @@ The date may not be expressed in a format recognised by the ALA.
 
 May indicate a field mapping error.
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review date information and format supplied.
 
 # Code reference

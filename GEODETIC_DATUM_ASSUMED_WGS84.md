@@ -10,7 +10,7 @@ The geodetic datum was not supplied or was unreadable. Coordinates were supplied
 May indicate a mapping error.
 
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 
 Review geodetic datum and coordinate information supplied.
 

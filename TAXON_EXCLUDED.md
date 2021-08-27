@@ -27,7 +27,7 @@ The taxon is excluded as it should not be found in this location.
 
 Indicates this record is unlikely to be accurate.
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review location and taxonomic data to see if this record is correct. If basis of record is specimen, review specimen.
 
 

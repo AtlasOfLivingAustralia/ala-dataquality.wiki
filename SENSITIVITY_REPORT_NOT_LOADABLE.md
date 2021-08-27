@@ -12,7 +12,7 @@ This could be because the sensitive data service was not available at the time t
 Sensitivity information may not be able to be interpreted for the record. This may mean the record is not obscured correctly.
 
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review species sensitivity to ensure the record has been correctly obscured. Please contact the ALA data team, support@ala.org.au, if any problems are found.
 
 # Code reference

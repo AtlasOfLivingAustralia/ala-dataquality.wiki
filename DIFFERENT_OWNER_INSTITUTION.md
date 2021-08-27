@@ -14,7 +14,7 @@ If the institution codes do not match up correctly, the trail of attribution bet
 May indicate a mapping error.
 
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review institution codes to ensure they are correctly mapped.
 
 # Code reference

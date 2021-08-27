@@ -13,7 +13,7 @@ dwc:countryCode
 May indicate a transcription or typographic error when entering coordinates.
 
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review latitude coordinate supplied.
 
 # Code reference

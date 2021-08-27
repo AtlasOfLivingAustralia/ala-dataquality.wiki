@@ -13,7 +13,7 @@ The recording date specified as the eventDate string and the individual year, mo
 May indicate a field mapping error.
 
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review date information supplied.
 
 # Code reference

@@ -9,7 +9,7 @@ Required fields
 **Severity: Warning**
 * May indicate incorrect mapping when ingesting data.
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review values given for depth.
 
 # Code reference

@@ -11,7 +11,7 @@ Coordinates seem to be swapped when testing against the interpreted country.
 * May indicate incorrect coordinates
 * Typically occurs with bad data mapping or source data error
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review coordinates provided.
 
 # Code reference

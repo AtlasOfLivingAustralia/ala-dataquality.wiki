@@ -12,7 +12,7 @@ decimalLatitude, decimalLongitude
 
 Coordinate values are incorrect, may be data entry error, incorrect data mapping or data transposition error
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 
 review coordinates provided
 
