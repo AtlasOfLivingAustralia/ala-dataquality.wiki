@@ -1,5 +1,5 @@
 # Description
-The values for minimum and maximum depth appear to the swapped. 
+The values for minimum and maximum depth appear to have been swapped. 
 
 Required fields
 * dwc:minimumDepthInMeters
