@@ -1,5 +1,5 @@
 # Description
-The supplied coordinates lie outside of the range for decimal lat/long values (-90⁄90, -180⁄180). 
+The supplied coordinates lie outside of the range for decimal latitude and longitude values (-90⁄90, -180⁄180). 
 
 # Required fields
 * dwc:decimalLatitude
