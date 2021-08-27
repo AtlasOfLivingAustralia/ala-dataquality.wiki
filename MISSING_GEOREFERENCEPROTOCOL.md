@@ -1,7 +1,7 @@
 
 
 # Description
-The georeference protocol used to provide location information was not supplied with the record.
+The georeference protocol used to determine location information was not supplied with the record.
 
 # Required fields
 * dwc:georeferenceProtocol
