@@ -1,4 +1,4 @@
-Coordinates are the exact centre of the state or territory
+Coordinates provided are the exact geographical centre of the state or territory
 
 # Required fields
 * stateProvince
