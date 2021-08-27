@@ -1,6 +1,8 @@
 
 # Description
-Coordinates don't match the supplied state or territory
+Coordinates don't match the supplied state or territory. 
+
+A data interpretation process will alter the state or territory name to match the coordinates provided. The supplied state or territory name will show as "original value" and the interpreted state or territory will show as the "processed value"
 
 # Required fields
 dwc: decimalLatitude
