@@ -1,5 +1,6 @@
 # Description
-Latitude and longitude provided are both zero
+Latitude and longitude provided are both zero. 
+This set of coordinates is known as Null Island - an imaginary but apparently well-visited place in the South Atlantic Ocean
 
 # Required fields
 * decimalLatitude
