@@ -1,5 +1,5 @@
 # Description
-The values for minimum and maximum depth are negative or higher than 11000 (Mariana Trench depth in meters). 
+The values for minimum and maximum depth are negative or greater than 11000 m (which is the depth of the Mariana Trench in meters). 
 
 # Required fields
 * dwc:minimumDepthInMeters
