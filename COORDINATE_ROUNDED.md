@@ -1,5 +1,5 @@
 # Description
-In the data interpretation the original coordinates are rounded to 6 decimals (~1m precision). 
+In the data interpretation the original coordinates as supplied are rounded to 6 decimals (~1m precision). 
 
 # Required fields
 * dwc:decimalLatitude
@@ -7,10 +7,12 @@ In the data interpretation the original coordinates are rounded to 6 decimals (~
 
 # Implications and caveats
 **Severity: Comment**
-* Higher levels of coordinate precision are generally not valuable for biodiversity occurrence records. Rounding to 6 decimal places simplifies some processing.
+* Higher levels of coordinate precision  (more decimal places indicating a precision to less than 1m square) are generally not valuable for biodiversity occurrence records. Rounding to 6 decimal places simplifies some processing.
 * This article helps to explain the areas given for different levels of coordinate precision: https://www.explainxkcd.com/wiki/index.php/2170:_Coordinate_Precision
 
 # Data Custodian Recommendations
+
+No action is required.
 
 # Code reference
 
