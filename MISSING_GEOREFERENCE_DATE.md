@@ -1,5 +1,5 @@
 # Description
-No date has been supplied for the georeference date.
+No date has been supplied for when the occurrence was georeferenced.
 
 # Required fields
 dwc:georefencedDate
