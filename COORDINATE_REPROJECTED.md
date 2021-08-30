@@ -6,9 +6,12 @@ dwc:geodeticDatum
 
 # Implications and caveats
 **Severity: Comment**
-This issue is for information only and indicates interpretation of the coordinates.
+
+This alert is for information only and indicates interpretation of the coordinates.
 
 # Data Custodian Recommendations
+
+No action needs to be taken.
 
 # Code reference
 
