@@ -25,12 +25,12 @@ Potential causes of this issue may be:
 # Implications and caveats
 **Severity: Warning**
 
-Indicates this record is not definitively identified.
+Indicates this record cannot be accurately matched into the taxonomic backbone.
 
 May indicate a field mapping or transposition error.
 
 # Data Custodian Recommendations
-Review taxon information.
 
+Review taxon information.
 
 # Code reference
