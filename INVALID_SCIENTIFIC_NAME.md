@@ -9,7 +9,7 @@ The scientific name provided is not structured as a valid scientific name. Also 
 
 **Severity:** Error
 
-May indicate an typographic error or a transposition error where data from another field has been read as the scientific name
+May indicate an typographic error or a transposition error where data from another field has been read as the scientific name. May also indicate where unexpected characters, such as quote marks, are included in the name, or where value for genus or species is given as "sp." or variants on that. 
 
 # Data  Custodian Recommendations
 
