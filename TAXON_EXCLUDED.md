@@ -1,5 +1,5 @@
 # Description
-The taxon is excluded as it should not be found in this location.
+The taxon is excluded as it should not be found in Australia.
 
 # Required fields
 * dwc:kingdom
@@ -25,7 +25,7 @@ The taxon is excluded as it should not be found in this location.
 # Implications and caveats
 **Severity: Warning**
 
-Indicates this record is unlikely to be accurate.
+Indicates the taxonomic identification of this record may not be accurate.
 
 # Data Custodian Recommendations
 Review location and taxonomic data to see if this record is correct. If basis of record is specimen, review specimen.
