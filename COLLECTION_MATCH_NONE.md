@@ -2,12 +2,12 @@
 No match was found in for the collection code supplied. Either the entry doesn’t exist or it has a different code. 
 
 # Required fields
-dwc:collectionCode
-
-dwc:collectionID
+* dwc:collectionCode
+* dwc:collectionID
 
 # Implications and caveats
 **Severity: Warning**
+
 The collection will not be associated with the records they have provided.  Searching via the collection name will not find the records.
 
 # Data Custodian Recommendations
