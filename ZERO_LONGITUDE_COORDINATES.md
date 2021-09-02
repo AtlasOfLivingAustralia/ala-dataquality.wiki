@@ -1,6 +1,6 @@
 Longitude value provided is zero
 
-# Tested fields
+# Related fields
 
 decimalLongitude
 

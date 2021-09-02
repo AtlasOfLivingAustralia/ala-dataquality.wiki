@@ -1,8 +1,8 @@
 # Description
 The date given for reoreferenced date is prior to the event date or some time after the date the record is being ingested.
 
-# Tested fields
-* dwc:georefencedDate
+# Related fields
+* dwc:georeferencedDate
 
 # Implications and caveats
 **Severity: Warning**
@@ -17,3 +17,4 @@ Review georeferenced date.
 
 # Code reference
 [OccurrenceIssue.GEOREFERENCED_DATE_UNLIKELY](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+GEOREFERENCED_DATE_UNLIKELY&type=Code)
+

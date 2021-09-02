@@ -1,9 +1,12 @@
 # Description
 Latitude and longitude provided are both zero
 
-# Tested fields
-* decimalLatitude
-* decimalLongitude
+# Related fields
+* dwc:verbatimCoordinates
+* dwc:verbatimLatitude
+* dwc:decimalLongitude
+* dwc:verbatimLongitude
+* dwc:decimalLatitude
 
 # Implications and caveats
 **Severity: Error**
@@ -20,3 +23,4 @@ Review coordinates provided
 
 # Replaces
 [zeroCoordinates](./ZERO_COORDINATES)
+

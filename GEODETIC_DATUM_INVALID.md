@@ -1,8 +1,8 @@
 # Description
 The geodetic datum was not supplied or was unreadable.
 
-# Tested fields
-* dwc: geodeticDatum
+# Related fields
+* dwc:geodeticDatum
 
 # Implications and caveats
 **Severity: Comment**
@@ -18,4 +18,5 @@ Review geodetic datum and coordinate information supplied.
 [OccurrenceIssue.GEODETIC_DATUM_INVALID](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+GEODETIC_DATUM_INVALID&type=Code)
 
 # Replaces
-[invalidGeodeticDatum](./INVALID_GEODETICDATUM)
+unrecognizedGeodeticDatum
+

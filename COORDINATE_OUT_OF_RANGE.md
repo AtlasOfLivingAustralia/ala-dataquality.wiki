@@ -1,12 +1,12 @@
 # Description
 The supplied coordinates lie outside of the range for decimal lat/long values (-90⁄90, -180⁄180). 
 
-# Tested fields
-* dwc:decimalLatitude
-* dwc:decimalLongitude
+# Related fields
 * dwc:verbatimCoordinates
 * dwc:verbatimLatitude
+* dwc:decimalLongitude
 * dwc:verbatimLongitude
+* dwc:decimalLatitude
 
 # Implications and caveats
 **Severity: Warning**
@@ -20,4 +20,5 @@ Review coordinates provided.
 [OccurrenceIssue.COORDINATE_OUT_OF_RANGE](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+COORDINATE_OUT_OF_RANGE&type=Code)
 
 # Replaces
-coordinatesOutOfRange
+[coordinatesOutOfRange](./COORDINATES_OUT_OF_RANGE)
+

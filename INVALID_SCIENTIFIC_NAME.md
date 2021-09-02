@@ -1,9 +1,20 @@
 # Description
 The scientific name provided is not structured as a valid scientific name. Also catches rank values or values such as "UNKNOWN"
 
-# Tested fields
-
+# Related fields
+* dwc:kingdom
+* dwc:phylum
+* dwc:class
+* dwc:order
+* dwc:family
+* dwc:genus
 * dwc:scientificName
+* dwc:scientificNameAuthorship
+* genericName
+* dwc:specificEpithet
+* dwc:infraspecificEpithet
+* dwc:taxonRank
+* dwc:vernacularName
 
 # Implications and caveats
 
@@ -20,3 +31,4 @@ review scientific name provided
 
 # Replaces
 invalidScientificName
+

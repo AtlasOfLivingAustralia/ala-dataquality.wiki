@@ -1,9 +1,9 @@
 # Description
 The country or countryCode given is either unparseable or cannot be matched to the vocabulary for country names.
 
-# Tested fields
-* dwc:country
+# Related fields
 * dwc:countryCode
+* dwc:country
 
 # Implications and caveats
 **Severity: Warning**
@@ -15,3 +15,4 @@ Review country information supplied.
 
 # Code reference
 [OccurrenceIssue.COUNTRY_INVALID](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+COUNTRY_INVALID&type=Code)
+

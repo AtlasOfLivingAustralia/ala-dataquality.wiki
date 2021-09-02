@@ -1,9 +1,9 @@
 # Description
 The collection cannot be determined from the information provided.
 
-# Tested fields
-**collectionCode**
-**collectionID**
+# Related fields
+* dwc:collectionID
+* dwc:collectionCode
 
 # Implications and caveats
 **Severity: Warning**
@@ -15,3 +15,4 @@ If the collection has been previously registered with the ALA, ensure the correc
 
 # Code reference
 [OccurrenceIssue.AMBIGUOUS_COLLECTION](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+AMBIGUOUS_COLLECTION&type=Code)
+

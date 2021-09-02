@@ -1,8 +1,13 @@
 # Description
 Uncertainty in metres was not supplied with the record.
 
-# Tested fields
-dwc:coordinateUncertaintyInMeters
+# Related fields
+* dwc:decimalLatitude
+* dwc:decimalLongitude
+* dwc:verbatimLatitude
+* dwc:verbatimLongitude
+* dwc:verbatimCoordinates
+* dwc:geodeticDatum
 
 # Implications and caveats
 **Severity: Warning**
@@ -169,3 +174,4 @@ _Note: CUD of earlier versions has been abandoned in favour of recording verbati
 
 # Replaces
 uncertaintyNotSpecified
+

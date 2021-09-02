@@ -2,7 +2,7 @@
 
 The occurrence is  cultivated or escaped from captivity.
 
-# Tested fields
+# Related fields
 
 establishmentMeans
 

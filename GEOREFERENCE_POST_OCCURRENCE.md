@@ -1,9 +1,11 @@
 # Description
 The record was georeferenced after recording.
 
-# Tested fields
+# Related fields
 * dwc:eventDate
-* dwc:georeferencedDate
+* dwc:year
+* dwc:month
+* dwc:day
 
 # Implications and caveats
 **Severity: Warning**
@@ -19,3 +21,4 @@ Review any other location information supplied for the record. Cooridinate uncer
 
 # Replaces
 georefPostDate
+

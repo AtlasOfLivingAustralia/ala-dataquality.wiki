@@ -1,7 +1,7 @@
 # Description
 The values for minimum and maximum depth appear to the swapped. 
 
-Tested fields
+Related fields
 * dwc:minimumDepthInMeters
 * dwc:maximumDepthInMeters
 
@@ -17,3 +17,4 @@ Review values given for depth.
 
 # Replaces
 [minMaxDepthReversed](./MIN_MAX_DEPTH_REVERSED)
+

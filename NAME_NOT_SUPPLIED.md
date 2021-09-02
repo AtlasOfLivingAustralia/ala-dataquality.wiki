@@ -1,9 +1,19 @@
 # Description
 No values were given for either scientific name or vernacular name.
 
-# Tested fields
+# Related fields
+* dwc:kingdom
+* dwc:phylum
+* dwc:class
+* dwc:order
+* dwc:family
+* dwc:genus
 * dwc:scientificName
-* dwc:scientificNameID
+* dwc:scientificNameAuthorship
+* genericName
+* dwc:specificEpithet
+* dwc:infraspecificEpithet
+* dwc:taxonRank
 * dwc:vernacularName
 
 # Implications and caveats
@@ -21,3 +31,4 @@ Review name information supplied, if a name is available for an occurrence, plea
 
 # Replaces
 nameNotSupplied
+

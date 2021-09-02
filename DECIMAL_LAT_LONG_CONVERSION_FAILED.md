@@ -2,7 +2,7 @@
 
 Conversion of provided decimal latitude and longitude to WGS84 failed
 
-# Tested fields
+# Related fields
 
 decimalLatitude, decimalLongitude, geodeticDatum
 

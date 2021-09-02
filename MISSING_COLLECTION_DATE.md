@@ -2,8 +2,11 @@
 # Description
 No eventDate has been given for the occurrence.
 
-# Tested fields
+# Related fields
 * dwc:eventDate
+* dwc:year
+* dwc:month
+* dwc:day
 
 # Implications and caveats
 **Severity: Warning**
@@ -21,3 +24,4 @@ Review date information and supply if known.
 
 # Replaces
 missingCollectionDate
+

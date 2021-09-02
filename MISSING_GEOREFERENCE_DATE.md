@@ -1,8 +1,14 @@
 # Description
 No date has been supplied for the georeference date.
 
-# Tested fields
-dwc:georefencedDate
+# Related fields
+* dwc:georeferencedBy
+* dwc:georeferencedDate
+* dwc:georeferenceRemarks
+* dwc:georeferenceProtocol
+* dwc:georeferenceSources
+* dwc:georeferenceVerificationStatus
+* dwc:geodeticDatum
 
 # Implications and caveats
 **Severity: Warning**
@@ -15,3 +21,4 @@ If a georeference is available in the data, please provide it.
 
 # Code reference
 [ALAOccurrenceIssue.MISSING_GEOREFERENCE_DATE](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+MISSING_GEOREFERENCE_DATE&type=Code)
+

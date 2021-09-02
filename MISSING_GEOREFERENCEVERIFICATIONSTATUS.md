@@ -3,8 +3,14 @@
 # Description
 The georeference verification status was not supplied with the record.
 
-# Tested fields
+# Related fields
+* dwc:georeferencedBy
+* dwc:georeferencedDate
+* dwc:georeferenceRemarks
+* dwc:georeferenceProtocol
+* dwc:georeferenceSources
 * dwc:georeferenceVerificationStatus
+* dwc:geodeticDatum
 
 # Implications and caveats
 **Severity: Warning**
@@ -21,3 +27,4 @@ If a georeference verification status is known, please supply it.
 
 # Replaces
 missingGeoreferenceVerificationStatus
+

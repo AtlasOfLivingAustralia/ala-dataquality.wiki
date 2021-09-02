@@ -3,8 +3,14 @@
 # Description
 A "georeferenced by" value was not supplied with the record.
 
-# Tested fields
+# Related fields
 * dwc:georeferencedBy
+* dwc:georeferencedDate
+* dwc:georeferenceRemarks
+* dwc:georeferenceProtocol
+* dwc:georeferenceSources
+* dwc:georeferenceVerificationStatus
+* dwc:geodeticDatum
 
 # Implications and caveats
 **Severity: Warning**
@@ -21,3 +27,4 @@ If information about the person, group or organisation providing georeferencing 
 
 # Replaces
 missingGeorefencedBy
+

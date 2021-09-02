@@ -1,8 +1,8 @@
 # Description
 The individual count value is not a positive integer.
 
-# Tested fields
-* individualCount
+# Related fields
+* dwc:individualCount
 
 # Implications and caveats
 **Severity: Warning**
@@ -14,3 +14,4 @@ Review values given for individual count. If group values are given, for example
 
 # Code reference
 [OccurrenceIssue.INDIVIDUAL_COUNT_INVALID](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+INDIVIDUAL_COUNT_INVALID&type=Code)
+

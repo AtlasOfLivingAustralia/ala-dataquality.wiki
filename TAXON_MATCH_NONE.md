@@ -2,18 +2,18 @@ Matching to the taxonomic backbone cannot be done because there was no match at 
 
 The scientific name provided does not match any of the names lists used by the ALA. For a full explanation of the ALA name matching process see https://github.com/AtlasOfLivingAustralia/ala-name-matching
 
-# Tested fields
-* kingdom
-* phylum
-* class
-* order
-* family
-* genus
-* specificEpithet
-* scientificNameAuthorship
-* scientificName
-* infraspecificEpithet
+# Related fields
+* dwc:family
+* dwc:specificEpithet
+* dwc:phylum
+* dwc:order
+* dwc:scientificNameAuthorship
 * genericName
+* dwc:kingdom
+* dwc:genus
+* dwc:class
+* dwc:infraspecificEpithet
+* dwc:scientificName
 
 # Implications and caveats
 **Severity:** Warning
@@ -30,3 +30,4 @@ Review scientific name provided and source names lists for currency. If the reco
 
 # Replaces
 [nameNotRecognised](./NAME_NOT_RECOGNISED)
+

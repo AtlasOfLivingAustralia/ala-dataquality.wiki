@@ -1,8 +1,8 @@
 # Description
 Where the individual count for a record is equal to or greater than 1, the occurrence status is assumed to be "Present".
 
-# Tested fields
-dwc:individualCount
+# Related fields
+* dwc:occurrenceStatus
 
 # Implications and caveats
 **Severity: Warning**
@@ -14,3 +14,4 @@ Review occurrence status information, if a definitive occurrence status can be g
 
 # Code reference
 [OccurrenceIssue.OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT&type=Code)
+

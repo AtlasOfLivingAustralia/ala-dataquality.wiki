@@ -3,8 +3,14 @@
 # Description
 The source of georeferencing information was not supplied with the record.
 
-# Tested fields
+# Related fields
+* dwc:georeferencedBy
+* dwc:georeferencedDate
+* dwc:georeferenceRemarks
+* dwc:georeferenceProtocol
 * dwc:georeferenceSources
+* dwc:georeferenceVerificationStatus
+* dwc:geodeticDatum
 
 # Implications and caveats
 **Severity: Warning**
@@ -22,3 +28,4 @@ If georeference sources were used and are known, please supply them.
 
 # Replaces
 missingGeoreferenceSources
+

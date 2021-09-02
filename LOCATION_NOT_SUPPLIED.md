@@ -1,8 +1,12 @@
 # Description
 No indication of location (coordinates, locality, polygon, location ID, verbatim coordinates) supplied.
 
-# Tested fields
-
+# Related fields
+* dwc:decimalLatitude
+* dwc:decimalLongitude
+* dwc:verbatimLatitude
+* dwc:verbatimLongitude
+* dwc:verbatimCoordinates
 
 # Implications and caveats
 **Severity: Warning**
@@ -20,3 +24,4 @@ Review location information supplied.
 
 # Replaces
 locationNotSupplied
+

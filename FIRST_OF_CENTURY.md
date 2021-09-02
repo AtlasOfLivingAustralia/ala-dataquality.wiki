@@ -3,9 +3,11 @@
 # Description
 May indicate the date is only known or recorded to the Century.  Flag if there is no date precision data. 
 
-# Tested fields
-* eventDate
-* datePrecision
+# Related fields
+* dwc:eventDate
+* dwc:year
+* dwc:month
+* dwc:day
 
 # Implications and caveats
 **Severity: Warning**
@@ -21,3 +23,4 @@ Check dates and if possible supply a date precision.
 
 # Replaces
 firstOfCentury
+

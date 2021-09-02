@@ -2,22 +2,20 @@
 # Description
 The supplied name contains a species plural marker and cannot be accurately matched onto a single species.
 
-# Tested fields
+# Related fields
 * dwc:kingdom
 * dwc:phylum
 * dwc:class
 * dwc:order
 * dwc:family
-* dwc:subfamily
 * dwc:genus
-* dwc:subgenus
-* dwc:specificEpithet
-* dwc:scientificNameAuthorship
 * dwc:scientificName
+* dwc:scientificNameAuthorship
+* genericName
+* dwc:specificEpithet
 * dwc:infraspecificEpithet
-* dwc:infragenericEpithet
-* dwc:genericName
-
+* dwc:taxonRank
+* dwc:vernacularName
 
 # Implications and caveats
 **Severity: Warning**
@@ -33,3 +31,4 @@ Review taxonomy to see if a higher level match can be made.
 
 # Code reference
 [ALAOccurrenceIssue.TAXON_SPECIES_PLURAL](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+TAXON_SPECIES_PLURAL&type=Code)
+

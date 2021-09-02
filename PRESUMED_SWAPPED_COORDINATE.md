@@ -1,9 +1,11 @@
 # Description
 Coordinates seem to be swapped when testing against the interpreted country. 
-# Tested fields
-* dwc:decimalLatitude
+# Related fields
+* dwc:verbatimCoordinates
+* dwc:verbatimLatitude
 * dwc:decimalLongitude
-* dwc:country
+* dwc:verbatimLongitude
+* dwc:decimalLatitude
 
 # Implications and caveats
 **Severity: Warning**
@@ -19,3 +21,4 @@ Review coordinates provided.
 
 # Replaces
 [invertedCoordinates](./INVERTED_COORDINATES)
+

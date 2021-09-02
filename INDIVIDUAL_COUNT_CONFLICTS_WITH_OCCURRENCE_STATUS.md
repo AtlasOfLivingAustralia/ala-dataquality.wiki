@@ -1,11 +1,8 @@
 # Description
 When the values for individual count and occurrence status are compared, there is a conflict.
 
-# Tested fields
-* individualCount
-* occurrenceStatus
-
-These fields are not in the Darwin Core standard.
+# Related fields
+* dwc:individualCount
 
 # Implications and caveats
 **Severity: Warning**
@@ -20,3 +17,4 @@ Review information supplied for individual count and occurrence status.
 
 # Code reference
 [OccurrenceIssue.INDIVIDUAL_COUNT_CONFLICTS_WITH_OCCURRENCE_STATUS](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+INDIVIDUAL_COUNT_CONFLICTS_WITH_OCCURRENCE_STATUS&type=Code)
+

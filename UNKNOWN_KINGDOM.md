@@ -1,8 +1,19 @@
 Kingdom provided doesn't match a known kingdom e.g. Animalia, Plantae
 
-# Tested fields
-
-* kingdom
+# Related fields
+* dwc:kingdom
+* dwc:phylum
+* dwc:class
+* dwc:order
+* dwc:family
+* dwc:genus
+* dwc:scientificName
+* dwc:scientificNameAuthorship
+* genericName
+* dwc:specificEpithet
+* dwc:infraspecificEpithet
+* dwc:taxonRank
+* dwc:vernacularName
 
 # Implications and caveats
 
@@ -19,3 +30,4 @@ review scientific name and taxonomy provided
 
 # Replaces
 unknownKingdom
+

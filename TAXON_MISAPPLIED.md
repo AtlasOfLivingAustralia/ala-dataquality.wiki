@@ -4,22 +4,20 @@ A specimen occurrence published with that name has subsequently been recognised 
 This happens if the occurrence is associated with a specimen examined at a later point and found to not be the taxon identified. The name may be misapplied through: 
 * incorrect spelling of the correct identification 
 
-# Tested fields
+# Related fields
 * dwc:kingdom
 * dwc:phylum
 * dwc:class
 * dwc:order
 * dwc:family
-* dwc:subfamily
 * dwc:genus
-* dwc:subgenus
-* dwc:specificEpithet
-* dwc:scientificNameAuthorship
 * dwc:scientificName
+* dwc:scientificNameAuthorship
+* genericName
+* dwc:specificEpithet
 * dwc:infraspecificEpithet
-* dwc:infragenericEpithet
-* dwc:genericName
-
+* dwc:taxonRank
+* dwc:vernacularName
 
 # Implications and caveats
 **Severity: Warning**
@@ -32,3 +30,4 @@ Review scientific name for occurrence record and revise if incorrect.
 
 # Code reference
 [ALAOccurrenceIssue.TAXON_MISAPPLIED](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+TAXON_MISAPPLIED&type=Code)
+

@@ -1,8 +1,15 @@
 # Description
 Unrecognised or unparseable country name
 
-# Tested fields
+# Related fields
+* dwc:decimalLatitude
+* dwc:decimalLongitude
+* dwc:verbatimLatitude
+* dwc:verbatimLongitude
+* dwc:verbatimCoordinates
+* dwc:geodeticDatum
 * dwc:country
+* dwc:countryCode
 
 # Implications and caveats
 **Severity: Warning**
@@ -17,3 +24,4 @@ Review country information supplied.
 
 # Replaces
 unknownCountry
+

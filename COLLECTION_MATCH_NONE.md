@@ -1,9 +1,9 @@
 # Description
 No match was found in for the collection code supplied. Either the entry doesn’t exist or it has a different code. 
 
-# Tested fields
-dwc:collectionCode
-dwc:collectionID
+# Related fields
+* dwc:collectionID
+* dwc:collectionCode
 
 # Implications and caveats
 **Severity: Warning**
@@ -16,4 +16,5 @@ If the collection has been previously registered with the ALA, ensure the correc
 [OccurrenceIssue.COLLECTION_MATCH_NONE](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+COLLECTION_MATCH_NONE&type=Code)
 
 # Replaces
-unrecognisedCollectionCode
+[unrecognisedCollectionCode](./UNRECOGNISED_COLLECTION_CODE)
+

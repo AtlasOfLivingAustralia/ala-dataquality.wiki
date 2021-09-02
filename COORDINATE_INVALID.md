@@ -4,12 +4,12 @@ The supplied coordinates cannot be interpreted.
 # Description
  A coordinate value is given in some form, but we are unable to interpret it. Possible reasons include coordinates that fall out of range (larger/lower than 90/-90 or 180/-180, depending) or text values that cannot be interpreted. 
 
-# Tested fields
-* dwc:decimalLatitude
-* dwc:decimalLongitude
+# Related fields
 * dwc:verbatimCoordinates
 * dwc:verbatimLatitude
+* dwc:decimalLongitude
 * dwc:verbatimLongitude
+* dwc:decimalLatitude
 
 # Implications and Caveats
 **Severity: Warning**
@@ -22,3 +22,4 @@ Review coordinates provided. Review format for coordinates.
 
 # Code reference
 [OccurrenceIssue.COORDINATE_INVALID](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+COORDINATE_INVALID&type=Code)
+

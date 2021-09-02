@@ -1,8 +1,8 @@
 # Description
 The geodetic datum was not supplied or was unreadable. Coordinates were supplied and are assumed to be WGS84.
 
-# Tested fields
-* dwc: geodeticDatum
+# Related fields
+* dwc:geodeticDatum
 
 # Implications and caveats
 **Severity: Comment**
@@ -19,3 +19,4 @@ Review geodetic datum and coordinate information supplied.
 
 # Replaces
 geodeticDatumAssumedWgs84
+

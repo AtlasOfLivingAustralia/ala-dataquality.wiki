@@ -2,7 +2,7 @@
 
 The scientific name provided in the record does not match the expected taxonomic scope of the resource e.g. Mammal records attributed to bird watch group
 
-# Tested fields
+# Related fields
 
 scientificName, other taxon fields, taxonomic hints from collectory record
 

@@ -1,6 +1,6 @@
 # Description
 The coordinate uncertainty in metres does not match the number of decimal places given for coordinate precision.
-Tested fields
+Related fields
 * dwc:coordinatePrecision
 * dwc:decimalLatitude
 * dwc:decimalLongitude

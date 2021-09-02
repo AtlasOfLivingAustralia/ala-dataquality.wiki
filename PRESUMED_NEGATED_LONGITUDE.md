@@ -3,10 +3,12 @@
 # Description
 The supplied longitude value places the coordinates outside of the indicated country. Negating the longitude value would result in a country match.
 
-# Tested fields
-dwc:decimalLongitude
-dwc:country
-dwc:countryCode
+# Related fields
+* dwc:verbatimCoordinates
+* dwc:verbatimLatitude
+* dwc:decimalLongitude
+* dwc:verbatimLongitude
+* dwc:decimalLatitude
 
 # Implications and caveats
 **Severity: Warning**
@@ -22,3 +24,4 @@ Review longitude coordinate supplied.
 
 # Replaces
 [negatedLongitude](./NEGATED_LONGITUDE)
+

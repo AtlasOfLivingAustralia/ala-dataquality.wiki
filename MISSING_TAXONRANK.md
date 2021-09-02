@@ -3,8 +3,20 @@
 # Description
 A taxonomic rank was not supplied with the record.
 
-# Tested fields
+# Related fields
+* dwc:kingdom
+* dwc:phylum
+* dwc:class
+* dwc:order
+* dwc:family
+* dwc:genus
+* dwc:scientificName
+* dwc:scientificNameAuthorship
+* genericName
+* dwc:specificEpithet
+* dwc:infraspecificEpithet
 * dwc:taxonRank
+* dwc:vernacularName
 
 # Implications and caveats
 **Severity: Warning**
@@ -21,3 +33,4 @@ If the taxonomic rank is known, please supply it.
 
 # Replaces
 missingTaxonRank
+

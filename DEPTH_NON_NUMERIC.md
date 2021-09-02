@@ -1,6 +1,6 @@
 # Description
 The values for minimum and maximum elevation are non-numeric values and cannot be interpreted. 
-Tested fields
+Related fields
 * dwc:minimumDepthInMeters
 * dwc:maximumDepthInMeters
 
@@ -16,3 +16,4 @@ Review depth values. Values should be a numeric in metres.
 
 # Replaces
 depthNonNumeric
+

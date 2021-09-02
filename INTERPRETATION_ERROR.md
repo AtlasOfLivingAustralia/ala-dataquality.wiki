@@ -1,8 +1,7 @@
 # Description
 An error occurred during interpretation, leaving the record interpretation incomplete.
 
-# Tested fields
-
+# Related fields
 
 # Implications and caveats
 **Severity: Error**
@@ -14,3 +13,4 @@ Review record and check for missing or incorrectly mapped information.
 
 # Code reference
 [OccurrenceIssue.INTERPRETATION_ERROR](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+INTERPRETATION_ERROR&type=Code)
+

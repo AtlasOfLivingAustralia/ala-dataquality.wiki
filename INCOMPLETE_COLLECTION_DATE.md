@@ -2,7 +2,7 @@
 
 The supplied collection date is missing a day and/or month component
 
-# Tested fields
+# Related fields
 
 eventDate, day, month
 

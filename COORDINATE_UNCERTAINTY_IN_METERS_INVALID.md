@@ -1,7 +1,7 @@
 # Description
 The value given for Coordinate uncertainty in meters, indicating the radius of uncertainty around the given decimal coordinates, is not a valid number, or lies outside a plausible range. 
 
-# Tested fields
+# Related fields
 dwc:coordinateUncertaintyInMeters
 
 # Implications and caveats

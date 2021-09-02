@@ -1,10 +1,13 @@
 # Description
 The given decimal latitude and longitude could not be reprojected to WGS84 based on the provided datum. 
 
-# Tested fields
+# Related fields
 * dwc:geodeticDatum
-* dwc:decimalLatitude
+* dwc:verbatimCoordinates
+* dwc:verbatimLatitude
 * dwc:decimalLongitude
+* dwc:verbatimLongitude
+* dwc:decimalLatitude
 
 # Implications and caveats
 **Severity: Warning**
@@ -18,3 +21,4 @@ Review geodetic datum information provided.
 
 # Replaces
 [decimalLatLongConversionFailed](./DECIMAL_LAT_LONG_CONVERSION_FAILED)
+

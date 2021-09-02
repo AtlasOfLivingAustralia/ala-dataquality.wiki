@@ -2,10 +2,15 @@
 # Description
 Coordinates don't match the supplied state
 
-# Tested fields
-dwc: decimalLatitude
-dwc: decimalLongitude
-dwc: stateProvince
+# Related fields
+* dwc:decimalLatitude
+* dwc:decimalLongitude
+* dwc:verbatimLatitude
+* dwc:verbatimLongitude
+* dwc:verbatimCoordinates
+* dwc:geodeticDatum
+* dwc:country
+* dwc:countryCode
 
 # Implications and caveats
 **Severity: Warning**
@@ -21,3 +26,4 @@ Review location information.
 
 # Replaces
 stateCoordinateMismatch
+

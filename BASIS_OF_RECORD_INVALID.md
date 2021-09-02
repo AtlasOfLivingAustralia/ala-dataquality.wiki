@@ -2,8 +2,8 @@
 The given basis of record is impossible to interpret or very different from the recommended vocabulary: http://rs.gbif.org/vocabulary/dwc/basis_of_record.xml
 See https://dwc.tdwg.org/terms/#dwc:basisOfRecord.
 
-# Tested fields
-dwc:basisOfRecord
+# Related fields
+* dwc:basisOfRecord
 
 # Implications and caveats
 **Severity: Warning**
@@ -20,3 +20,4 @@ Review the GBIF vocabulary and, if possible, provide a term or terms for basisOf
 
 # Replaces
 [badlyFormedBasisOfRecord](./BADLY_FORMED_BASIS_OF_RECORD)
+

@@ -1,8 +1,13 @@
 # Description
 The original coordinates were successfully reprojected from a different geodetic datum to WGS84. 
 
-# Tested fields
-dwc:geodeticDatum
+# Related fields
+* dwc:geodeticDatum
+* dwc:verbatimCoordinates
+* dwc:verbatimLatitude
+* dwc:decimalLongitude
+* dwc:verbatimLongitude
+* dwc:decimalLatitude
 
 # Implications and caveats
 **Severity: Comment**
@@ -15,3 +20,4 @@ This issue is for information only and indicates interpretation of the coordinat
 
 # Replaces
 decimalLatLongConverted
+

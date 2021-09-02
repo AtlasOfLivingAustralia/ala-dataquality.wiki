@@ -1,11 +1,15 @@
 # Description
 The interpreted occurrence coordinates fall outside of the indicated country. 
 
-# Tested fields
+# Related fields
+* dwc:geodeticDatum
+* dwc:verbatimCoordinates
+* dwc:verbatimLatitude
+* dwc:decimalLongitude
+* dwc:verbatimLongitude
+* dwc:decimalLatitude
 * dwc:countryCode
 * dwc:country
-* dwc:decimalLatitude
-* dwc:decimalLongitude
 
 # Implications and caveats
 **Severity: Warning**
@@ -20,3 +24,4 @@ Check country name, country code and coordinates supplied.
 
 # Replaces
 countryCoordinateMismatch
+

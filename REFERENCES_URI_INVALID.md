@@ -1,8 +1,8 @@
 # Description
 The references URL cannot be resolved, and may be malformed or contain invalid characters. 
 
-# Tested fields
-dc:references
+# Related fields
+* dcterms:references
 
 # Implications and caveats
 **Severity: Warning**
@@ -14,3 +14,4 @@ Review URL information provided.
 
 # Code reference
 [OccurrenceIssue.REFERENCES_URI_INVALID](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+REFERENCES_URI_INVALID&type=Code)
+

@@ -1,8 +1,12 @@
 # Description
 The sensitivity rules for the record taxon and location were not able to be loaded.
 
-# Tested fields
-
+# Related fields
+* dwc:scientificName
+* dwc:taxonConceptID
+* dwc:decimalLatitude
+* dwc:decimalLongitude
+* dwc:eventDate
 
 # Implications and caveats
 **Severity: Warning**
@@ -17,3 +21,4 @@ Review species sensitivity to ensure the record has been correctly obscured. Ple
 
 # Code reference
 [ALAOccurrenceIssue.SENSITIVITY_REPORT_NOT_LOADABLE](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+SENSITIVITY_REPORT_NOT_LOADABLE&type=Code)
+

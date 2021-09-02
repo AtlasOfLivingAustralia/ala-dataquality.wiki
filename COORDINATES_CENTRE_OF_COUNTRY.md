@@ -1,12 +1,14 @@
 Coordinates are the exact centre of the country
 
-# Tested fields
-
-* country
-* coordinatePrecision
-* CoordinateUncertaintyInMeters
-* decimalLatitude
-* decimalLongitude
+# Related fields
+* dwc:decimalLatitude
+* dwc:decimalLongitude
+* dwc:verbatimLatitude
+* dwc:verbatimLongitude
+* dwc:verbatimCoordinates
+* dwc:geodeticDatum
+* dwc:country
+* dwc:countryCode
 
 # Implications and caveats
 
@@ -25,3 +27,4 @@ Review coordinates provided
 
 # Replaces
 coordinatesCentreOfCountry
+

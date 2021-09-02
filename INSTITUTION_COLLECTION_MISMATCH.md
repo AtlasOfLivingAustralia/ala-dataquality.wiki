@@ -1,11 +1,10 @@
 # Description
 The collection matched to this record, doesn't belong to the institution matched to this record.
 
-# Tested fields
-* dwc:collectionCode
-* dwc:collectionId
+# Related fields
+* dwc:institutionID
 * dwc:institutionCode
-* dwc:institutionId
+* dwc:ownerInstitutionCode
 
 # Implications and caveats
 **Severity: Warning**
@@ -20,3 +19,4 @@ Review collection and institution information supplied.
 
 # Code reference
 [OccurrenceIssue.INSTITUTION_COLLECTION_MISMATCH](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+INSTITUTION_COLLECTION_MISMATCH&type=Code)
+

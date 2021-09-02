@@ -3,9 +3,11 @@ May indicate the date is only known or recorded to the Year.  Flag if there is n
 # Description
 Date supplied gives the month value as January or 1.
 
-# Tested fields
-* eventDate
-* datePrecision
+# Related fields
+* dwc:eventDate
+* dwc:year
+* dwc:month
+* dwc:day
 
 # Implications and caveats
 **Severity: Warning**
@@ -20,3 +22,4 @@ Check whether other records in the dataset provided from the same source have mu
 
 # Replaces
 firstOfYear
+

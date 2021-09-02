@@ -1,8 +1,8 @@
 # Description
 The given type status is impossible to interpret or very different from the recommended vocabulary: https://rs.gbif.org/vocabulary/gbif/type_status.xml
 
-# Tested fields
-dwc:typeStatus
+# Related fields
+* dwc:typeStatus
 
 # Implications and caveats
 **Severity: Warning**
@@ -17,4 +17,5 @@ Review type value given.
 [OccurrenceIssue.TYPE_STATUS_INVALID](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+TYPE_STATUS_INVALID&type=Code)
 
 # Replaces
-[unrecognisedTypeStatus](./UNRECOGNISED_TYPESTATUS)
+unrecognisedTypeStatus
+

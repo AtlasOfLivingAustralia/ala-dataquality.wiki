@@ -1,22 +1,18 @@
 # Description
 Matching to the taxonomic backbone can only be done on a species level, but the occurrence was in fact considered a broader species aggregate/complex.
 
-# Tested fields
-* dwc:kingdom
-* dwc:phylum
-* dwc:class
-* dwc:order
+# Related fields
 * dwc:family
-* dwc:subfamily
-* dwc:genus
-* dwc:subgenus
 * dwc:specificEpithet
+* dwc:phylum
+* dwc:order
 * dwc:scientificNameAuthorship
-* dwc:scientificName
+* genericName
+* dwc:kingdom
+* dwc:genus
+* dwc:class
 * dwc:infraspecificEpithet
-* dwc:infragenericEpithet
-* dwc:genericName
-
+* dwc:scientificName
 
 # Implications and caveats
 **Severity: Warning**
@@ -29,3 +25,4 @@ Review species and higher taxa ranks to see if rank can be definitively identifi
 
 # Code reference
 [OccurrenceIssue.TAXON_MATCH_AGGREGATE](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+TAXON_MATCH_AGGREGATE&type=Code)
+

@@ -1,11 +1,13 @@
 # Description
 The uncertainty in metres value appears to be transposed with the precision value.
 
-# Tested fields
+# Related fields
 * dwc:decimalLatitude
 * dwc:decimalLongitude
-* dwc:coordinateUncertaintyInMeters
-* dwc:coordinatePrecision
+* dwc:verbatimLatitude
+* dwc:verbatimLongitude
+* dwc:verbatimCoordinates
+* dwc:geodeticDatum
 
 # Implications and caveats
 **Severity: Warning**
@@ -25,3 +27,4 @@ Review Coordinate Precision, Coordinate Uncertainty in Metres and decimal coordi
 
 # Replaces
 uncertaintyInPrecision
+

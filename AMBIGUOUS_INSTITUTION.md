@@ -1,9 +1,10 @@
 Description
 # The institution cannot be determined from the information provided.
 
-# Tested fields
-* institutionCode
-* institutionID
+# Related fields
+* dwc:institutionID
+* dwc:institutionCode
+* dwc:ownerInstitutionCode
 
 # Implications and caveats
 **Severity: Warning**
@@ -15,3 +16,4 @@ If the institution has been previously registered with the ALA, ensure the corre
 
 # Code reference
 [OccurrenceIssue.AMBIGUOUS_INSTITUTION](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+AMBIGUOUS_INSTITUTION&type=Code)
+

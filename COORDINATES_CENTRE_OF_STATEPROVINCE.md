@@ -1,11 +1,11 @@
 Coordinates are the exact centre of the state or territory
 
-# Tested fields
-* stateProvince
-* coordinatePrecision
-* coordinateUncertaintyInMeters
-* decimalLatitude
-* decimalLongitude
+# Related fields
+* dwc:decimalLatitude
+* dwc:decimalLongitude
+* dwc:verbatimLatitude
+* dwc:verbatimLongitude
+* dwc:verbatimCoordinates
 
 # Implications and caveats
 
@@ -23,3 +23,4 @@ Review coordinates provided
 
 # Replaces
 coordinatesCentreOfStateProvince
+

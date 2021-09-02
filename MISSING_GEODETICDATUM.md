@@ -6,8 +6,14 @@ Recognised values include:
 * AGD66
 * GDA94
 
-# Tested fields
-dwc: geodeticDatum
+# Related fields
+* dwc:georeferencedBy
+* dwc:georeferencedDate
+* dwc:georeferenceRemarks
+* dwc:georeferenceProtocol
+* dwc:georeferenceSources
+* dwc:georeferenceVerificationStatus
+* dwc:geodeticDatum
 
 # Implications and caveats
 **Severity: Warning**
@@ -25,3 +31,4 @@ Review geodetic information and supply if possible. Review location of occurrenc
 
 # Replaces
 missingGeodeticDatum
+

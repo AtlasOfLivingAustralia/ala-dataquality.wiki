@@ -3,7 +3,7 @@ Darwin core specifies the unit of measurement for elevation in metres.
 
 Set if supplied elevation is not given in the metric system, for example using feet instead of meters. 
 
-# Tested fields
+# Related fields
 * dwc:minimumElevationInMeters
 * dwc:maximumElevationInMeters
 
@@ -18,3 +18,4 @@ Review elevation value given. Convert to metres.
 
 # Replaces
 [altitudeInFeet](./ALTITUDE_IN_FEET)
+

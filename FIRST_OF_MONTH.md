@@ -1,9 +1,11 @@
 # Description
 The date given gives the day as the first of the month.
 
-# Tested fields
-* eventDate
-* datePrecision
+# Related fields
+* dwc:eventDate
+* dwc:year
+* dwc:month
+* dwc:day
 
 # Implications and caveats
 **Severity: Warning**
@@ -20,3 +22,4 @@ Check event date. Check if other records in the dataset from the same source hav
 
 # Replaces
 firstOfMonth
+

@@ -2,7 +2,7 @@
 
 A marine species detected in a terrestrial environment or a terrestrial species detected in a marine environment.  
 
-# Tested fields
+# Related fields
 
 decimalLatitude, decimalLongitude, cl1048, cl21
 

@@ -2,7 +2,7 @@
 
 Latitude and longitude have been transposed
 
-# Tested fields
+# Related fields
 
 decimalLatitude, decimalLongitude
 

@@ -1,8 +1,8 @@
 # Description
 An occurrence status value supplied, but it was not a recognised value.
 
-# Tested fields
-dwc:occurrenceStatus
+# Related fields
+* dwc:occurrenceStatus
 
 # Implications and caveats
 **Severity: Warning**
@@ -20,3 +20,4 @@ Review occurrence status information.
 
 # Code reference
 [OccurrenceIssue.OCCURRENCE_STATUS_UNPARSABLE](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+OCCURRENCE_STATUS_UNPARSABLE&type=Code)
+

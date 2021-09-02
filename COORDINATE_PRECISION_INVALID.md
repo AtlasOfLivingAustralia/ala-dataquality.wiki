@@ -1,8 +1,8 @@
 # Description
 Indicates an invalid or very unlikely coordinate precision. The value is not a decimal number as expected, or it has an unusually low or high for a margin of uncertainty. 
 
-# Tested fields
-dwc:coordinatePrecision
+# Related fields
+* dwc:coordinatePrecision
 
 # Implications and caveats
 **Severity: Warning**
@@ -15,3 +15,4 @@ Review the value given to ensure it refers to the number of decimal places used 
 
 # Code reference
 [OccurrenceIssue.COORDINATE_PRECISION_INVALID](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+COORDINATE_PRECISION_INVALID&type=Code)
+

@@ -2,22 +2,20 @@
 # Description
 The taxonomic hints supplied with the dataset don't match the scientific name match.
 
-# Tested fields
+# Related fields
 * dwc:kingdom
 * dwc:phylum
 * dwc:class
 * dwc:order
 * dwc:family
-* dwc:subfamily
 * dwc:genus
-* dwc:subgenus
-* dwc:specificEpithet
-* dwc:scientificNameAuthorship
 * dwc:scientificName
+* dwc:scientificNameAuthorship
+* genericName
+* dwc:specificEpithet
 * dwc:infraspecificEpithet
-* dwc:infragenericEpithet
-* dwc:genericName
-
+* dwc:taxonRank
+* dwc:vernacularName
 
 # Implications and caveats
 **Severity: Warning**
@@ -37,3 +35,4 @@ Review resource taxonomic scope and scientific name and taxonomy provided
 
 # Replaces
 [resourceTaxonomicScopeMismatch](./RESOURCE_TAXONOMIC_SCOPE_MISMATCH)
+

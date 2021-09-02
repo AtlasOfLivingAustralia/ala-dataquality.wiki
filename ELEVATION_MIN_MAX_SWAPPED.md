@@ -1,7 +1,7 @@
 # Description
 The values for minimum and maximum elevation appear to the swapped. 
 
-Tested fields
+Related fields
 * dwc:minimumElevationInMeters
 * dwc:maximumElevationInMeters
 
@@ -17,3 +17,4 @@ Review values given for elevation.
 
 # Replaces
 [minMaxAltitudeReversed](./MIN_MAX_ALTITUDE_REVERSED)
+

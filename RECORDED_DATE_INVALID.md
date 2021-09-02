@@ -3,7 +3,7 @@
 # Description
 The recording date given cannot be interpreted because is invalid.
 
-# Tested fields
+# Related fields
 * dwc:eventDate
 * dwc:year
 * dwc:month
@@ -47,3 +47,4 @@ Review date given and date format.
 
 # Code reference
 [OccurrenceIssue.RECORDED_DATE_INVALID](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+RECORDED_DATE_INVALID&type=Code)
+

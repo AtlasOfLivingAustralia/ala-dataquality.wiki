@@ -1,11 +1,11 @@
 # Description
 Unrecognized institution code
 
-# Tested fields
-* collectionCode
-* collectionID
-* institutionCode
-* institutionID
+# Related fields
+* dwc:collectionCode
+* dwc:collectionID
+* dwc:institutionCode
+* dwc:institutionID
 
 # Implications and caveats
 **Severity: Error**
@@ -13,5 +13,5 @@ Unrecognized institution code
 # Data custodian recommendations
 
 # Code reference
-
 [ALAOccurrenceIssue.UNRECOGNISED_INSTITUTION_CODE](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+UNRECOGNISED_INSTITUTION_CODE&type=Code)
+

@@ -1,9 +1,11 @@
 # Description
 Identification predates the occurrence.
 
-# Tested fields
+# Related fields
 * dwc:eventDate
-* dwc:dateIdentified
+* dwc:year
+* dwc:month
+* dwc:day
 
 # Implications and caveats
 **Severity: Warning**
@@ -21,3 +23,4 @@ Review date information supplied.
 
 # Replaces
 idPreOccurrence
+

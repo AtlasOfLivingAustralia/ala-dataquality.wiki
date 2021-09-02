@@ -3,8 +3,14 @@
 # Description
 The georeference protocol used to provide location information was not supplied with the record.
 
-# Tested fields
+# Related fields
+* dwc:georeferencedBy
+* dwc:georeferencedDate
+* dwc:georeferenceRemarks
 * dwc:georeferenceProtocol
+* dwc:georeferenceSources
+* dwc:georeferenceVerificationStatus
+* dwc:geodeticDatum
 
 # Implications and caveats
 **Severity: Warning**
@@ -22,3 +28,4 @@ If the georeference protocol is known, please supply it.
 
 # Replaces
 missingGeoreferenceProtocol
+

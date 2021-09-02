@@ -1,9 +1,9 @@
 # Description
 A match was found for the collection, but it was matched fuzzily, and so can't be considered a exact match. 
 
-# Tested fields
-* dwc:collectionCode
+# Related fields
 * dwc:collectionID
+* dwc:collectionCode
 
 # Implications and caveats
 **Severity: Warning**
@@ -15,3 +15,4 @@ To avoid fuzzy matches, data providers should use identifiers in addition to col
 
 # Code reference
 [OccurrenceIssue.COLLECTION_MATCH_FUZZY](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+COLLECTION_MATCH_FUZZY&type=Code)
+
