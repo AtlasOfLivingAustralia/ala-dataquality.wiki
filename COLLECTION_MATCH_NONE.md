@@ -3,6 +3,7 @@ No match was found in for the collection code supplied. Either the entry doesnâ€
 
 # Required fields
 dwc:collectionCode
+
 dwc:collectionID
 
 # Implications and caveats
