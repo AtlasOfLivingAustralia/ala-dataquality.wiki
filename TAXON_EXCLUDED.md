@@ -1,6 +1,7 @@
 # Description
 
-The taxon is excluded as it is not known to occur in Australia.
+The taxonomic name on the record has been matched to the name of a taxon
+that is not known to occur in Australia.
 
 # Related fields
 
@@ -22,11 +23,17 @@ The taxon is excluded as it is not known to occur in Australia.
 
 **Severity: Warning**
 
-If the record is from Australia, this indicates the taxonomic identification behind this record is most likely not accurate.
+This assertion is only relevant for records of observations that have been made,
+or specimens that have been collected, in Australia. It indicates that the
+taxonomic identification behind the record is most likely incorrect. Often this
+is due to a lack of currency of the identification, rather than
+misidentification.
 
 # Data custodian recommendations
 
-Review location and taxonomic data. If there is a voucher specimen for the record, review the identification of the specimen.
+Check location and taxonomic data for transcription errors. If there is a any
+form of evidence for the observation, such as a voucher specimen or an image,
+verify the identification.
 
 # Code reference
 
