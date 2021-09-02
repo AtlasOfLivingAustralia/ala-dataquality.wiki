@@ -1,6 +1,6 @@
 # Description
 
-The taxonomic name on the record has been matched to the name of a taxon
+The supplied taxonomic name on the record has been matched to the name of a taxon
 that is not known to occur in Australia.
 
 # Related fields
