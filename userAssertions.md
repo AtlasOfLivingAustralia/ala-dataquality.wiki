@@ -9,7 +9,7 @@ Lists the current state of any user assertions raised by ALA end users or data p
 User assertions are stored as codes. See "ALA usage" below for interpretation of codes. 
   
 
-# Required fields  
+# Related fields  
   
 
 # Relevant Standards  
@@ -42,4 +42,4 @@ Code to meaning mapping is held in the messages.properties file
 https://github.com/AtlasOfLivingAustralia/biocache-service/blob/48e2eef7c8323f594206bed304789960beff1d9e/src/main/webapp/WEB-INF/messages.properties
 
 # Replaces
-https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/user_assertions
+[user_assertions](./user_assertions)

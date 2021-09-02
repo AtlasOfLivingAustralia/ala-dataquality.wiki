@@ -2,22 +2,20 @@
 # Description
 The supplied name can be matched either onto the parent species or an autonymic subspecies
 
-# Required fields
+# Related fields
 * dwc:kingdom
 * dwc:phylum
 * dwc:class
 * dwc:order
 * dwc:family
-* dwc:subfamily
 * dwc:genus
-* dwc:subgenus
-* dwc:specificEpithet
-* dwc:scientificNameAuthorship
 * dwc:scientificName
+* dwc:scientificNameAuthorship
+* genericName
+* dwc:specificEpithet
 * dwc:infraspecificEpithet
-* dwc:infragenericEpithet
-* dwc:genericName
-
+* dwc:taxonRank
+* dwc:vernacularName
 
 # Implications and caveats
 **Severity: Warning**
@@ -28,8 +26,10 @@ If the rank of the taxon is not given for the occurrence, the ALA cannot know th
 
 May indicate a field mapping issue if taxonomic level information is available but not being processed by the ALA.
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 
 Review scientific name and taxonomic information provided.
 
 # Code reference
+[ALAOccurrenceIssue.TAXON_PARENT_CHILD_SYNONYM](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+TAXON_PARENT_CHILD_SYNONYM&type=Code)
+

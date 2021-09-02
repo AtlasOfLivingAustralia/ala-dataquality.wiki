@@ -1,7 +1,7 @@
 # Description
 The values for minimum and maximum elevation appear to have been swapped. 
 
-Required fields
+Related fields
 * dwc:minimumElevationInMeters
 * dwc:maximumElevationInMeters
 
@@ -9,12 +9,12 @@ Required fields
 **Severity: Warning**
 * May indicate incorrect mapping when data was ingested.
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review values given for elevation.
 
 # Code reference
+[OccurrenceIssue.ELEVATION_MIN_MAX_SWAPPED](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+ELEVATION_MIN_MAX_SWAPPED&type=Code)
 
 # Replaces
-https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/MIN_MAX_ALTITUDE_REVERSED
-
+[minMaxAltitudeReversed](./MIN_MAX_ALTITUDE_REVERSED)
 

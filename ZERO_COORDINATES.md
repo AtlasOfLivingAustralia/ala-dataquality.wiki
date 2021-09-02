@@ -1,8 +1,8 @@
-**Superseded - replaced by https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/ZERO_COORDINATE**
+**Superseded - replaced by [ZERO_COORDINATE](./ZERO_COORDINATE)**
 
 Latitude and longitude provided are both zero
 
-# Required fields
+# Related fields
 
 decimalLatitude, decimalLongitude
 

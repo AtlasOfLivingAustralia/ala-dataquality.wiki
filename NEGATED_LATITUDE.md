@@ -1,1 +1,1 @@
-**Superseded - replaced by https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/PRESUMED_NEGATED_LATITUDE**
+**Superseded - replaced by [PRESUMED_NEGATED_LATITUDE](./PRESUMED_NEGATED_LATITUDE)**

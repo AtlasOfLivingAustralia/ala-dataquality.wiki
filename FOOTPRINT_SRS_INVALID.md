@@ -1,7 +1,7 @@
 # Description
 The Footprint Spatial Reference System given could not be interpreted. It may not have been given or the information provided cannot be understood by the ALA.
 
-# Required fields
+# Related fields
 * dwc:footprintSRS
 
 # Implications and caveats
@@ -16,7 +16,9 @@ Well-known text representation of coordinate reference systems (WKT or WKT-CRS) 
 Without this information the ALA is unable to confirm how the location footprint supplied should be interpreted.
 
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review spatial system used to define location information supplied.
 
 # Code reference
+[OccurrenceIssue.FOOTPRINT_SRS_INVALID](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+FOOTPRINT_SRS_INVALID&type=Code)
+

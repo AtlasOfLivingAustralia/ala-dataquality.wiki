@@ -1,11 +1,13 @@
 # Description
 The uncertainty in metres value appears to be transposed with the precision value.
 
-# Required fields
+# Related fields
 * dwc:decimalLatitude
 * dwc:decimalLongitude
-* dwc:coordinateUncertaintyInMeters
-* dwc:coordinatePrecision
+* dwc:verbatimLatitude
+* dwc:verbatimLongitude
+* dwc:verbatimCoordinates
+* dwc:geodeticDatum
 
 # Implications and caveats
 **Severity: Warning**
@@ -17,7 +19,12 @@ Darwin core explanation for coordinatePrecision: https://dwc.tdwg.org/terms/#dwc
 
 Indicates the number of decismal places being supplied for coordinates for the record don't match the coordinate precision value, and are likely transposed.
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review Coordinate Precision, Coordinate Uncertainty in Metres and decimal coordinates supplied for the record.
 
 # Code reference
+[ALAOccurrenceIssue.UNCERTAINTY_IN_PRECISION](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+UNCERTAINTY_IN_PRECISION&type=Code)
+
+# Replaces
+uncertaintyInPrecision
+

@@ -1,8 +1,8 @@
-**Superseded - replaced by https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/TAXON_MATCH_NONE**
+**Superseded - replaced by [TAXON_MATCH_NONE](./TAXON_MATCH_NONE)**
 
 The scientific name provided does not match any of the names lists used by the ALA.  For a full explanation of the ALA name matching process see https://github.com/AtlasOfLivingAustralia/ala-name-matching
 
-# Required fields
+# Related fields
 
 scientificName
 

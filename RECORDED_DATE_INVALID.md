@@ -3,7 +3,7 @@
 # Description
 The recording date given cannot be interpreted because is invalid.
 
-# Required fields
+# Related fields
 * dwc:eventDate
 * dwc:year
 * dwc:month
@@ -42,8 +42,9 @@ May indicate a transposition error.
 
 
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review date given and date format.
 
 # Code reference
-https://github.com/AtlasOfLivingAustralia/la-pipelines/issues/147
+[OccurrenceIssue.RECORDED_DATE_INVALID](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+RECORDED_DATE_INVALID&type=Code)
+

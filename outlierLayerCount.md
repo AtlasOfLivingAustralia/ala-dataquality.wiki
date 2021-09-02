@@ -22,4 +22,4 @@ See https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/DETECTED_OUTL
 
 
 # Replaces
-https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/outlier_layer_count
+[outlier_layer_count](./outlier_layer_count)

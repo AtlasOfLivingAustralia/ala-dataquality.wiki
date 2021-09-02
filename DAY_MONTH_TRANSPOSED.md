@@ -3,7 +3,7 @@
 
 Supplied day and month fields appear to be transposed.
 
-# Required fields
+# Related fields
 
 eventDate, day, month
 

@@ -1,7 +1,7 @@
 # Description
 The values for minimum and maximum depth are negative or greater than 11000 m (which is the depth of the Mariana Trench in meters). 
 
-# Required fields
+# Related fields
 * dwc:minimumDepthInMeters
 * dwc:maximumDepthInMeters
 
@@ -10,10 +10,11 @@ The values for minimum and maximum depth are negative or greater than 11000 m (w
 * May indicate incorrect mapping when ingesting data.
 
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review supplied depth information.
 
 # Code reference
+[OccurrenceIssue.DEPTH_UNLIKELY](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+DEPTH_UNLIKELY&type=Code)
 
 # Replaces
 depthOutOfRange

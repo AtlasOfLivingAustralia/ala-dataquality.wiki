@@ -3,8 +3,14 @@
 # Description
 The source of georeferencing information was not supplied with the record.
 
-# Required fields
+# Related fields
+* dwc:georeferencedBy
+* dwc:georeferencedDate
+* dwc:georeferenceRemarks
+* dwc:georeferenceProtocol
 * dwc:georeferenceSources
+* dwc:georeferenceVerificationStatus
+* dwc:geodeticDatum
 
 # Implications and caveats
 **Severity: Warning**
@@ -13,8 +19,13 @@ Georeference sources should be supplied as a list (concatenated and separated) o
 
 The sources are particularly useful where a description of the location rather than coordinates are provided.
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 
 If georeference sources were used and are known, please supply them.
 
 # Code reference
+[ALAOccurrenceIssue.MISSING_GEOREFERENCESOURCES](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+MISSING_GEOREFERENCESOURCES&type=Code)
+
+# Replaces
+missingGeoreferenceSources
+

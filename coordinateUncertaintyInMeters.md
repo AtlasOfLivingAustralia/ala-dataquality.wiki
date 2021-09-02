@@ -10,7 +10,7 @@ Leave the value empty if the uncertainty is unknown, cannot be estimated, or is 
 
 Zero is not a valid value for this term. 
 
-# Required fields  
+# Related fields  
 
   
 
@@ -33,4 +33,4 @@ http://rs.tdwg.org/dwc/terms/coordinateUncertaintyInMeters
 # Technical description, provenance, code  
 
 # Replaces
-https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/coordinate_uncertainty
+[coordinate_uncertainty](./coordinate_uncertainty)

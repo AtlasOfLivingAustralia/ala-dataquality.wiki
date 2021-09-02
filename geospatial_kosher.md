@@ -1,4 +1,4 @@
-**Superseded - replaced by https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/spatiallyValid**
+**Superseded - replaced by [spatiallyValid](./spatiallyValid)**
 
 # Short description
 An indication of whether a record is spatially valid or not.

@@ -1,3 +1,3 @@
-**Superseded - replaced by https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/ELEVATION_MIN_MAX_SWAPPED**
+**Superseded - replaced by [ELEVATION_MIN_MAX_SWAPPED](./ELEVATION_MIN_MAX_SWAPPED)**
 
-Typically a column mapping issues
+Typically a column mapping issue

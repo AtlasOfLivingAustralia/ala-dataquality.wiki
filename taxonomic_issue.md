@@ -1,4 +1,4 @@
-**Superseded - replaced by https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/taxonomicIssue**
+**Superseded - replaced by [taxonomicIssue](./taxonomicIssue)**
 
 # Short description
 Lists any taxonomic data quality issues detected

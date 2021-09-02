@@ -3,22 +3,18 @@
 # Description
  Matching to the taxonomic backbone can only be done using a fuzzy, non-exact match.  
 
-# Required fields
-* dwc:kingdom
-* dwc:phylum
-* dwc:class
-* dwc:order
+# Related fields
 * dwc:family
-* dwc:subfamily
-* dwc:genus
-* dwc:subgenus
 * dwc:specificEpithet
+* dwc:phylum
+* dwc:order
 * dwc:scientificNameAuthorship
-* dwc:scientificName
+* genericName
+* dwc:kingdom
+* dwc:genus
+* dwc:class
 * dwc:infraspecificEpithet
-* dwc:infragenericEpithet
-* dwc:genericName
-
+* dwc:scientificName
 
 # Implications and caveats
 **Severity: Warning**
@@ -27,8 +23,10 @@ The taxon match is based on similarity to words in the scientific name, but is n
 
 May indicate the record is not correctly matched.
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review match to see if correct.
 
 
 # Code reference
+[OccurrenceIssue.TAXON_MATCH_FUZZY](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+TAXON_MATCH_FUZZY&type=Code)
+

@@ -24,4 +24,4 @@ Further information about the way the ALA identifies and references duplicates c
 # Technical description, provenance, code  
 
 # Replaces
-https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/duplicate_record
+[duplicate_record](./duplicate_record)

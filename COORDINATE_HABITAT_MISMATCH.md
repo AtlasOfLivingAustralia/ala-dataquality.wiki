@@ -2,7 +2,7 @@
 
 A marine species detected in a terrestrial environment or a terrestrial species detected in a marine environment.  
 
-# Required fields
+# Related fields
 
 decimalLatitude, decimalLongitude, cl1048, cl21
 
@@ -16,7 +16,7 @@ Expected species environment is determined by IRMNG (https://www.irmng.org/), th
 * Spatial uncertainty may move points over the marine/terrestrial boundary in coastal areas 
 * Some species are both marine and terrestrial however the current IRMNG data only provides a single value
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 
 Review location, review IRMNG listing
 

@@ -3,19 +3,19 @@ Darwin Core specifies the unit of measurement for elevation should be in meters.
 
 Set if supplied elevation is not given in the metric system, for example using feet instead of meters. 
 
-# Required fields
+# Related fields
 * dwc:minimumElevationInMeters
 * dwc:maximumElevationInMeters
 
 # Implications and caveats
 Severity: Warning
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review elevation value given. Convert to metres.
 
 # Code reference
+[OccurrenceIssue.ELEVATION_NOT_METRIC](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+ELEVATION_NOT_METRIC&type=Code)
 
 # Replaces
-altitudeInFeet
-ALTITUDE_IN_FEET
-https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/ALTITUDE_IN_FEET
+[altitudeInFeet](./ALTITUDE_IN_FEET)
+

@@ -23,6 +23,6 @@ Values are:
 •	Spatially suspect (false)
 
 # Replaces
-https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/geospatial_kosher
+[geospatial_kosher](./geospatial_kosher)
 
 # Technical description, provenance, code

@@ -1,9 +1,11 @@
 # Description
 Coordinates seem to be swapped when testing against the interpreted country. 
-# Required fields
-* dwc:decimalLatitude
+# Related fields
+* dwc:verbatimCoordinates
+* dwc:verbatimLatitude
 * dwc:decimalLongitude
-* dwc:country
+* dwc:verbatimLongitude
+* dwc:decimalLatitude
 
 # Implications and caveats
 **Severity: Warning**
@@ -11,10 +13,12 @@ Coordinates seem to be swapped when testing against the interpreted country.
 * May indicate incorrect coordinates
 * Typically occurs with bad data mapping or source data error
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review coordinates provided.
 
 # Code reference
+[OccurrenceIssue.PRESUMED_SWAPPED_COORDINATE](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+PRESUMED_SWAPPED_COORDINATE&type=Code)
 
 # Replaces
-https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/INVERTED_COORDINATES
+[invertedCoordinates](./INVERTED_COORDINATES)
+

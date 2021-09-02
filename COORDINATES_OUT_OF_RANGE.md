@@ -1,8 +1,8 @@
-**Superseded - replaced by https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/COORDINATE_OUT_OF_RANGE**
+**Superseded - replaced by [COORDINATE_OUT_OF_RANGE](./COORDINATE_OUT_OF_RANGE)**
 
 Latitude >90 or <-90 and Longitude >180 or <-180
 
-# Required fields
+# Related fields
 
 decimalLatitude, decimalLongitude
 
@@ -12,7 +12,7 @@ decimalLatitude, decimalLongitude
 
 Coordinate values are incorrect, may be data entry error, incorrect data mapping or data transposition error
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 
 review coordinates provided
 

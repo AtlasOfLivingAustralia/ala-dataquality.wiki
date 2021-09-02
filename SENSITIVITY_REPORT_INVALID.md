@@ -1,14 +1,12 @@
 # Description
 The sensitivity information for this record cannot be interpreted.
 
-# Required fields
-* dwc: scientificName
-* dwc: taxonId
-* dwc: decimalLatitude
-* dwc: decimalLongitude
-* dwc: stateProvince
-* dwc: country
-
+# Related fields
+* dwc:scientificName
+* dwc:taxonConceptID
+* dwc:decimalLatitude
+* dwc:decimalLongitude
+* dwc:eventDate
 
 # Implications and caveats
 **Severity: Warning**
@@ -20,7 +18,9 @@ This issue is raised when the information received by the service cannot be inte
 If this information is not available or incomplete, the sensitive species rules for this combination of organism and location can't be applied and may incorrectly make sensitive data available.
 
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review taxonomic information and location information. Pleas contact the data management team if any problems are found - support@ala.org.au
 
 # Code reference
+[ALAOccurrenceIssue.SENSITIVITY_REPORT_INVALID](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+SENSITIVITY_REPORT_INVALID&type=Code)
+

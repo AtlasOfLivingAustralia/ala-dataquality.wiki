@@ -1,9 +1,19 @@
 # Description
 No values were given for either scientific name or vernacular name.
 
-# Required fields
+# Related fields
+* dwc:kingdom
+* dwc:phylum
+* dwc:class
+* dwc:order
+* dwc:family
+* dwc:genus
 * dwc:scientificName
-* dwc:scientificNameID
+* dwc:scientificNameAuthorship
+* genericName
+* dwc:specificEpithet
+* dwc:infraspecificEpithet
+* dwc:taxonRank
 * dwc:vernacularName
 
 # Implications and caveats
@@ -13,8 +23,12 @@ The occurrence may still be able to be processed based on other taxonomic inform
 
 Not having either a scientific name or a vernacular name may also indicate a field mapping error.
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 Review name information supplied, if a scientific name is available for an occurrence, please supply it.
 
 # Code reference
+[ALAOccurrenceIssue.NAME_NOT_SUPPLIED](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+NAME_NOT_SUPPLIED&type=Code)
+
+# Replaces
+nameNotSupplied
 

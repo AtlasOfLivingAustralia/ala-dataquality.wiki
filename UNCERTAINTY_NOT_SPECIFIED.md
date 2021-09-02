@@ -1,8 +1,13 @@
 # Description
 Uncertainty in metres was not supplied with the record.
 
-# Required fields
-dwc:coordinateUncertaintyInMeters
+# Related fields
+* dwc:decimalLatitude
+* dwc:decimalLongitude
+* dwc:verbatimLatitude
+* dwc:verbatimLongitude
+* dwc:verbatimCoordinates
+* dwc:geodeticDatum
 
 # Implications and caveats
 **Severity: Warning**
@@ -15,11 +20,11 @@ This article provides information on the point radius method of georeferencing a
 
 Where this value is not provided, or a very high value is provided, it indicates the accuracy of the coordinates may not be high.
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 If possible, provide a value for coordinate uncertainty in metres. This may be able to be determined from the methodology used to calculate the coordinates.
 
 # Code reference
-
+[ALAOccurrenceIssue.UNCERTAINTY_NOT_SPECIFIED](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+UNCERTAINTY_NOT_SPECIFIED&type=Code)
 
 # Discussion
 
@@ -166,3 +171,7 @@ _Assuming the location has an extent of 1000 metres (radius):_
 |Bare coordinates 1 decimals, assume geocoded from 1:1,000,000 map|1:1,000,000 map|1000|-26|146|? |200|0 |150000|1000|152200|150000|
 
 _Note: CUD of earlier versions has been abandoned in favour of recording verbatimCoordinateUncertaintyInMeters and verbatimCoordinateArecision._
+
+# Replaces
+uncertaintyNotSpecified
+

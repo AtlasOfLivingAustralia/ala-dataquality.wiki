@@ -3,8 +3,20 @@
 # Description
 A taxonomic rank was not supplied with the record.
 
-# Required fields
+# Related fields
+* dwc:kingdom
+* dwc:phylum
+* dwc:class
+* dwc:order
+* dwc:family
+* dwc:genus
+* dwc:scientificName
+* dwc:scientificNameAuthorship
+* genericName
+* dwc:specificEpithet
+* dwc:infraspecificEpithet
 * dwc:taxonRank
+* dwc:vernacularName
 
 # Implications and caveats
 **Severity: Warning**
@@ -15,7 +27,12 @@ Examples of taxonRank include species, genus, varietas, family.
 
 The ALA uses taxonRank to inform where in the taxonomic hierarchy to attempt to match the name supplied to a name in the taxonomic backbone. The taxon rank would normally be used to help verify the name is correctly matched.
 
-# Data Custodian Recommendations
+# Data custodian recommendations
 If the taxonomic rank is known, please supply it.
 
 # Code reference
+[ALAOccurrenceIssue.MISSING_TAXONRANK](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+MISSING_TAXONRANK&type=Code)
+
+# Replaces
+missingTaxonRank
+

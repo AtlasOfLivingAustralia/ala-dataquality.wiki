@@ -1,1 +1,1 @@
-**Superseded - replaced by https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/PRESUMED_NEGATED_LONGITUDE**
+**Superseded - replaced by [PRESUMED_NEGATED_LONGITUDE](./PRESUMED_NEGATED_LONGITUDE)**

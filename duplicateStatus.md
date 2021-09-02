@@ -27,5 +27,5 @@ Values are:
 
 
 # Replaces
-https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/duplicate_status
+[duplicate_status](./duplicate_status)
 

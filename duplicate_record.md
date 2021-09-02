@@ -1,4 +1,4 @@
-**Superseded - replaced by https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/isDuplicateOf**
+**Superseded - replaced by [isDuplicateOf](./isDuplicateOf)**
 
 
 # Short description

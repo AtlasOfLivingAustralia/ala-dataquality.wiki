@@ -28,4 +28,4 @@ Values are:
 # Technical description, provenance, code
 
 # Replaces
-https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/taxonomic_issue
+[taxonomic_issue](./taxonomic_issue)

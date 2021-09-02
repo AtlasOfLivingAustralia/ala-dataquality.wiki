@@ -1,4 +1,4 @@
-**Superseded - replaced by https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/basisOfRecord**
+**Superseded - replaced by [basisOfRecord](./basisOfRecord)**
 
 # Short description
 What this is a record of e.g. specimen, human observation, fossil.
