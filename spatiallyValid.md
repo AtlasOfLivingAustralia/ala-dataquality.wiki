@@ -13,14 +13,14 @@ These tests rely on the record having some sort of coordinate location - a latit
 
 For more information about the spatial validity test and how this changed in 2021, please see our article: https://support.ala.org.au/en/support/solutions/articles/6000249565-spatially-valid-flag
 
-Relevant Standards
+# Relevant Standards
 
 # Expert vocabulary
 
 # ALA usage
 Values are: 
-•	Spatially valid (true)
-•	Spatially suspect (false)
+* Spatially valid (true)
+* Spatially suspect (false)
 
 # Replaces
 [geospatial_kosher](./geospatial_kosher)
