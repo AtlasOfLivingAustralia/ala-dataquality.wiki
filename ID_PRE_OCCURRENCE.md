@@ -1,5 +1,5 @@
 # Description
-Identification predates the occurrence.
+The date the identification was made predates the date of the occurrence (collection, gathering or sighting for example).
 
 # Related fields
 * dwc:eventDate
