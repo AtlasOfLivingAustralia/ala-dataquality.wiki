@@ -1,5 +1,5 @@
 # Description
-The date given gives the day as the first of the month.
+The date of the occurrence is given as the first of the month.
 
 # Related fields
 * dwc:eventDate
@@ -10,7 +10,8 @@ The date given gives the day as the first of the month.
 # Implications and caveats
 **Severity: Warning**
 
-May indicate the date is only known or recorded to the Month.  Will be flagged if there is no precision data.
+It is perfectly reasonable that the occurrence did happen on the first of the month.
+The flag may indicate the date is only known or recorded to the Month.  Will be flagged if there is no precision data.
 
 
 
