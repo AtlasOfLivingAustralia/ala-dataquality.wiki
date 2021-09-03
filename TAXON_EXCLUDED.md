@@ -1,7 +1,9 @@
 # Description
 
-The supplied taxonomic name on the record has been matched to the name of a taxon
-that, according to the name authorities that are used by ALA, is not known to occur in Australia.
+The supplied taxonomic name on the record has been matched to the name of a
+taxon that is not known to occur in Australia and of which all earlier reports
+from Australia have been found to be mistaken, according to the name authorities
+used by ALA.
 
 # Related fields
 
