@@ -7,7 +7,7 @@ The values for minimum and maximum depth are negative or greater than 11000 m (w
 
 # Implications and caveats
 **Severity: Warning**
-* May indicate incorrect mapping when ingesting data.
+* May indicate incorrect mapping when ingesting data (eg: the original data used a negative elevation value to indicate depth).
 
 
 # Data custodian recommendations
