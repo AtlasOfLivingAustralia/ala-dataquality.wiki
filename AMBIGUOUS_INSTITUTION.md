@@ -1,5 +1,5 @@
-Description
-# The institution cannot be determined from the information provided.
+# Description
+The institution cannot be determined from the information provided.
 
 # Related fields
 * dwc:institutionID
