@@ -1,5 +1,5 @@
 # Description
-The values for minimum and maximum depth appear to have been swapped. 
+The value for minimumDepthInMeters is greater than maximumDepthInMeters. 
 
 Related fields
 * dwc:minimumDepthInMeters
@@ -7,7 +7,7 @@ Related fields
 
 # Implications and caveats
 **Severity: Warning**
-* May indicate incorrect mapping when ingesting data.
+* May indicate incorrect mapping when ingesting data, if this issue is present for the full dataset. For individual records it may be a simple data entry error.
 
 # Data custodian recommendations
 Review values given for depth.
