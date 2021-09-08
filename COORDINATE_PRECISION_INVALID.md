@@ -1,6 +1,8 @@
 # Description
 Indicates an invalid or very unlikely coordinate precision. The value is not a decimal number as expected, or it is unusually low or high for a margin of uncertainty. 
 
+The valid range is >=0 <=1 in decimal degrees.
+
 # Related fields
 * dwc:coordinatePrecision
 
