@@ -1,7 +1,7 @@
 # Description
 The Footprint Well-Known-Text given could not be interpreted. It may not have been given or the information provided does not match the standard.
 
-The field dwc:footprintSRS must be present and recognised, WKT could not be successfully transformed into WGS84.
+The field dwc:footprintSRS must be present and recognised, and the WKT value could not be successfully transformed into WGS84.
 
 # Related fields
 * dwc:footprintWKT
