@@ -1,5 +1,5 @@
 # Description
-The original coordinates were successfully reprojected from a different geodetic datum to WGS84. 
+The original coordinates were successfully reprojected from a different geodetic datum to WGS84. If the reprojection does not change the values given for latitude and longitude, the issue is not raised.
 
 # Related fields
 * dwc:geodeticDatum
