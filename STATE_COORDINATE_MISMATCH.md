@@ -19,6 +19,8 @@ A data interpretation process will alter the state or territory name to match th
 
 May indicate incorrect coordinates or incorrect state / province information.
 
+Some sensitive records along state borders may be randomly obscured in such a way that their generalised coordinates fall in a neighbouring state. In those cases this issue may be raised in error.
+
 
 # Data custodian recommendations
 Review location information.
