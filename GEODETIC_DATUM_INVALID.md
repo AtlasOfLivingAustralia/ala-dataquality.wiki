@@ -1,5 +1,5 @@
 # Description
-The geodetic datum was not supplied or was unreadable.
+The geodetic datum was unrecognisable.
 
 # Related fields
 * dwc:geodeticDatum
