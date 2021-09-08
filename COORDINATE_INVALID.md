@@ -2,7 +2,7 @@
 The supplied coordinates cannot be interpreted.
 
 # Description
- A coordinate value is given in some form, but we are unable to interpret it. Possible reasons include coordinates that fall out of range (larger/lower than 90/-90 or 180/-180, depending) or text values that cannot be interpreted. 
+ A coordinate value is given in some form, but we are unable to interpret it. Possible reasons include text values that cannot be interpreted. 
 
 # Related fields
 * dwc:verbatimCoordinates
@@ -13,9 +13,12 @@ The supplied coordinates cannot be interpreted.
 
 # Implications and Caveats
 **Severity: Warning**
+
 This will flag the record as spatially invalid.
-* May indicate a transposition error where the coordinates information has not been loaded correctly and another field has been used to populate the coordinates
-* May indicate the coordinates are expressed in a format that cannot be parsed by the ingest process
+
+May indicate a transposition error where the coordinates information has not been loaded correctly and another field has been used to populate the coordinates.
+
+May indicate the coordinates are expressed in a format that cannot be parsed by the ingest process
 
 # Data custodian recommendations
 Review coordinates provided. Review format for coordinates.
