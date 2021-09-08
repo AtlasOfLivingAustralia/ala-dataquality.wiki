@@ -2,12 +2,6 @@
 Unrecognised (not in the ISO Country names list) or unparseable country name
 
 # Related fields
-* dwc:decimalLatitude
-* dwc:decimalLongitude
-* dwc:verbatimLatitude
-* dwc:verbatimLongitude
-* dwc:verbatimCoordinates
-* dwc:geodeticDatum
 * dwc:country
 * dwc:countryCode
 
