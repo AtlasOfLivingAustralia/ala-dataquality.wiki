@@ -1,13 +1,13 @@
 # Description
-The values for minimum and maximum elevation appear to have been swapped. 
+The value of minimumElevation is greater than that of maximumElevation.
 
-Related fields
+# Related fields
 * dwc:minimumElevationInMeters
 * dwc:maximumElevationInMeters
 
 # Implications and caveats
 **Severity: Warning**
-* May indicate incorrect mapping when data was ingested.
+* May indicate incorrect mapping when data was ingested, if the problems exists across a dataset. Otherwise, it may be a simple data entry error.
 
 # Data custodian recommendations
 Review values given for elevation.
