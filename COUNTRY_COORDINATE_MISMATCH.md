@@ -14,8 +14,13 @@ The interpreted occurrence coordinates fall outside of the indicated country.
 # Implications and caveats
 **Severity: Warning**
 
-•	May indicate country information given is an unrecognised name or abbreviation, or country code is incorrect
-•	Some occurrences in coastal habitats may incorrectly be flagged due to the imprecision of the spatial layer used to determine area of country
+May indicate country information given is an unrecognised name or abbreviation, or country code is incorrect.
+
+Some occurrences in coastal habitats may incorrectly be flagged due to the imprecision of the spatial layer used to determine area of country. There is a 0.1 degree buffer used around the political and Exclusive Economic Zone shapefiles used to define the country boundaries. In addition, ANTARTICA is considered a valid match when the latitude < -60.
+
+List of synonyms for country used to validate country information: https://github.com/gbif/pipelines/blob/dev/sdks/core/src/main/resources/confused-country-pairs.txt
+
+
 
 # Data custodian recommendations
 Check country name, country code and coordinates supplied.
