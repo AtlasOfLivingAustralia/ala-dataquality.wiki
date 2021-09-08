@@ -1,5 +1,5 @@
 # Description
-No indication of location (coordinates, locality, polygon, location ID, verbatim coordinates) supplied.
+No coordinates for location (coordinates, verbatim coordinates) supplied, or location coordinates are invalid (non-numeric or degree/minute/second coordinates, not within valid range for coordinates or valid range for swapped coordinates).
 
 # Related fields
 * dwc:decimalLatitude
