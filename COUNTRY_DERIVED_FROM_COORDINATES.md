@@ -1,7 +1,7 @@
 # Description
 If the country and/or country code are not supplied or cannot be matched to known values, a data interpretation process derives their values from the decimal coordinates through a lookup service. 
 
-The derived country and country codes will be shown as processed values.
+The derived country will be shown as processed values.
 
 Lookup service used can be found here: https://github.com/gbif/geocode
 
