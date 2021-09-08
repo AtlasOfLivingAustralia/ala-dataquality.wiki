@@ -19,6 +19,8 @@ The georeference protocol provides a description or reference to the methods use
 
 This makes it clear to the ALA and users of the record how location information should be interpreted.
 
+An example of a georeferencing protocol is the Georeferencing Quick Reference guide: https://docs.gbif.org/georeferencing-quick-reference-guide/1.0/en/
+
 
 # Data custodian recommendations
 If the georeference protocol is known, please supply it.
