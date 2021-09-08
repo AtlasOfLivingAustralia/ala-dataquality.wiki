@@ -20,6 +20,7 @@ Some occurrences in coastal habitats may incorrectly be flagged due to the impre
 
 List of synonyms for country used to validate country information: https://github.com/gbif/pipelines/blob/dev/sdks/core/src/main/resources/confused-country-pairs.txt
 
+Changes made to this calculation in June 2022 now include external territories of Australia as part of Australia. Previously this was not the case.
 
 
 # Data custodian recommendations
