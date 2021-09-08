@@ -1,5 +1,5 @@
 # Description
-The geodetic datum was not supplied or was unreadable. Coordinates were supplied and are assumed to be WGS84.
+The geodetic datum was not supplied or was unrecognisable. Coordinates were supplied and are assumed to be WGS84.
 
 # Related fields
 * dwc:geodeticDatum
