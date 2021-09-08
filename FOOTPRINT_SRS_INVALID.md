@@ -1,5 +1,5 @@
 # Description
-The Footprint Spatial Reference System given could not be interpreted. It may not have been given or the information provided cannot be understood by the ALA.
+The Footprint Spatial Reference System has been supplied, but could not be interpreted. 
 
 # Related fields
 * dwc:footprintSRS
