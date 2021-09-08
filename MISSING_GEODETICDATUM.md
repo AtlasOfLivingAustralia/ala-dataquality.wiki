@@ -2,9 +2,9 @@
 GeodeticDatum is not supplied for the coordinates. 
 
 Recognised values include:
-* WGS84
-* AGD66
-* GDA94
+* epsg:4326 or WGS84
+* epsg:4202 or AGD66
+* epsg:4283 or GDA94
 
 # Related fields
 * dwc:georeferencedBy
@@ -20,7 +20,7 @@ Recognised values include:
 
 If the geodetic datum is missing or unreadable, but coordinates are supplied, the ALA will assume the geodetic datum is WGS84.
 
-This may mean occurrence records are not plotted accurately on the map.
+This may mean occurrence records are not plotted accurately on the map at larger scales. Providing the geodetic datum will ensure the occurrence record is as accurate as possible and can be used for a wider range of uses.
 
 
 # Data custodian recommendations
