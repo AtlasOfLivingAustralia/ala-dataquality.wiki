@@ -1,5 +1,5 @@
 # Description
-No match was found in the ALA collectory. 
+No match was found in the ALA collectory for the institution value given. 
 
 # Related fields
 * dwc:institutionID
