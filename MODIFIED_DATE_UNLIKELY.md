@@ -1,5 +1,5 @@
 # Description
-The date given for dc:modified is in the future or predates Unix time (1970).
+The date given for `dc:modified` is in the future or predates Unix time (1970).
 
 # Related fields
 * dcterms:modified
