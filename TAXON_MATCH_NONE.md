@@ -1,6 +1,6 @@
-Matching to the taxonomic backbone cannot be done because there was no match at all, or several matches with too little information to keep them apart (potentially homonyms).
+The scientific name was not provided, or does not match any of the names lists used by the ALA. 
 
-The scientific name provided does not match any of the names lists used by the ALA. For a full explanation of the ALA name matching process see https://github.com/AtlasOfLivingAustralia/ala-name-matching
+For a full explanation of the ALA name matching process see https://github.com/AtlasOfLivingAustralia/ala-name-matching
 
 # Related fields
 * dwc:family
@@ -18,6 +18,7 @@ The scientific name provided does not match any of the names lists used by the A
 # Implications and caveats
 **Severity:** Warning
 
+* Matching to the taxonomic backbone cannot be done because there was no information provided, no match to the information provided, or several matches with too little information to keep them apart (potentially homonyms).
 * Records without a taxonomic match are unable to be placed in the ALA taxonomic hierarchy. They will only appear in searches that cover the entire database, or searches looking for records with this issue.
 * May indicate an incorrect scientific name or a scientific name not used in Australia.
 * The names lists used by the ALA are targeted to the Australian jurisdiction and may not be completely up to date with current taxonomic research and publication
