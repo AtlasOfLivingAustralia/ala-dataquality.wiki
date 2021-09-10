@@ -9,7 +9,9 @@ The owner institution name and code can't be matched to this institution.
 # Implications and caveats
 **Severity: Warning**
 
-If the institution codes do not match up correctly, the trail of attribution between institutions cannot be maintained.
+May indicate the specimen associated with the occurrence is on loan.
+
+If not on loan and the institution codes do not match up correctly, the trail of attribution between institutions cannot be maintained.
 
 May indicate a mapping error.
 
