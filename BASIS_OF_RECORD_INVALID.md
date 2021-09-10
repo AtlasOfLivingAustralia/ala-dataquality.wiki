@@ -7,7 +7,7 @@ See also https://dwc.tdwg.org/terms/#dwc:basisOfRecord.
 * dwc:basisOfRecord
 
 # Implications and caveats
-**Severity: Warning**
+**Severity: Error**
 
 The basis of record provides information on the process that produces an occurrence record. It can help to determine the usefulness of the record in some applications.
 
