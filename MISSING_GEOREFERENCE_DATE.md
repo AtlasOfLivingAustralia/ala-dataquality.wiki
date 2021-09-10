@@ -17,7 +17,7 @@ The georeference date is used as an indication of the accuracy of coordinates pr
 
 
 # Data custodian recommendations
-If a georeference is available in the data, please provide it.
+If a georeference date is available in the data, please provide it.
 
 # Code reference
 [ALAOccurrenceIssue.MISSING_GEOREFERENCE_DATE](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+MISSING_GEOREFERENCE_DATE&type=Code)
