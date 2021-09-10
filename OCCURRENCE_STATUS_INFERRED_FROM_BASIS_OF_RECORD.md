@@ -19,9 +19,11 @@ reliably inferred from the the `basisOfRecord`. Specimen types include:
 - Fossil specimen
 - Living specimen
 
+Similarly, if the basis of record is `material sample` we also infer `occurrence status` is `present`.
+
 # Data custodian recommendations
 
-Consider supplying `occurrenceStatus` or live with the warning.
+Consider supplying `occurrenceStatus`.
 
 # Code reference
 
