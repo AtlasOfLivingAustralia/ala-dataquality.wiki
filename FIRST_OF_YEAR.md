@@ -12,6 +12,7 @@ The month given is January (or 1), and a day value has not been given, or is the
 
 # Implications and caveats
 **Severity: Warning**
+
 While it is reasonable the occurrence may have been observed on the frst of the year, this flag also indicate the date may only be known or recorded to the year. 
 
 
