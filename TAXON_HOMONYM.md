@@ -28,7 +28,8 @@ The taxonomic name might be matched incorrectly.
 
 # Data Custodian Recommendations
 
-Provide more higher classification terms, especially kingdom.
+Provide more higher classification terms, especially kingdom. If the homonyms
+are in the same kingdom, make sure you are not delivering a later homonym.
 
 # Code reference
 
