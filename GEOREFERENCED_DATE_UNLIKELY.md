@@ -1,5 +1,5 @@
 # Description
-The date given for reoreferenced date is prior to the event date or some time after the date the record is being ingested.
+The date given for georeferenced date is prior to the event date or some time after the date the record is being ingested.
 
 # Related fields
 * dwc:georeferencedDate
