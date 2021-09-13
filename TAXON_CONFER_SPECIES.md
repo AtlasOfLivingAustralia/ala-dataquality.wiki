@@ -22,8 +22,9 @@ The provided scientific name contains words like _cf._, _cfr._, or _conf._
 
 **Severity: Warning**
 
-To the end user this means that the identification is uncertain. To a data
-custodian this indicates that an identification qualifier has been inserted into
+To the end user this means that the identification is uncertain. 
+
+To a data custodian this indicates that an identification qualifier has been inserted into
 the scientific name, which is not allowed in Darwin Core, and, if the
 identification qualifier has not also been provided in the appropriate term,
 `identificationQualifier`, uncertain identifications will not be picked up when
