@@ -8,6 +8,7 @@ Uncertainty in metres was not supplied with the record.
 * dwc:verbatimLongitude
 * dwc:verbatimCoordinates
 * dwc:geodeticDatum
+* dwc:coordinateUncertaintyInMeters
 
 # Implications and caveats
 **Severity: Warning**
