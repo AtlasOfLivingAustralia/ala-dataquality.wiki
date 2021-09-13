@@ -8,6 +8,7 @@ The date the identification was made predates the date of the occurrence (collec
 - dwc:year
 - dwc:month
 - dwc:day
+- dwc:dateIdentified
 
 # Implications and caveats
 
