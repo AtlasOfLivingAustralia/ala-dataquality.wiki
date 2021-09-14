@@ -21,6 +21,8 @@
 
 The taxon match is based on similarity to words in the scientific name, but is not a direct match.
 
+This can occur when there is disagreement about the latin endings of a scientific name. eg. the Galah being Eolophus roseicapilla  sometimes spelled Eolophus roseicapillus. It gets really messy because Cacatua roseicapilla (matching endings) became Eolophus roseicapill(a|us) (not matching endings according to Australian Faunal Directory, but with a matched ending according to New Zealand Organisms Register). In this case, either name will match properly, but that's not always the case.
+
 May indicate the record is not correctly matched.
 
 # Data custodian recommendations
