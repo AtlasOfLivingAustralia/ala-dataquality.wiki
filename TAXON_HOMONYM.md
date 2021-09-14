@@ -24,7 +24,9 @@ match.
 
 **Severity: Warning**
 
-The taxonomic name might be matched incorrectly.
+You usually get homonyms across different kingdoms (where the same species name has been used in different kingdoms), but they can occur within a kingdom as well. Either because there has been some sort of simultaneous publication that hasn't been resolved or they've been assigned different ranks (eg. APNI has Bracteolatae as both a series and a subsection and it hasn't been sorted out yet).
+
+Where the the taxon is an homonym, the ALA will attempt to match the name based on any other supplied information, but the name might be matched incorrectly.
 
 # Data Custodian Recommendations
 
