@@ -1,8 +1,9 @@
 # Description
 A specimen occurrence published with that name has subsequently been recognised as having the name misapplied.  The name used has never been an accepted name.
 
-This happens if the occurrence is associated with a specimen examined at a later point and found to not be the taxon identified. The name may be misapplied through: 
-* incorrect spelling of the correct identification 
+This happens if the occurrence is associated with a specimen examined at a later point and found to not be the taxon identified. 
+
+In addition, the name may be misapplied through incorrect spelling of the correct identification. 
 
 # Related fields
 * dwc:kingdom
@@ -21,6 +22,10 @@ This happens if the occurrence is associated with a specimen examined at a later
 
 # Implications and caveats
 **Severity: Warning**
+
+This can happen when an area is first being investigated and occurrence records are identified as belonging to what is already known. Later, people realise: 
+1. the identification is wrong and 
+2. there's no obvious way of deciding what it was.
 
 Incorrect identification of the taxon associated with this occurrence record may result in incorrect search results for both the misapplied taxon and the correct one.
 
