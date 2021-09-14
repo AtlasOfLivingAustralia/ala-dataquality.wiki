@@ -33,7 +33,7 @@ There will be a synonym saying a `Gymnorhina tibicen` is now `Gymnorhina tibicen
 
 # Data custodian recommendations
 
-Review scientific name and taxonomic information provided.
+Review scientific name and taxonomic information provided. If the identification can be more specific (e.g. an associated specimen is available), please revise.
 
 # Code reference
 [ALAOccurrenceIssue.TAXON_PARENT_CHILD_SYNONYM](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+TAXON_PARENT_CHILD_SYNONYM&type=Code)
