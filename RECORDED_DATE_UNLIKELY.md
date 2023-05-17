@@ -1,5 +1,5 @@
 # Description
-The `eventDate` is highly unlikely, being either into the future or before 1600. 
+The `eventDate` is highly unlikely, being either in the future or before 1600. 
 
 # Related fields
 
