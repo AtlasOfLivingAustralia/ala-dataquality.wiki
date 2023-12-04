@@ -4,12 +4,11 @@ Latitude and longitude provided are both zero.
 This set of coordinates is known as [Null Island](https://en.wikipedia.org/wiki/Null_Island) - an imaginary but apparently well-visited place in the South Atlantic Ocean.
 
 # Related fields
-
-- dwc:verbatimCoordinates
-- dwc:verbatimLatitude
-- dwc:decimalLongitude
-- dwc:verbatimLongitude
-- dwc:decimalLatitude
+* dwc:decimalLatitude
+* dwc:verbatimLatitude
+* dwc:verbatimCoordinates
+* dwc:decimalLongitude
+* dwc:verbatimLongitude
 
 # Implications and caveats
 
@@ -23,9 +22,8 @@ This set of coordinates is known as [Null Island](https://en.wikipedia.org/wiki/
 Review coordinates provided
 
 # Code reference
-
 [OccurrenceIssue.ZERO_COORDINATE](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+ZERO_COORDINATE&type=Code)
 
 # Replaces
-
 [zeroCoordinates](./ZERO_COORDINATES)
+

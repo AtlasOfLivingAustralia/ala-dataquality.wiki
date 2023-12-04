@@ -3,8 +3,8 @@ The recording date specified as the eventDate string and the individual year, mo
 
 # Related fields
 * dwc:eventDate
-* dwc:year
 * dwc:month
+* dwc:year
 * dwc:day
 
 # Implications and caveats

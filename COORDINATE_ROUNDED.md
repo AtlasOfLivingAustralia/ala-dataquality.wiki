@@ -2,11 +2,11 @@
 In the data interpretation the original coordinates as supplied are rounded to 6 decimals (~1m precision). 
 
 # Related fields
-* dwc:verbatimCoordinates
+* dwc:decimalLatitude
 * dwc:verbatimLatitude
+* dwc:verbatimCoordinates
 * dwc:decimalLongitude
 * dwc:verbatimLongitude
-* dwc:decimalLatitude
 
 # Implications and caveats
 **Severity: Comment**

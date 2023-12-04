@@ -3,8 +3,7 @@
 An occurrence status value has been supplied, but it was not a recognised value.
 
 # Related fields
-
-- dwc:occurrenceStatus
+* dwc:occurrenceStatus
 
 # Implications and caveats
 
@@ -30,5 +29,5 @@ they can be delivered as `organismQuantity`. Contact the
 `occurrenceStatus` to 'present'.
 
 # Code reference
-
 [OccurrenceIssue.OCCURRENCE_STATUS_UNPARSABLE](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+OCCURRENCE_STATUS_UNPARSABLE&type=Code)
+

@@ -6,20 +6,19 @@ from Australia have been found to be mistaken, according to the name authorities
 used by ALA.
 
 # Related fields
-
-- dwc:kingdom
-- dwc:phylum
-- dwc:class
-- dwc:order
-- dwc:family
-- dwc:genus
-- dwc:scientificName
-- dwc:scientificNameAuthorship
-- dwc:genericName
-- dwc:specificEpithet
-- dwc:infraspecificEpithet
-- dwc:taxonRank
-- dwc:vernacularName
+* dwc:kingdom
+* dwc:phylum
+* dwc:class
+* dwc:order
+* dwc:family
+* dwc:genus
+* dwc:scientificName
+* dwc:scientificNameAuthorship
+* genericName
+* dwc:specificEpithet
+* dwc:infraspecificEpithet
+* dwc:taxonRank
+* dwc:vernacularName
 
 # Implications and caveats
 
@@ -38,5 +37,5 @@ form of evidence for the observation, such as a voucher specimen or an image,
 verify the identification.
 
 # Code reference
-
 [ALAOccurrenceIssue.TAXON_EXCLUDED](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+TAXON_EXCLUDED&type=Code)
+

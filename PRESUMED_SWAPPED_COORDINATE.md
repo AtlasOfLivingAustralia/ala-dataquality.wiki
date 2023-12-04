@@ -1,11 +1,11 @@
 # Description
 Coordinates seem to be swapped when testing against the interpreted country. 
 # Related fields
-* dwc:verbatimCoordinates
+* dwc:decimalLatitude
 * dwc:verbatimLatitude
+* dwc:verbatimCoordinates
 * dwc:decimalLongitude
 * dwc:verbatimLongitude
-* dwc:decimalLatitude
 
 # Implications and caveats
 **Severity: Warning**

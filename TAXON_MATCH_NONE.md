@@ -3,17 +3,17 @@ The scientific name was not provided, or does not match any of the names lists u
 For a full explanation of the ALA name matching process see https://github.com/AtlasOfLivingAustralia/ala-name-matching
 
 # Related fields
+* dwc:genus
 * dwc:family
-* dwc:specificEpithet
+* dwc:infraspecificEpithet
+* dwc:kingdom
 * dwc:phylum
+* dwc:class
+* dwc:scientificName
 * dwc:order
 * dwc:scientificNameAuthorship
+* dwc:specificEpithet
 * genericName
-* dwc:kingdom
-* dwc:genus
-* dwc:class
-* dwc:infraspecificEpithet
-* dwc:scientificName
 
 # Implications and caveats
 **Severity:** Warning

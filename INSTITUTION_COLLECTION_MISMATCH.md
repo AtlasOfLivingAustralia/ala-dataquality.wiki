@@ -2,9 +2,9 @@
 The collection matched to this record, doesn't belong to the institution matched to this record.
 
 # Related fields
-* dwc:institutionID
 * dwc:institutionCode
 * dwc:ownerInstitutionCode
+* dwc:institutionID
 
 # Implications and caveats
 **Severity: Warning**

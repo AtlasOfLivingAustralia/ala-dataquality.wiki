@@ -2,17 +2,17 @@
 A match to the supplied scientific name was not possible, but a higher taxon match was possible. 
 
 # Related fields
+* dwc:genus
 * dwc:family
-* dwc:specificEpithet
+* dwc:infraspecificEpithet
+* dwc:kingdom
 * dwc:phylum
+* dwc:class
+* dwc:scientificName
 * dwc:order
 * dwc:scientificNameAuthorship
+* dwc:specificEpithet
 * genericName
-* dwc:kingdom
-* dwc:genus
-* dwc:class
-* dwc:infraspecificEpithet
-* dwc:scientificName
 
 # Implications and caveats
 **Severity: Warning**

@@ -5,20 +5,19 @@ code, but is a phrase name containing phrases like 'aff.' and 'sp. aff.',
 indicating similarity to another taxon from which it is being distinguished.
 
 # Related fields
-
-- dwc:kingdom
-- dwc:phylum
-- dwc:class
-- dwc:order
-- dwc:family
-- dwc:genus
-- dwc:scientificName
-- dwc:scientificNameAuthorship
-- dwc:genericName
-- dwc:specificEpithet
-- dwc:infraspecificEpithet
-- dwc:taxonRank
-- dwc:vernacularName
+* dwc:kingdom
+* dwc:phylum
+* dwc:class
+* dwc:order
+* dwc:family
+* dwc:genus
+* dwc:scientificName
+* dwc:scientificNameAuthorship
+* genericName
+* dwc:specificEpithet
+* dwc:infraspecificEpithet
+* dwc:taxonRank
+* dwc:vernacularName
 
 # Implications and caveats
 
@@ -41,5 +40,5 @@ indicating similarity to another taxon from which it is being distinguished.
   follows it, supplied in the `identificationQualifier` field.
 
 # Code reference
-
 [ALAOccurrenceIssue.TAXON_AFFINITY_SPECIES](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+TAXON_AFFINITY_SPECIES&type=Code)
+

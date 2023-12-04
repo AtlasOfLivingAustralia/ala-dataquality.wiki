@@ -5,11 +5,11 @@ The supplied coordinates cannot be interpreted.
  A coordinate value is given in some form, but we are unable to interpret it. Possible reasons include text values that cannot be interpreted. 
 
 # Related fields
-* dwc:verbatimCoordinates
+* dwc:decimalLatitude
 * dwc:verbatimLatitude
+* dwc:verbatimCoordinates
 * dwc:decimalLongitude
 * dwc:verbatimLongitude
-* dwc:decimalLatitude
 
 # Implications and Caveats
 **Severity: Warning**

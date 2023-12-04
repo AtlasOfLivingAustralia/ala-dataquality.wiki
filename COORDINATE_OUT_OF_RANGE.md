@@ -2,11 +2,11 @@
 The supplied coordinates lie outside of the range for decimal latitude and longitude values (-90⁄90, -180⁄180). 
 
 # Related fields
-* dwc:verbatimCoordinates
+* dwc:decimalLatitude
 * dwc:verbatimLatitude
+* dwc:verbatimCoordinates
 * dwc:decimalLongitude
 * dwc:verbatimLongitude
-* dwc:decimalLatitude
 
 # Implications and caveats
 **Severity: Warning**

@@ -2,9 +2,9 @@
 No match was found in the ALA collectory for the institution value given. 
 
 # Related fields
-* dwc:institutionID
 * dwc:institutionCode
 * dwc:ownerInstitutionCode
+* dwc:institutionID
 
 # Implications and caveats
 **Severity: Warning**

@@ -2,9 +2,9 @@
 The institution cannot be determined from the information provided.
 
 # Related fields
-* dwc:institutionID
 * dwc:institutionCode
 * dwc:ownerInstitutionCode
+* dwc:institutionID
 
 # Implications and caveats
 **Severity: Warning**

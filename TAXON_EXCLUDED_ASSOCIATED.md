@@ -11,20 +11,19 @@ meaning that earlier reports from Australia have been found to be _Ostorhinchus
 jenkinsii_ (see [BIE entry for _Ostorhinchus jenkinsi_](https://bie.ala.org.au/species/urn:lsid:biodiversity.org.au:afd.taxon:87a4a3cd-db9c-4797-ae27-d64de90d11e3#names)).
 
 # Related fields
-
-- dwc:kingdom
-- dwc:phylum
-- dwc:class
-- dwc:order
-- dwc:family
-- dwc:genus
-- dwc:scientificName
-- dwc:scientificNameAuthorship
-- dwc:genericName
-- dwc:specificEpithet
-- dwc:infraspecificEpithet
-- dwc:taxonRank
-- dwc:vernacularName
+* dwc:kingdom
+* dwc:phylum
+* dwc:class
+* dwc:order
+* dwc:family
+* dwc:genus
+* dwc:scientificName
+* dwc:scientificNameAuthorship
+* genericName
+* dwc:specificEpithet
+* dwc:infraspecificEpithet
+* dwc:taxonRank
+* dwc:vernacularName
 
 # Implications and caveats
 
@@ -42,5 +41,5 @@ matched taxon. If there is a voucher specimen or image associated with the
 record, update the identification.
 
 # Code reference
-
 [ALAOccurrenceIssue.TAXON_EXCLUDED_ASSOCIATED](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+TAXON_EXCLUDED_ASSOCIATED&type=Code)
+

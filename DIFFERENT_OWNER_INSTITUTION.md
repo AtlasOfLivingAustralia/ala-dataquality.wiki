@@ -2,9 +2,9 @@
 The owner institution name and code can't be matched to this institution. 
 
 # Related fields
-* dwc:institutionID
 * dwc:institutionCode
 * dwc:ownerInstitutionCode
+* dwc:institutionID
 
 # Implications and caveats
 **Severity: Warning**

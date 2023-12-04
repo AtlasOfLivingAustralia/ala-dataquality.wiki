@@ -5,8 +5,8 @@ The recording date given cannot be interpreted because is invalid.
 
 # Related fields
 * dwc:eventDate
-* dwc:year
 * dwc:month
+* dwc:year
 * dwc:day
 
 # Implications and caveats

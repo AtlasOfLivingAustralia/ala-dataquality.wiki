@@ -4,13 +4,12 @@ The given decimal latitude and longitude could not be transformed to WGS84
 using the provided datum.
 
 # Related fields
-
-- dwc:geodeticDatum
-- dwc:verbatimCoordinates
-- dwc:verbatimLatitude
-- dwc:decimalLongitude
-- dwc:verbatimLongitude
-- dwc:decimalLatitude
+* dwc:decimalLatitude
+* dwc:verbatimLatitude
+* dwc:verbatimCoordinates
+* dwc:geodeticDatum
+* dwc:decimalLongitude
+* dwc:verbatimLongitude
 
 # Implications and caveats
 
@@ -26,9 +25,7 @@ Choose the correct geodetic datum for your coordinates. Geodetic datums can be
 looked up and tested in [epsg.io](https://epsg.io).
 
 # Code reference
-
 [OccurrenceIssue.COORDINATE_REPROJECTION_FAILED](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+COORDINATE_REPROJECTION_FAILED&type=Code)
 
 # Replaces
-
 [DECIMAL_LAT_LONG_CONVERSION_FAILED](./DECIMAL_LAT_LONG_CONVERSION_FAILED)

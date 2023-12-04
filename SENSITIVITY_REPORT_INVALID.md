@@ -6,6 +6,7 @@ The sensitivity information for this record cannot be interpreted.
 * dwc:taxonConceptID
 * dwc:decimalLatitude
 * dwc:decimalLongitude
+* dwc:eventDate
 
 # Implications and caveats
 **Severity: Warning**

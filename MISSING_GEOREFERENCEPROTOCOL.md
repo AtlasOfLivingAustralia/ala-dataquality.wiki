@@ -4,14 +4,13 @@ The georeference protocol used to determine location information was not
 supplied with the record.
 
 # Related fields
-
-- dwc:georeferencedBy
-- dwc:georeferencedDate
-- dwc:georeferenceRemarks
-- dwc:georeferenceProtocol
-- dwc:georeferenceSources
-- dwc:georeferenceVerificationStatus
-- dwc:geodeticDatum
+* dwc:georeferencedBy
+* dwc:georeferencedDate
+* dwc:georeferenceRemarks
+* dwc:georeferenceProtocol
+* dwc:georeferenceSources
+* dwc:georeferenceVerificationStatus
+* dwc:geodeticDatum
 
 # Implications and caveats
 
@@ -31,9 +30,8 @@ Guide: https://docs.gbif.org/georeferencing-quick-reference-guide/1.0/en/
 If the georeference protocol is known, please supply it.
 
 # Code reference
-
 [ALAOccurrenceIssue.MISSING_GEOREFERENCEPROTOCOL](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+MISSING_GEOREFERENCEPROTOCOL&type=Code)
 
 # Replaces
-
 missingGeoreferenceProtocol
+

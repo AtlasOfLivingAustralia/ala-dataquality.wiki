@@ -2,14 +2,14 @@
 The interpreted occurrence coordinates fall outside of the indicated country. 
 
 # Related fields
-* dwc:geodeticDatum
-* dwc:verbatimCoordinates
-* dwc:verbatimLatitude
-* dwc:decimalLongitude
-* dwc:verbatimLongitude
 * dwc:decimalLatitude
+* dwc:verbatimLatitude
+* dwc:verbatimCoordinates
+* dwc:geodeticDatum
 * dwc:countryCode
 * dwc:country
+* dwc:decimalLongitude
+* dwc:verbatimLongitude
 
 # Implications and caveats
 **Severity: Warning**

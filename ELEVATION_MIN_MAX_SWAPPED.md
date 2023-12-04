@@ -2,8 +2,8 @@
 The value of minimumElevation is greater than that of maximumElevation.
 
 # Related fields
-* dwc:minimumElevationInMeters
 * dwc:maximumElevationInMeters
+* dwc:minimumElevationInMeters
 
 # Implications and caveats
 **Severity: Warning**

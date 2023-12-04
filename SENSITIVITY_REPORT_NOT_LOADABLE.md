@@ -6,6 +6,7 @@ The sensitivity rules for the record taxon and location were not able to be load
 * dwc:taxonConceptID
 * dwc:decimalLatitude
 * dwc:decimalLongitude
+* dwc:eventDate
 
 # Implications and caveats
 **Severity: Warning**

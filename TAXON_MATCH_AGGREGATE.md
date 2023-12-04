@@ -2,17 +2,17 @@
 Matching to the taxonomic backbone can only be done on a species level, but the occurrence was in fact considered a broader species aggregate/complex.
 
 # Related fields
+* dwc:genus
 * dwc:family
-* dwc:specificEpithet
+* dwc:infraspecificEpithet
+* dwc:kingdom
 * dwc:phylum
+* dwc:class
+* dwc:scientificName
 * dwc:order
 * dwc:scientificNameAuthorship
+* dwc:specificEpithet
 * genericName
-* dwc:kingdom
-* dwc:genus
-* dwc:class
-* dwc:infraspecificEpithet
-* dwc:scientificName
 
 # Implications and caveats
 **Severity: Warning**

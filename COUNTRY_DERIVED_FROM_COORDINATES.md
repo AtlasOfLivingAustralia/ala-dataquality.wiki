@@ -7,15 +7,14 @@ coordinates. The derived `country` and `countryCode` will be stored as processed
 values.
 
 # Related fields
-
-- dwc:geodeticDatum
-- dwc:verbatimCoordinates
-- dwc:verbatimLatitude
-- dwc:decimalLongitude
-- dwc:verbatimLongitude
-- dwc:decimalLatitude
-- dwc:countryCode
-- dwc:country
+* dwc:decimalLatitude
+* dwc:verbatimLatitude
+* dwc:verbatimCoordinates
+* dwc:geodeticDatum
+* dwc:countryCode
+* dwc:country
+* dwc:decimalLongitude
+* dwc:verbatimLongitude
 
 # Implications and caveats
 
@@ -37,11 +36,9 @@ coordinates happen to be outrageously incorrect, the records can be marked with
 more informative flags, like [`COUNTRY_COORDINATE_MISMATCH`](./COUNTRY_COORDINATE_MISMATCH).
 
 # Code reference
-
 [OccurrenceIssue.COUNTRY_DERIVED_FROM_COORDINATES](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+COUNTRY_DERIVED_FROM_COORDINATES&type=Code)
 
 The country is changed to the alternative country name matched as listed in https://github.com/gbif/pipelines/blob/dev/sdks/core/src/main/resources/confused-country-pairs.txt where "add_issue=true".
 
 # Replaces
-
 [COUNTRY_INFERRED_FROM_COORDINATES](./COUNTRY_INFERRED_FROM_COUNTRY)

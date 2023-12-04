@@ -2,12 +2,12 @@
 The reprojected coordinates result in a shift of greater than 0.1 decimal degrees.
 
 # Related fields
-* dwc:geodeticDatum
-* dwc:verbatimCoordinates
+* dwc:decimalLatitude
 * dwc:verbatimLatitude
+* dwc:verbatimCoordinates
+* dwc:geodeticDatum
 * dwc:decimalLongitude
 * dwc:verbatimLongitude
-* dwc:decimalLatitude
 
 # Implications and caveats
 **Severity: Warning**

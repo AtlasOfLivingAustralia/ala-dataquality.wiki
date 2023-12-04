@@ -3,11 +3,11 @@
 The supplied latitude value places the coordinates outside of the indicated country. Either adding the negative to the latitude value, or removing it,  would result in a country match.
 
 # Related fields
-* dwc:verbatimCoordinates
+* dwc:decimalLatitude
 * dwc:verbatimLatitude
+* dwc:verbatimCoordinates
 * dwc:decimalLongitude
 * dwc:verbatimLongitude
-* dwc:decimalLatitude
 
 # Implications and caveats
 **Severity: Warning**
