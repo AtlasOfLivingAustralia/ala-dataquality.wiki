@@ -36,3 +36,4 @@ Links to key ALA data quality documents and resources on the internet are provid
   * [speciesLink spOutlier](http://splink.cria.org.br/outlier?&setlang=en)
   * [GBIF Spain - Biodiversity Data Quality Hub](http://www.gbif.es/BDQ.php)
   * [Maps and the GDA: Geocentric Datum of Australia: Info Sheet](http://www.icsm.gov.au/gda/mapsgda.pdf)
+  * [BDcleaner: A workflow for cleaning taxonomic and geographic errors in occurrence data archived in biodiversity databases](https://www.sciencedirect.com/science/article/pii/S235198941930633X)
