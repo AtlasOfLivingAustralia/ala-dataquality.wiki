@@ -37,3 +37,8 @@ Links to key ALA data quality documents and resources on the internet are provid
   * [GBIF Spain - Biodiversity Data Quality Hub](http://www.gbif.es/BDQ.php)
   * [Maps and the GDA: Geocentric Datum of Australia: Info Sheet](http://www.icsm.gov.au/gda/mapsgda.pdf)
   * [BDcleaner: A workflow for cleaning taxonomic and geographic errors in occurrence data archived in biodiversity databases](https://www.sciencedirect.com/science/article/pii/S235198941930633X)
+  * [Danette McGilvray (2008). Executing Data Quality Projects. Elsevier Inc.](https://www.sciencedirect.com/book/9780123743695/executing-data-quality-projects)
+  * [Ensuring and improving information quality for earth science data and products](https://www.google.com/url?q=http%3A%2F%2Fwww.dlib.org%2Fdlib%2Fjuly17%2Framapriyan%2F07ramapriyan.html&sa=D&usd=2&usg=AFQjCNHlMkF6rYkBP680d2ATYr1LpHmOvQ)  
+  * [A practical paper on the NOAA OneStop application of the data stewardship maturity matrix (DSMM)](http://doi.org/10.5334/dsj-2019-041)
+  * [Comprehensive recommendations for data producers and data distributors, by the NASA Data Quality Working Group (DQWG)](https://www.google.com/url?q=https%3A%2F%2Fearthdata.nasa.gov%2Fesdis%2Feso%2Fstandards-and-references%2Frecommendations-from-the-data-quality-working-group&sa=D&usd=2&usg=AFQjCNF6i4PqBFgDBKxy5ZYP_11ed8vgJA) 
+  * [NCI data Quality Strategy](https://www.mdpi.com/2227-9709/4/4/45)
