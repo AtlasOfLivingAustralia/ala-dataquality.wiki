@@ -1,0 +1,1 @@
+replaced by https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/STATE_COORDINATE_MISMATCH
