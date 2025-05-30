@@ -1,0 +1,1 @@
+replaces - https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/COORDINATE_PRECISION_MISMATCH
