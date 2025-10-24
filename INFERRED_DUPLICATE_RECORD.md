@@ -1,4 +1,4 @@
-**Deprecated - Removed June 2021**
+**Deprecated - Removed June 2021** potentially replaced by https://github.com/AtlasOfLivingAustralia/ala-dataquality/wiki/duplicateStatus
 
 A discussion paper looking at duplicate occurrence records is available <a href='https://docs.google.com/open?id=0B7rqu1P0r1N0N09VSm1Qbk5mMUk'>here</a>**.**
 
