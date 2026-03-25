@@ -17,5 +17,5 @@ A common case for fuzzy matching is when the name is used instead of the code or
 To avoid fuzzy matches, publishers should use identifiers in addition to names.
 
 # Code reference
-[OccurrenceIssue.INSTITUTION_MATCH_FUZZY](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+INSTITUTION_MATCH_FUZZY&type=Code)
+[OccurrenceIssue.INSTITUTION_MATCH_FUZZY](https://github.com/search?q=repo%3Agbif%2Fpipelines%20INSTITUTION_MATCH_FUZZY&type=code)
 

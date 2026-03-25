@@ -31,7 +31,7 @@ Possible error in name matching but may just be an incidental sighting outside t
 Review resource taxonomic scope and scientific name and taxonomy provided
 
 # Code reference
-[ALAOccurrenceIssue.TAXON_SCOPE_MISMATCH](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+TAXON_SCOPE_MISMATCH&type=Code)
+[ALAOccurrenceIssue.TAXON_SCOPE_MISMATCH](https://github.com/search?q=repo%3Agbif%2Fpipelines%20TAXON_SCOPE_MISMATCH&type=code)
 
 # Replaces
 [resourceTaxonomicScopeMismatch](./RESOURCE_TAXONOMIC_SCOPE_MISMATCH)

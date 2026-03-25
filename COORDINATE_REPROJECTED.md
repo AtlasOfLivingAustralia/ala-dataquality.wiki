@@ -22,7 +22,7 @@ coordinates.
 No action needs to be taken.
 
 # Code reference
-[OccurrenceIssue.COORDINATE_REPROJECTED](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+COORDINATE_REPROJECTED&type=Code)
+[OccurrenceIssue.COORDINATE_REPROJECTED](https://github.com/search?q=repo%3Agbif%2Fpipelines%20COORDINATE_REPROJECTED&type=code)
 
 # Replaces
 decimalLatLongConverted

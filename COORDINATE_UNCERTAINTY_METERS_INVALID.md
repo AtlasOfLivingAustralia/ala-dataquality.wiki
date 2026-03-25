@@ -14,5 +14,5 @@ The value given for Coordinate uncertainty in meters, indicating the radius of u
 Review coordinate uncertainty information supplied.
 
 # Code reference
-[OccurrenceIssue.COORDINATE_UNCERTAINTY_METERS_INVALID](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+COORDINATE_UNCERTAINTY_METERS_INVALID&type=Code)
+[OccurrenceIssue.COORDINATE_UNCERTAINTY_METERS_INVALID](https://github.com/search?q=repo%3Agbif%2Fpipelines%20COORDINATE_UNCERTAINTY_METERS_INVALID&type=code)
 

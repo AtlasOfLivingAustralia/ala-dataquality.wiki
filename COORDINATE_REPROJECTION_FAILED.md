@@ -25,7 +25,7 @@ Choose the correct geodetic datum for your coordinates. Geodetic datums can be
 looked up and tested in [epsg.io](https://epsg.io).
 
 # Code reference
-[OccurrenceIssue.COORDINATE_REPROJECTION_FAILED](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+COORDINATE_REPROJECTION_FAILED&type=Code)
+[OccurrenceIssue.COORDINATE_REPROJECTION_FAILED](https://github.com/search?q=repo%3Agbif%2Fpipelines%20COORDINATE_REPROJECTION_FAILED&type=code)
 
 # Replaces
 [DECIMAL_LAT_LONG_CONVERSION_FAILED](./DECIMAL_LAT_LONG_CONVERSION_FAILED)

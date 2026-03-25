@@ -30,7 +30,7 @@ Guide: https://docs.gbif.org/georeferencing-quick-reference-guide/1.0/en/
 If the georeference protocol is known, please supply it.
 
 # Code reference
-[ALAOccurrenceIssue.MISSING_GEOREFERENCEPROTOCOL](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+MISSING_GEOREFERENCEPROTOCOL&type=Code)
+[ALAOccurrenceIssue.MISSING_GEOREFERENCEPROTOCOL](https://github.com/search?q=repo%3Agbif%2Fpipelines%20MISSING_GEOREFERENCEPROTOCOL&type=code)
 
 # Replaces
 missingGeoreferenceProtocol

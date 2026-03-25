@@ -25,5 +25,5 @@ Similarly, if the basis of record is `material sample` we also infer `occurrence
 Consider supplying `occurrenceStatus`.
 
 # Code reference
-[OccurrenceIssue.OCCURRENCE_STATUS_INFERRED_FROM_BASIS_OF_RECORD](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+OCCURRENCE_STATUS_INFERRED_FROM_BASIS_OF_RECORD&type=Code)
+[OccurrenceIssue.OCCURRENCE_STATUS_INFERRED_FROM_BASIS_OF_RECORD](https://github.com/search?q=repo%3Agbif%2Fpipelines%20OCCURRENCE_STATUS_INFERRED_FROM_BASIS_OF_RECORD&type=code)
 

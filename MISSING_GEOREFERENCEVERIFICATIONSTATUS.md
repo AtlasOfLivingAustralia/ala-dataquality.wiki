@@ -23,7 +23,7 @@ Darwin core suggests using a controlled vocabulary, see https://dwc.tdwg.org/ter
 If a georeference verification status is known or a statement can be made about it, please supply a value.
 
 # Code reference
-[ALAOccurrenceIssue.MISSING_GEOREFERENCEVERIFICATIONSTATUS](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+MISSING_GEOREFERENCEVERIFICATIONSTATUS&type=Code)
+[ALAOccurrenceIssue.MISSING_GEOREFERENCEVERIFICATIONSTATUS](https://github.com/search?q=repo%3Agbif%2Fpipelines%20MISSING_GEOREFERENCEVERIFICATIONSTATUS&type=code)
 
 # Replaces
 missingGeoreferenceVerificationStatus

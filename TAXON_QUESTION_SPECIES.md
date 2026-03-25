@@ -35,5 +35,5 @@ with the part of the scientific name that comes after it, in the
 `identificationQualifier` field.
 
 # Code reference
-[ALAOccurrenceIssue.TAXON_QUESTION_SPECIES](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+TAXON_QUESTION_SPECIES&type=Code)
+[ALAOccurrenceIssue.TAXON_QUESTION_SPECIES](https://github.com/search?q=repo%3Agbif%2Fpipelines%20TAXON_QUESTION_SPECIES&type=code)
 

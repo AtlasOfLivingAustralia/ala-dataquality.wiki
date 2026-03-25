@@ -46,5 +46,5 @@ May indicate a transposition error.
 Review date given and date format.
 
 # Code reference
-[OccurrenceIssue.RECORDED_DATE_INVALID](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+RECORDED_DATE_INVALID&type=Code)
+[OccurrenceIssue.RECORDED_DATE_INVALID](https://github.com/search?q=repo%3Agbif%2Fpipelines%20RECORDED_DATE_INVALID&type=code)
 

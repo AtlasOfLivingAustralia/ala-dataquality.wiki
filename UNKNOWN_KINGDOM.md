@@ -30,7 +30,7 @@ Verify the rest of the scientific name and taxonomy provided
 Review scientific name and higher taxonomy
 
 # Code reference
-[ALAOccurrenceIssue.UNKNOWN_KINGDOM](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+UNKNOWN_KINGDOM&type=Code)
+[ALAOccurrenceIssue.UNKNOWN_KINGDOM](https://github.com/search?q=repo%3Agbif%2Fpipelines%20UNKNOWN_KINGDOM&type=code)
 
 # Replaces
 unknownKingdom

@@ -27,7 +27,7 @@ For a full explanation of the ALA name matching process see https://github.com/A
 Review scientific name provided and source names lists for currency. If the record can't be matched at a species level, consider matching to a higher taxon.
 
 # Code reference
-[OccurrenceIssue.TAXON_MATCH_NONE](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+TAXON_MATCH_NONE&type=Code)
+[OccurrenceIssue.TAXON_MATCH_NONE](https://github.com/search?q=repo%3Agbif%2Fpipelines%20TAXON_MATCH_NONE&type=code)
 
 # Replaces
 [nameNotRecognised](./NAME_NOT_RECOGNISED)

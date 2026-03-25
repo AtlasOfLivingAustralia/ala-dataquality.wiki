@@ -24,5 +24,5 @@ Review species and higher taxa ranks to see if rank can be definitively identifi
 
 
 # Code reference
-[OccurrenceIssue.TAXON_MATCH_AGGREGATE](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+TAXON_MATCH_AGGREGATE&type=Code)
+[OccurrenceIssue.TAXON_MATCH_AGGREGATE](https://github.com/search?q=repo%3Agbif%2Fpipelines%20TAXON_MATCH_AGGREGATE&type=code)
 

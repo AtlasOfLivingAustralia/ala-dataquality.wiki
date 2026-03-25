@@ -40,5 +40,5 @@ indicating similarity to another taxon from which it is being distinguished.
   follows it, supplied in the `identificationQualifier` field.
 
 # Code reference
-[ALAOccurrenceIssue.TAXON_AFFINITY_SPECIES](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+TAXON_AFFINITY_SPECIES&type=Code)
+[ALAOccurrenceIssue.TAXON_AFFINITY_SPECIES](https://github.com/search?q=repo%3Agbif%2Fpipelines%20TAXON_AFFINITY_SPECIES&type=code)
 

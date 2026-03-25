@@ -9,4 +9,4 @@ continent coordinate mismatch
 # Data Custodian Recommendations
 
 # Code reference
-[OccurrenceIssue.CONTINENT_COORDINATE_MISMATCH](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+CONTINENT_COORDINATE_MISMATCH&type=Code)
+[OccurrenceIssue.CONTINENT_COORDINATE_MISMATCH](https://github.com/search?q=repo%3Agbif%2Fpipelines%20CONTINENT_COORDINATE_MISMATCH&type=code)

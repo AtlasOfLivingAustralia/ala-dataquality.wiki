@@ -12,5 +12,5 @@ The interpreted continent and country do not match up.
 Review continent and country information supplied. 
 
 # Code reference
-[OccurrenceIssue.CONTINENT_COUNTRY_MISMATCH](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+CONTINENT_COUNTRY_MISMATCH&type=Code)
+[OccurrenceIssue.CONTINENT_COUNTRY_MISMATCH](https://github.com/search?q=repo%3Agbif%2Fpipelines%20CONTINENT_COUNTRY_MISMATCH&type=code)
 

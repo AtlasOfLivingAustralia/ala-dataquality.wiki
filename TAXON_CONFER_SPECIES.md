@@ -36,5 +36,5 @@ it, together with the part of the name that follows it, as
 `identificationQualifier`.
 
 # Code reference
-[ALAOccurrenceIssue.TAXON_CONFER_SPECIES](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+TAXON_CONFER_SPECIES&type=Code)
+[ALAOccurrenceIssue.TAXON_CONFER_SPECIES](https://github.com/search?q=repo%3Agbif%2Fpipelines%20TAXON_CONFER_SPECIES&type=code)
 

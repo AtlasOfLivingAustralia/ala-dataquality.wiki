@@ -12,5 +12,5 @@ This means the record does not have enough information to be processed, or there
 Review record and check for missing or incorrectly mapped information.
 
 # Code reference
-[OccurrenceIssue.INTERPRETATION_ERROR](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+INTERPRETATION_ERROR&type=Code)
+[OccurrenceIssue.INTERPRETATION_ERROR](https://github.com/search?q=repo%3Agbif%2Fpipelines%20INTERPRETATION_ERROR&type=code)
 

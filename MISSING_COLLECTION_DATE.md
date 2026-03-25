@@ -20,7 +20,7 @@ Where an incomplete or ambiguous date has been given RECORDED_DATE_INVALID is us
 Review date information and supply if known.
 
 # Code reference
-[ALAOccurrenceIssue.MISSING_COLLECTION_DATE](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+MISSING_COLLECTION_DATE&type=Code)
+[ALAOccurrenceIssue.MISSING_COLLECTION_DATE](https://github.com/search?q=repo%3Agbif%2Fpipelines%20MISSING_COLLECTION_DATE&type=code)
 
 # Replaces
 missingCollectionDate

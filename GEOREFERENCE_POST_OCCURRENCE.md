@@ -17,7 +17,7 @@ The georeference date is used as an indication of the accuracy of coordinates pr
 Review any other location information supplied for the record. Ensure to include Coordinate uncertainty in metres if possible or known. 
 
 # Code reference
-[ALAOccurrenceIssue.GEOREFERENCE_POST_OCCURRENCE](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+GEOREFERENCE_POST_OCCURRENCE&type=Code)
+[ALAOccurrenceIssue.GEOREFERENCE_POST_OCCURRENCE](https://github.com/search?q=repo%3Agbif%2Fpipelines%20GEOREFERENCE_POST_OCCURRENCE&type=code)
 
 # Replaces
 georefPostDate

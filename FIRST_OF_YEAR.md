@@ -20,7 +20,7 @@ While it is reasonable the occurrence may have been observed on the frst of the 
 Check whether other records in the dataset provided from the same source have multiple month values or just the first of January.
 
 # Code reference
-[ALAOccurrenceIssue.FIRST_OF_YEAR](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+FIRST_OF_YEAR&type=Code)
+[ALAOccurrenceIssue.FIRST_OF_YEAR](https://github.com/search?q=repo%3Agbif%2Fpipelines%20FIRST_OF_YEAR&type=code)
 
 # Replaces
 firstOfYear

@@ -29,5 +29,5 @@ they can be delivered as `organismQuantity`. Contact the
 `occurrenceStatus` to 'present'.
 
 # Code reference
-[OccurrenceIssue.OCCURRENCE_STATUS_UNPARSABLE](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+OCCURRENCE_STATUS_UNPARSABLE&type=Code)
+[OccurrenceIssue.OCCURRENCE_STATUS_UNPARSABLE](https://github.com/search?q=repo%3Agbif%2Fpipelines%20OCCURRENCE_STATUS_UNPARSABLE&type=code)
 

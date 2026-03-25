@@ -20,7 +20,7 @@ May indicate a transcription or typographic error when entering coordinates.
 Review longitude coordinate supplied.
 
 # Code reference
-[OccurrenceIssue.PRESUMED_NEGATED_LONGITUDE](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+PRESUMED_NEGATED_LONGITUDE&type=Code)
+[OccurrenceIssue.PRESUMED_NEGATED_LONGITUDE](https://github.com/search?q=repo%3Agbif%2Fpipelines%20PRESUMED_NEGATED_LONGITUDE&type=code)
 
 # Replaces
 [negatedLongitude](./NEGATED_LONGITUDE)

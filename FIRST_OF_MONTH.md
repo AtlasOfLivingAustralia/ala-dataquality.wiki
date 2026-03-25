@@ -17,7 +17,7 @@ While it is perfectly reasonable that the occurrence did happen on the first of 
 Check event date. Check if other records in the dataset from the same source have other day values.
 
 # Code reference
-[ALAOccurrenceIssue.FIRST_OF_MONTH](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+FIRST_OF_MONTH&type=Code)
+[ALAOccurrenceIssue.FIRST_OF_MONTH](https://github.com/search?q=repo%3Agbif%2Fpipelines%20FIRST_OF_MONTH&type=code)
 
 # Replaces
 firstOfMonth

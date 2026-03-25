@@ -17,7 +17,7 @@ The vocabulary used is the GBIF vocabulary for basis of record. This is based on
 Review the GBIF vocabulary and, if possible, provide a term or terms for basisOfRecord
 
 # Code reference
-[OccurrenceIssue.BASIS_OF_RECORD_INVALID](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+BASIS_OF_RECORD_INVALID&type=Code)
+[OccurrenceIssue.BASIS_OF_RECORD_INVALID](https://github.com/search?q=repo%3Agbif%2Fpipelines%20BASIS_OF_RECORD_INVALID&type=code)
 
 # Replaces
 [badlyFormedBasisOfRecord](./BADLY_FORMED_BASIS_OF_RECORD)

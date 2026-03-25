@@ -14,7 +14,7 @@ May indicate a field mapping error or the use of abbreviations the ALA can't int
 Review type value given and if possible use a term from the vocabulary.
 
 # Code reference
-[OccurrenceIssue.TYPE_STATUS_INVALID](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+TYPE_STATUS_INVALID&type=Code)
+[OccurrenceIssue.TYPE_STATUS_INVALID](https://github.com/search?q=repo%3Agbif%2Fpipelines%20TYPE_STATUS_INVALID&type=code)
 
 # Replaces
 unrecognisedTypeStatus

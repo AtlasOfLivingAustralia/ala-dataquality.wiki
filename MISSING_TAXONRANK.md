@@ -31,7 +31,7 @@ The ALA uses taxonRank to inform where in the taxonomic hierarchy to attempt to 
 If the taxonomic rank is known, please supply it.
 
 # Code reference
-[ALAOccurrenceIssue.MISSING_TAXONRANK](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+MISSING_TAXONRANK&type=Code)
+[ALAOccurrenceIssue.MISSING_TAXONRANK](https://github.com/search?q=repo%3Agbif%2Fpipelines%20MISSING_TAXONRANK&type=code)
 
 # Replaces
 missingTaxonRank

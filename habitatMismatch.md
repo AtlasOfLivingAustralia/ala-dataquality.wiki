@@ -9,4 +9,4 @@ Habitat incorrect for species
 # Data Custodian Recommendations
 
 # Code reference
-[ALAOccurrenceIssue.habitatMismatch](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+habitatMismatch&type=Code)
+[ALAOccurrenceIssue.habitatMismatch](https://github.com/search?q=repo%3Agbif%2Fpipelines%20habitatMismatch&type=code)

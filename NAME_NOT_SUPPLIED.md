@@ -27,7 +27,7 @@ Not having either a scientific name or a vernacular name may also indicate a fie
 Review name information supplied, if a scientific name is available for an occurrence, please supply it.
 
 # Code reference
-[ALAOccurrenceIssue.NAME_NOT_SUPPLIED](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+NAME_NOT_SUPPLIED&type=Code)
+[ALAOccurrenceIssue.NAME_NOT_SUPPLIED](https://github.com/search?q=repo%3Agbif%2Fpipelines%20NAME_NOT_SUPPLIED&type=code)
 
 # Replaces
 nameNotSupplied

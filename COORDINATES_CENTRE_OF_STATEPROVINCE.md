@@ -19,7 +19,7 @@ Coordinates provided are the exact geographical centre of the state or territory
 Review coordinates provided
 
 # Code reference
-[ALAOccurrenceIssue.COORDINATES_CENTRE_OF_STATEPROVINCE](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+COORDINATES_CENTRE_OF_STATEPROVINCE&type=Code)
+[ALAOccurrenceIssue.COORDINATES_CENTRE_OF_STATEPROVINCE](https://github.com/search?q=repo%3Agbif%2Fpipelines%20COORDINATES_CENTRE_OF_STATEPROVINCE&type=code)
 
 # Replaces
 coordinatesCentreOfStateProvince

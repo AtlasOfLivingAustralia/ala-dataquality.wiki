@@ -23,7 +23,7 @@ Georeferenced by provides context of the people, groups or organisations providi
 If information about the person, group or organisation providing georeferencing is available, please supply it.
 
 # Code reference
-[ALAOccurrenceIssue.MISSING_GEOREFERENCEDBY](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+MISSING_GEOREFERENCEDBY&type=Code)
+[ALAOccurrenceIssue.MISSING_GEOREFERENCEDBY](https://github.com/search?q=repo%3Agbif%2Fpipelines%20MISSING_GEOREFERENCEDBY&type=code)
 
 # Replaces
 missingGeorefencedBy

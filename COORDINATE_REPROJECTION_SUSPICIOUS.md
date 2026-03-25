@@ -18,5 +18,5 @@ Indicates successful coordinate reprojection according to provided datum, but wh
 Review supplied coordinates and interpreted coordinates.
 
 # Code reference
-[OccurrenceIssue.COORDINATE_REPROJECTION_SUSPICIOUS](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+COORDINATE_REPROJECTION_SUSPICIOUS&type=Code)
+[OccurrenceIssue.COORDINATE_REPROJECTION_SUSPICIOUS](https://github.com/search?q=repo%3Agbif%2Fpipelines%20COORDINATE_REPROJECTION_SUSPICIOUS&type=code)
 

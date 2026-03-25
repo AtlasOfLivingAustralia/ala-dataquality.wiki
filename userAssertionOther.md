@@ -9,4 +9,4 @@ Other error
 # Data Custodian Recommendations
 
 # Code reference
-[OccurrenceIssue.userAssertionOther](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+userAssertionOther&type=Code)
+[OccurrenceIssue.userAssertionOther](https://github.com/search?q=repo%3Agbif%2Fpipelines%20userAssertionOther&type=code)

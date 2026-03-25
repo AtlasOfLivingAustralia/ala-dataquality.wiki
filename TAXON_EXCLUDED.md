@@ -37,5 +37,5 @@ form of evidence for the observation, such as a voucher specimen or an image,
 verify the identification.
 
 # Code reference
-[ALAOccurrenceIssue.TAXON_EXCLUDED](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+TAXON_EXCLUDED&type=Code)
+[ALAOccurrenceIssue.TAXON_EXCLUDED](https://github.com/search?q=repo%3Agbif%2Fpipelines%20TAXON_EXCLUDED&type=code)
 

@@ -25,7 +25,7 @@ Where this value is not provided, or a very high value is provided, it indicates
 If possible, provide a value for coordinate uncertainty in metres. This may be able to be determined from the methodology used to calculate the coordinates.
 
 # Code reference
-[ALAOccurrenceIssue.UNCERTAINTY_NOT_SPECIFIED](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+UNCERTAINTY_NOT_SPECIFIED&type=Code)
+[ALAOccurrenceIssue.UNCERTAINTY_NOT_SPECIFIED](https://github.com/search?q=repo%3Agbif%2Fpipelines%20UNCERTAINTY_NOT_SPECIFIED&type=code)
 
 # Discussion
 

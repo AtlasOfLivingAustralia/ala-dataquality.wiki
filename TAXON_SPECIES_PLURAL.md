@@ -39,5 +39,5 @@ to provide the rest of the information.
 At the moment, the recommendation is to not do anything about this assertion.
 
 # Code reference
-[ALAOccurrenceIssue.TAXON_SPECIES_PLURAL](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+TAXON_SPECIES_PLURAL&type=Code)
+[ALAOccurrenceIssue.TAXON_SPECIES_PLURAL](https://github.com/search?q=repo%3Agbif%2Fpipelines%20TAXON_SPECIES_PLURAL&type=code)
 

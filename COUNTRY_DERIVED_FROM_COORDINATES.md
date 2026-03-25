@@ -36,7 +36,7 @@ coordinates happen to be outrageously incorrect, the records can be marked with
 more informative flags, like [`COUNTRY_COORDINATE_MISMATCH`](./COUNTRY_COORDINATE_MISMATCH).
 
 # Code reference
-[OccurrenceIssue.COUNTRY_DERIVED_FROM_COORDINATES](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+COUNTRY_DERIVED_FROM_COORDINATES&type=Code)
+[OccurrenceIssue.COUNTRY_DERIVED_FROM_COORDINATES](https://github.com/search?q=repo%3Agbif%2Fpipelines%20COUNTRY_DERIVED_FROM_COORDINATES&type=code)
 
 The country is changed to the alternative country name matched as listed in https://github.com/gbif/pipelines/blob/dev/sdks/core/src/main/resources/confused-country-pairs.txt where "add_issue=true".
 

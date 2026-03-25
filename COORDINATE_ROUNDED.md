@@ -18,5 +18,5 @@ In the data interpretation the original coordinates as supplied are rounded to 6
 No action is required.
 
 # Code reference
-[OccurrenceIssue.COORDINATE_ROUNDED](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+COORDINATE_ROUNDED&type=Code)
+[OccurrenceIssue.COORDINATE_ROUNDED](https://github.com/search?q=repo%3Agbif%2Fpipelines%20COORDINATE_ROUNDED&type=code)
 

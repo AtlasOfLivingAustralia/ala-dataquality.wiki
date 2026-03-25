@@ -24,5 +24,5 @@ May indicate the coordinates are expressed in a format that cannot be parsed by 
 Review coordinates provided. Review format for coordinates.
 
 # Code reference
-[OccurrenceIssue.COORDINATE_INVALID](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+COORDINATE_INVALID&type=Code)
+[OccurrenceIssue.COORDINATE_INVALID](https://github.com/search?q=repo%3Agbif%2Fpipelines%20COORDINATE_INVALID&type=code)
 

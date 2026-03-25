@@ -9,4 +9,4 @@ Taxon misidentified
 # Data Custodian Recommendations
 
 # Code reference
-[OccurrenceIssue.identificationIncorrect](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+identificationIncorrect&type=Code)
+[OccurrenceIssue.identificationIncorrect](https://github.com/search?q=repo%3Agbif%2Fpipelines%20identificationIncorrect&type=code)

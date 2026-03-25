@@ -18,5 +18,5 @@ Where a collection cannot be matched to the institution owning the collection, u
 Review collection and institution information supplied.
 
 # Code reference
-[OccurrenceIssue.INSTITUTION_COLLECTION_MISMATCH](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+INSTITUTION_COLLECTION_MISMATCH&type=Code)
+[OccurrenceIssue.INSTITUTION_COLLECTION_MISMATCH](https://github.com/search?q=repo%3Agbif%2Fpipelines%20INSTITUTION_COLLECTION_MISMATCH&type=code)
 

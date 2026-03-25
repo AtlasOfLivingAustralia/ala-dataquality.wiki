@@ -19,7 +19,7 @@ It is reasonable for an occurrence to happen on the first year in the century. H
 Check dates and supply more granular information if possible.
 
 # Code reference
-[ALAOccurrenceIssue.FIRST_OF_CENTURY](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+FIRST_OF_CENTURY&type=Code)
+[ALAOccurrenceIssue.FIRST_OF_CENTURY](https://github.com/search?q=repo%3Agbif%2Fpipelines%20FIRST_OF_CENTURY&type=code)
 
 # Replaces
 firstOfCentury

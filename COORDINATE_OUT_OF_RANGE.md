@@ -17,7 +17,7 @@ The supplied coordinates lie outside of the range for decimal latitude and longi
 Review coordinates provided.
 
 # Code reference
-[OccurrenceIssue.COORDINATE_OUT_OF_RANGE](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+COORDINATE_OUT_OF_RANGE&type=Code)
+[OccurrenceIssue.COORDINATE_OUT_OF_RANGE](https://github.com/search?q=repo%3Agbif%2Fpipelines%20COORDINATE_OUT_OF_RANGE&type=code)
 
 # Replaces
 [coordinatesOutOfRange](./COORDINATES_OUT_OF_RANGE)

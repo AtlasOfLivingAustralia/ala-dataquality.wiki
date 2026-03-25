@@ -17,5 +17,5 @@ May indicate a transposition or data entry error.
 Review institution code.
 
 # Code reference
-[ALAOccurrenceIssue.UNRECOGNISED_INSTITUTION_CODE](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+UNRECOGNISED_INSTITUTION_CODE&type=Code)
+[ALAOccurrenceIssue.UNRECOGNISED_INSTITUTION_CODE](https://github.com/search?q=repo%3Agbif%2Fpipelines%20UNRECOGNISED_INSTITUTION_CODE&type=code)
 

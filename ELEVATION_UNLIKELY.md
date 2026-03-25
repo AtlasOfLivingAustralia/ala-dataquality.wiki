@@ -12,7 +12,7 @@ Severity: Warning
 Review elevation value given.
 
 # Code reference
-[OccurrenceIssue.ELEVATION_UNLIKELY](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+ELEVATION_UNLIKELY&type=Code)
+[OccurrenceIssue.ELEVATION_UNLIKELY](https://github.com/search?q=repo%3Agbif%2Fpipelines%20ELEVATION_UNLIKELY&type=code)
 
 # Replaces
 [altitudeOutOfRange](./ALTITUDE_OUT_OF_RANGE)

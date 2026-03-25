@@ -27,7 +27,7 @@ Changes made to this calculation in June 2022 now include external territories o
 Check country name, country code and coordinates supplied.
 
 # Code reference
-[OccurrenceIssue.COUNTRY_COORDINATE_MISMATCH](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+COUNTRY_COORDINATE_MISMATCH&type=Code)
+[OccurrenceIssue.COUNTRY_COORDINATE_MISMATCH](https://github.com/search?q=repo%3Agbif%2Fpipelines%20COUNTRY_COORDINATE_MISMATCH&type=code)
 
 # Replaces
 countryCoordinateMismatch

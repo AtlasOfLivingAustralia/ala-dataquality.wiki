@@ -31,5 +31,5 @@ May indicate a field mapping or transposition error.
 Review taxon information.
 
 # Code reference
-[ALAOccurrenceIssue.TAXON_ERROR](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+TAXON_ERROR&type=Code)
+[ALAOccurrenceIssue.TAXON_ERROR](https://github.com/search?q=repo%3Agbif%2Fpipelines%20TAXON_ERROR&type=code)
 

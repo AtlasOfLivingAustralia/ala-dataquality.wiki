@@ -18,7 +18,7 @@ Related fields
 Review the coordinate precision supplied and the coordinate uncertainty in metres.
 
 # Code reference
-[OccurrenceIssue.COORDINATE_PRECISION_UNCERTAINTY_MISMATCH](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+COORDINATE_PRECISION_UNCERTAINTY_MISMATCH&type=Code)
+[OccurrenceIssue.COORDINATE_PRECISION_UNCERTAINTY_MISMATCH](https://github.com/search?q=repo%3Agbif%2Fpipelines%20COORDINATE_PRECISION_UNCERTAINTY_MISMATCH&type=code)
 
 # Replaces
 [coordinatePrecisionMismatch](./COORDINATE_PRECISION_MISMATCH)

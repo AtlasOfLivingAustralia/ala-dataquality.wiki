@@ -16,5 +16,5 @@ The valid range is >=0 <=1 in decimal degrees.
 Review the value given to ensure it refers to the number of decimal places used in the coordinates supplied.
 
 # Code reference
-[OccurrenceIssue.COORDINATE_PRECISION_INVALID](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+COORDINATE_PRECISION_INVALID&type=Code)
+[OccurrenceIssue.COORDINATE_PRECISION_INVALID](https://github.com/search?q=repo%3Agbif%2Fpipelines%20COORDINATE_PRECISION_INVALID&type=code)
 

@@ -11,5 +11,5 @@ If no value is supplied for the continent or if the values cannot be matched aga
 Review continent information.
 
 # Code reference
-[OccurrenceIssue.CONTINENT_DERIVED_FROM_COORDINATES](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+CONTINENT_DERIVED_FROM_COORDINATES&type=Code)
+[OccurrenceIssue.CONTINENT_DERIVED_FROM_COORDINATES](https://github.com/search?q=repo%3Agbif%2Fpipelines%20CONTINENT_DERIVED_FROM_COORDINATES&type=code)
 

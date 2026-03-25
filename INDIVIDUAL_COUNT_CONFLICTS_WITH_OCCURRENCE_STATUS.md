@@ -16,5 +16,5 @@ May indicate a field mapping error.
 Review information supplied for individual count and occurrence status.
 
 # Code reference
-[OccurrenceIssue.INDIVIDUAL_COUNT_CONFLICTS_WITH_OCCURRENCE_STATUS](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+INDIVIDUAL_COUNT_CONFLICTS_WITH_OCCURRENCE_STATUS&type=Code)
+[OccurrenceIssue.INDIVIDUAL_COUNT_CONFLICTS_WITH_OCCURRENCE_STATUS](https://github.com/search?q=repo%3Agbif%2Fpipelines%20INDIVIDUAL_COUNT_CONFLICTS_WITH_OCCURRENCE_STATUS&type=code)
 

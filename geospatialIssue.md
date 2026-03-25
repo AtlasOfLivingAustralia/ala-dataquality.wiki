@@ -9,4 +9,4 @@ Geospatial issue
 # Data Custodian Recommendations
 
 # Code reference
-[ALAOccurrenceIssue.geospatialIssue](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+geospatialIssue&type=Code)
+[ALAOccurrenceIssue.geospatialIssue](https://github.com/search?q=repo%3Agbif%2Fpipelines%20geospatialIssue&type=code)

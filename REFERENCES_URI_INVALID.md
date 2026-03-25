@@ -13,5 +13,5 @@ If there is more than one URL, the values have to be separated by a pipe symbol 
 Review URL information provided.
 
 # Code reference
-[OccurrenceIssue.REFERENCES_URI_INVALID](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+REFERENCES_URI_INVALID&type=Code)
+[OccurrenceIssue.REFERENCES_URI_INVALID](https://github.com/search?q=repo%3Agbif%2Fpipelines%20REFERENCES_URI_INVALID&type=code)
 

@@ -17,7 +17,7 @@ Coordinates seem to be swapped when testing against the interpreted country.
 Review coordinates provided.
 
 # Code reference
-[OccurrenceIssue.PRESUMED_SWAPPED_COORDINATE](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+PRESUMED_SWAPPED_COORDINATE&type=Code)
+[OccurrenceIssue.PRESUMED_SWAPPED_COORDINATE](https://github.com/search?q=repo%3Agbif%2Fpipelines%20PRESUMED_SWAPPED_COORDINATE&type=code)
 
 # Replaces
 [invertedCoordinates](./INVERTED_COORDINATES)

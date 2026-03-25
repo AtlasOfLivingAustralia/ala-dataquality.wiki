@@ -41,5 +41,5 @@ matched taxon. If there is a voucher specimen or image associated with the
 record, update the identification.
 
 # Code reference
-[ALAOccurrenceIssue.TAXON_EXCLUDED_ASSOCIATED](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+TAXON_EXCLUDED_ASSOCIATED&type=Code)
+[ALAOccurrenceIssue.TAXON_EXCLUDED_ASSOCIATED](https://github.com/search?q=repo%3Agbif%2Fpipelines%20TAXON_EXCLUDED_ASSOCIATED&type=code)
 

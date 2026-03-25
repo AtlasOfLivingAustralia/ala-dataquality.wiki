@@ -9,4 +9,4 @@ Suspected outlier
 # Data Custodian Recommendations
 
 # Code reference
-[ALAOccurrenceIssue.detectedOutlier](https://github.com/search?q=repo%3Agbif%2Fpipelines+in%3Afile+language%3Ajava+detectedOutlier&type=Code)
+[ALAOccurrenceIssue.detectedOutlier](https://github.com/search?q=repo%3Agbif%2Fpipelines%20detectedOutlier&type=code)
